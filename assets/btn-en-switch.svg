@@ -1,0 +1,15 @@
+<svg width="206" height="30" viewBox="0 0 206 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clipEnSw"><rect width="206" height="30" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clipEnSw)">
+    <rect width="94" height="30" fill="#091526"/>
+    <rect x="94" width="112" height="30" fill="#0284C7"/>
+    <circle cx="18" cy="15" r="5.8" stroke="#38BDF8" stroke-width="1.3"/>
+    <ellipse cx="18" cy="15" rx="2.6" ry="5.8" stroke="#38BDF8" stroke-width="1.1"/>
+    <line x1="12.2" y1="15" x2="23.8" y2="15" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="56" y="19.5" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1">SWITCH</text>
+    <text x="150" y="19.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, 'Segoe UI', sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.0">ENGLISH (EN)</text>
+  </g>
+  <rect x="0.6" y="0.6" width="204.8" height="28.8" rx="5.4" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+</svg>

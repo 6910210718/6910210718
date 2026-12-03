@@ -1,9 +1,9 @@
 <!-- แถบปุ่มสลับภาษา -->
 <div align="right">
   <a href="https://github.com/6910210718">
-    <img src="https://img.shields.io/badge/🌐_SWITCH-ENGLISH_(EN)-0284c7?style=for-the-badge&labelColor=091526" alt="Switch to English" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-switch.svg?v=1" alt="Switch to English" />
   </a>
-  <img src="https://img.shields.io/badge/🇹🇭_ภาษาปัจจุบัน-ภาษาไทย_(TH)-facc15?style=for-the-badge&labelColor=003c71" alt="ใช้งานภาษาไทยอยู่" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-active.svg?v=1" alt="ใช้งานภาษาไทยอยู่" />
 </div>
 
 <!-- แบนเนอร์ 3D Quantum Atom เวอร์ชันภาษาไทย -->
@@ -36,7 +36,7 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=10" alt="ผลงานและโปรเจกต์เด่น" />
   <br/>
-  <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/เปิดโปรเจกต์-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+  <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_PROJECT-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
@@ -101,10 +101,10 @@
     <img src="https://img.shields.io/badge/PSU_MAIL-6910210718%40email.psu.ac.th-facc15?style=for-the-badge&logo=gmail&logoColor=white&labelColor=003c71" alt="อีเมลนักศึกษา ม.อ." />
   </a>
   <a href="https://github.com/=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-ดูโปรเจกต์ทั้งหมด-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="ดูโปรเจกต์ทั้งหมด" />
+    <img src="https://img.shields.io/badge/REPOSITORIES-ALL_PROJECTS-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="ดูโปรเจกต์ทั้งหมด" />
   </a>
   <a href="https://github.com/6910210718">
-    <img src="https://img.shields.io/badge/GITHUB-ติดตาม_%406910210718-10b981?style=for-the-badge&logo=github&labelColor=091526" alt="ติดตามบน GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW_%406910210718-10b981?style=for-the-badge&logo=github&labelColor=091526" alt="ติดตามบน GitHub" />
   </a>
 </div>
 

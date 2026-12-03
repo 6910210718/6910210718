@@ -2,7 +2,7 @@
 <!-- Language Switcher Bar -->
 <div align="right">
   <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-active.svg?v=2" alt="English Active" />
-  <a href="#thai-profile">
+  <a href="#user-content-thai-profile">
     <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-switch.svg?v=2" alt="สลับเป็นภาษาไทย" />
   </a>
 </div>
@@ -166,7 +166,7 @@
 
 <details>
   <summary><b>🇹🇭 เวอร์ชันภาษาไทย (Thai Edition) — คลิกเพื่อเปิด / พับเก็บเนื้อหา</b></summary>
-  <a id="thai-profile"></a>
+  <h3 id="thai-profile">🇹🇭 โปรไฟล์เวอร์ชันภาษาไทย (Thai Edition)</h3>
   <br/>
 
 <!-- แถบปุ่มสลับภาษา -->

@@ -1,8 +1,8 @@
 <!-- Language Switcher Bar -->
 <div align="right">
-  <img src="https://img.shields.io/badge/🌐_LANGUAGE-ENGLISH-facc15?style=for-the-badge&labelColor=003c71" alt="English Active" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-active.svg?v=1" alt="English Active" />
   <a href="https://github.com/6910210718/6910210718/blob/output/README.th.md">
-    <img src="https://img.shields.io/badge/🇹🇭_สลับภาษา-ภาษาไทย_(TH)-0284c7?style=for-the-badge&labelColor=091526" alt="สลับเป็นภาษาไทย" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-switch.svg?v=1" alt="สลับเป็นภาษาไทย" />
   </a>
 </div>
 

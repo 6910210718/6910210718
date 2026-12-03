@@ -1,0 +1,67 @@
+<svg width="100%" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bioBg" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#091528"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="bioBorder" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003C71"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(24, 14)">
+    <rect x="7" y="7" width="564" height="196" rx="14" fill="#003C71" fill-opacity="0.32" stroke="#0284C7" stroke-opacity="0.4"/>
+    <rect width="564" height="196" rx="14" fill="url(#bioBg)" stroke="url(#bioBorder)" stroke-width="1.3"/>
+    <text x="24" y="32" fill="#FACC15" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8">🎓 ข้อมูลการศึกษาและตัวตนนักพัฒนา</text>
+    <line x1="24" y1="44" x2="540" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="24" y="70" fill="#E2E8F0" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="14.5" font-weight="600">
+      นักศึกษาและนักพัฒนาซอฟต์แวร์ <tspan fill="#38BDF8">คณะวิทยาศาสตร์ ม.อ. หาดใหญ่</tspan>
+    </text>
+    <text x="24" y="94" fill="#94A3B8" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="13.5">
+      มุ่งเน้นการผสาน <tspan fill="#FACC15" font-weight="600">การคำนวณทางวิทยาศาสตร์ (Scientific Computing)</tspan> เข้ากับ
+    </text>
+    <text x="24" y="114" fill="#94A3B8" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="13.5">
+      การพัฒนาเว็บแอปพลิเคชันสมัยใหม่ ระบบอัตโนมัติ และการแสดงผลข้อมูล 3 มิติ
+    </text>
+
+    <g transform="translate(24, 134)">
+      <rect width="250" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+      <text x="12" y="18" fill="#38BDF8" font-family="'Noto Sans Thai', 'Segoe UI', sans-serif" font-size="11" font-weight="700">สังกัดสถาบัน</text>
+      <text x="12" y="34" fill="#E2E8F0" font-family="'Noto Sans Thai', 'Segoe UI', sans-serif" font-size="12">คณะวิทยาศาสตร์ ม.อ. หาดใหญ่</text>
+
+      <rect x="264" width="252" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+      <text x="276" y="18" fill="#FACC15" font-family="'Noto Sans Thai', 'Segoe UI', sans-serif" font-size="11" font-weight="700">สถานะความร่วมมือ</text>
+      <circle cx="282" cy="30" r="4" fill="#10B981"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="292" y="34" fill="#10B981" font-family="'Noto Sans Thai', 'Segoe UI', sans-serif" font-size="12" font-weight="700">เปิดรับโปรเจกต์และงานวิจัยร่วม</text>
+    </g>
+  </g>
+
+  <g transform="translate(606, 14)">
+    <rect x="7" y="7" width="564" height="196" rx="14" fill="#003C71" fill-opacity="0.32" stroke="#FACC15" stroke-opacity="0.35"/>
+    <rect width="564" height="196" rx="14" fill="url(#bioBg)" stroke="url(#bioBorder)" stroke-width="1.3"/>
+    <text x="24" y="32" fill="#38BDF8" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8">🔬 ด้านที่เชี่ยวชาญและกำลังพัฒนา</text>
+    <line x1="24" y1="44" x2="540" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+    <g transform="translate(24, 66)" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="13">
+      <circle cx="6" cy="-4" r="3.5" fill="#FACC15"/>
+      <text x="20" y="0" fill="#E2E8F0" font-weight="700">การคำนวณทางวิทยาศาสตร์</text>
+      <text x="275" y="0" fill="#94A3B8" font-size="12">Python • Numerical Modeling</text>
+
+      <circle cx="6" cy="28" r="3.5" fill="#38BDF8"/>
+      <text x="20" y="32" fill="#E2E8F0" font-weight="700">พัฒนาเว็บและระบบ API</text>
+      <text x="275" y="32" fill="#94A3B8" font-size="12">TypeScript • React • Next.js</text>
+
+      <circle cx="6" cy="60" r="3.5" fill="#10B981"/>
+      <text x="20" y="64" fill="#E2E8F0" font-weight="700">ระบบอัตโนมัติและคลาวด์</text>
+      <text x="275" y="64" fill="#94A3B8" font-size="12">GitHub Actions • Docker</text>
+
+      <circle cx="6" cy="92" r="3.5" fill="#A855F7"/>
+      <text x="20" y="96" fill="#E2E8F0" font-weight="700">การแสดงผลข้อมูล 3 มิติ</text>
+      <text x="275" y="96" fill="#94A3B8" font-size="12">SVG Engine • GraphQL API</text>
+    </g>
+  </g>
+</svg>

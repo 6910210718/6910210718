@@ -1,0 +1,37 @@
+<svg width="100%" viewBox="0 0 1200 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="repoBg" x1="0" y1="0" x2="564" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081224"/><stop offset="100%" stop-color="#04070F"/>
+    </linearGradient>
+    <linearGradient id="repoBorder" x1="0" y1="0" x2="564" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003C71"/><stop offset="50%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(24, 14)">
+    <rect x="6" y="6" width="564" height="108" rx="12" fill="#003C71" fill-opacity="0.3" stroke="#0284C7" stroke-opacity="0.35"/>
+    <rect width="564" height="108" rx="12" fill="url(#repoBg)" stroke="url(#repoBorder)" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">📦 6910210718 / 6910210718</text>
+    <rect x="442" y="14" width="104" height="20" rx="10" fill="#003C71" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="494" y="27" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PROFILE CORE</text>
+    <text x="20" y="56" fill="#CBD5E1" font-family="-apple-system, 'Noto Sans Thai', 'Segoe UI', sans-serif" font-size="12.5">ระบบโปรไฟล์ 3 มิติอัตโนมัติ ธีมคณะวิทยาศาสตร์ ม.อ. หาดใหญ่</text>
+    <circle cx="25" cy="86" r="4.5" fill="#38BDF8"/>
+    <text x="36" y="90" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">SVG / Automation</text>
+    <text x="210" y="90" fill="#FACC15" font-family="ui-monospace, monospace" font-size="11.5">★ 0   ⑂ 0</text>
+    <text x="544" y="90" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">UPDATED: 1483-03-12</text>
+  </g>  <g transform="translate(606, 14)">
+    <rect width="564" height="108" rx="12" fill="#060B16" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <text x="20" y="34" fill="#64748B" font-family="ui-monospace, 'Noto Sans Thai', monospace" font-size="13" font-weight="700">⚡ พื้นที่รองรับโปรเจกต์ใหม่ #02</text>
+    <text x="20" y="60" fill="#475569" font-family="-apple-system, 'Noto Sans Thai', sans-serif" font-size="12">ซิงก์อัตโนมัติทันทีเมื่อสร้าง Repository สาธารณะใหม่บน GitHub</text>
+    <text x="20" y="88" fill="#0284C7" font-family="ui-monospace, monospace" font-size="11">STATUS: STANDBY • AUTO-SYNC READY</text>
+  </g>  <g transform="translate(24, 138)">
+    <rect width="564" height="108" rx="12" fill="#060B16" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <text x="20" y="34" fill="#64748B" font-family="ui-monospace, 'Noto Sans Thai', monospace" font-size="13" font-weight="700">⚡ พื้นที่รองรับโปรเจกต์ใหม่ #03</text>
+    <text x="20" y="60" fill="#475569" font-family="-apple-system, 'Noto Sans Thai', sans-serif" font-size="12">ซิงก์อัตโนมัติทันทีเมื่อสร้าง Repository สาธารณะใหม่บน GitHub</text>
+    <text x="20" y="88" fill="#0284C7" font-family="ui-monospace, monospace" font-size="11">STATUS: STANDBY • AUTO-SYNC READY</text>
+  </g>  <g transform="translate(606, 138)">
+    <rect width="564" height="108" rx="12" fill="#060B16" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <text x="20" y="34" fill="#64748B" font-family="ui-monospace, 'Noto Sans Thai', monospace" font-size="13" font-weight="700">⚡ พื้นที่รองรับโปรเจกต์ใหม่ #04</text>
+    <text x="20" y="60" fill="#475569" font-family="-apple-system, 'Noto Sans Thai', sans-serif" font-size="12">ซิงก์อัตโนมัติทันทีเมื่อสร้าง Repository สาธารณะใหม่บน GitHub</text>
+    <text x="20" y="88" fill="#0284C7" font-family="ui-monospace, monospace" font-size="11">STATUS: STANDBY • AUTO-SYNC READY</text>
+  </g>
+</svg>

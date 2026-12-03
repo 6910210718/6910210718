@@ -1,6 +1,6 @@
 <!-- True 3D Polyhedron & Cyber HUD Hero -->
 <div align="center">
-  <img width="100%" src="./assets/sci-psu-hero.svg" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
+  <img width="100%" src="./assets/sci-psu-hero.svg?v=2" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
 </div>
 
 <!-- Snappy Kinetic Terminal & Badges -->

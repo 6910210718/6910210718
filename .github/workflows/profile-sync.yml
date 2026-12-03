@@ -23,6 +23,14 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Update Recent Activity Feed on main
+        uses: jamesgeorge007/github-activity-readme@v0.2.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5
+          COMMIT_MSG: "chore(feed): update recent activity"
+
       - name: Generate 3D Holographic Terrain & Telemetry
         run: python3 .github/scripts/generate_3d_holo.py
         env:
@@ -36,7 +44,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Sync 3D Assets to output branch (keep main clean)
+      - name: Sync 3D Assets & Thai README to output branch
         run: |
           mkdir -p dist_out/profile-3d-contrib
           cp -r profile-3d-contrib/. dist_out/profile-3d-contrib/
@@ -58,18 +66,25 @@ jobs:
           cp -r "$GITHUB_WORKSPACE/dist_out/assets/." assets/
           cp -r "$GITHUB_WORKSPACE/dist_out/profile-3d-contrib/." profile-3d-contrib/
 
+          # ซิงก์ส่วน Live Event Stream จาก README.md ไปยัง README.th.md อัตโนมัติ
+          python3 - << 'PY'
+          import os, re
+          main_md = os.path.join(os.environ["GITHUB_WORKSPACE"], "README.md")
+          th_md = "README.th.md"
+          if os.path.exists(main_md) and os.path.exists(th_md):
+              m_txt = open(main_md, encoding="utf-8").read()
+              t_txt = open(th_md, encoding="utf-8").read()
+              m = re.search(r"<!--START_SECTION:activity-->.*?<!--END_SECTION:activity-->", m_txt, re.S)
+              if m:
+                  t_txt = re.sub(r"<!--START_SECTION:activity-->.*?<!--END_SECTION:activity-->", m.group(0), t_txt, flags=re.S)
+                  with open(th_md, "w", encoding="utf-8", newline="\n") as f:
+                      f.write(t_txt)
+          PY
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add assets profile-3d-contrib
-            git commit -m "chore(3d): update 3D assets on output branch"
+            git add assets profile-3d-contrib README.th.md
+            git commit -m "chore(sync): update 3D assets and Thai README on output branch"
             git push origin output
           fi
-
-      - name: Update Recent Activity Feed on main
-        uses: jamesgeorge007/github-activity-readme@v0.2.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          MAX_LINES: 5
-          COMMIT_MSG: "chore(feed): update recent activity"

@@ -1,6 +1,14 @@
+<!-- Language Switcher Bar -->
+<div align="right">
+  <img src="https://img.shields.io/badge/🌐_LANGUAGE-ENGLISH-facc15?style=for-the-badge&labelColor=003c71" alt="English Active" />
+  <a href="https://github.com/6910210718/6910210718/blob/output/README.th.md">
+    <img src="https://img.shields.io/badge/🇹🇭_สลับภาษา-ภาษาไทย_(TH)-0284c7?style=for-the-badge&labelColor=091526" alt="สลับเป็นภาษาไทย" />
+  </a>
+</div>
+
 <!-- Animated Quantum Atom & Cyber HUD Hero -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-hero.svg?v=5" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-hero.svg?v=6" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
 </div>
 
 <!-- Snappy Kinetic Terminal & Badges -->
@@ -15,23 +23,23 @@
 </div>
 
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=5" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
 
 ### 🌐 3D Isometric Contribution Hologram (Live-Extruded)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=5" alt="3D Isometric Contribution Hologram" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=6" alt="3D Isometric Contribution Hologram" />
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=5" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
 
 ### 📊 3D Telemetry & Language Matrix
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=5" alt="3D Telemetry HUD" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=6" alt="3D Telemetry HUD" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=5" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
 
 ### 🏙️ 3D Isometric City Skyline
 <div align="center">
@@ -42,7 +50,7 @@
   </picture>
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=5" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
 
 ### ⚛️ Tech & Scientific Arsenal
 <div align="center">
@@ -58,7 +66,7 @@
 
 </details>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=5" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
 
 ### 🐍 Contribution Snake (SCI-PSU Edition)
 <div align="center">

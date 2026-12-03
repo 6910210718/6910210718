@@ -1,0 +1,41 @@
+<svg width="248" height="40" viewBox="0 0 248 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bttBgTh" x1="0" y1="0" x2="248" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#003C71"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="bttBorderTh" x1="0" y1="0" x2="248" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="bttSweepTh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FACC15" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bttClipTh"><rect x="1" y="1" width="246" height="38" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#bttClipTh)">
+    <rect x="1" y="1" width="246" height="38" rx="19" fill="url(#bttBgTh)"/>
+    <rect x="-120" y="0" width="120" height="2.2" fill="url(#bttSweepTh)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 370,0" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,2; 0,-2.5; 0,2" dur="1.5s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" repeatCount="indefinite"/>
+      <path d="M24 25L30 19L36 25" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M24 19L30 13L36 19" stroke="#FACC15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="128" y="24.5" text-anchor="middle" fill="#F8FAFC" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="13" font-weight="700" letter-spacing="0">กลับขึ้นด้านบนสุด</text>
+    <circle cx="218" cy="20" r="3.5" fill="#FACC15">
+      <animate attributeName="r" values="2.5;4.2;2.5" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="1" y="1" width="246" height="38" rx="19" stroke="url(#bttBorderTh)" stroke-width="1.3"/>
+</svg>

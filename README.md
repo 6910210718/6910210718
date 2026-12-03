@@ -113,7 +113,23 @@
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 <br/>
 
+<!-- Dynamic Back to Top (EN) -->
+<br/>
+<div align="center">
+  <a href="#english-profile">
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top.svg?v=1" alt="Back to Top" />
+  </a>
+</div>
+
+<br/>
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
+<br/>
+
 <a id="thai-profile"></a>
+<details>
+  <summary><b>🇹🇭 เวอร์ชันภาษาไทย (Thai Edition) — คลิกเพื่อเปิด / พับเก็บเนื้อหา</b></summary>
+  <br/>
+
 <!-- แถบปุ่มสลับภาษา -->
 <div align="right">
   <a href="#english-profile">
@@ -224,5 +240,16 @@
   </a>
 </div>
 
-<!-- แบนเนอร์คลื่นด้านล่าง -->
-<img loading="lazy" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060a12,45:003c71,100:ca8a04&height=120&section=footer&text=Our%20Soul%20is%20for%20the%20Benefit%20of%20Mankind&fontSize=16&fontColor=facc15&animation=fadeIn&fontAlignY=68" alt="ปณิธาน ม.อ." />
+<!-- Dynamic Back to Top (TH) -->
+<br/>
+<div align="center">
+  <a href="#english-profile">
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top-th.svg?v=1" alt="กลับขึ้นด้านบนสุด" />
+  </a>
+</div>
+
+</details>
+
+<!-- Fluid Wave Footer -->
+<br/>
+<img loading="lazy" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060a12,45:003c71,100:ca8a04&height=120&section=footer&text=Our%20Soul%20is%20for%20the%20Benefit%20of%20Mankind&fontSize=16&fontColor=facc15&animation=fadeIn&fontAlignY=68" alt="SCI-PSU Footer" />

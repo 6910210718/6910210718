@@ -1,4 +1,3 @@
-@'
 <!-- 1. แบนเนอร์คลื่นเคลื่อนไหวด้านบน -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=6910210718&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20Cool%20Things&descAlignY=58" alt="Header Banner" />

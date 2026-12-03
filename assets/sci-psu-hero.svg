@@ -10,7 +10,7 @@
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.6"/>
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0.9"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="450" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleGrad" x1="56" y1="0" x2="680" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="60%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#FACC15"/>
@@ -51,28 +51,23 @@
 
     <!-- Scientific Atomic / Orbital HUD (Right Side) -->
     <g transform="translate(1015, 130)">
-      <!-- Outer Dashed Radar Ring -->
       <circle r="92" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="8 6" opacity="0.55">
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="30s" repeatCount="indefinite"/>
       </circle>
-      <!-- Middle Gold Ring -->
       <circle r="68" stroke="#FACC15" stroke-width="1.5" stroke-dasharray="40 20 8 20" opacity="0.75">
         <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
       </circle>
-      <!-- Elliptical Science Orbits -->
       <g>
         <ellipse rx="82" ry="30" stroke="#38BDF8" stroke-width="1.2" opacity="0.65" transform="rotate(30)"/>
         <ellipse rx="82" ry="30" stroke="#FACC15" stroke-width="1.2" opacity="0.55" transform="rotate(-30)"/>
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite"/>
       </g>
-      <!-- Orbiting Electron -->
       <g>
         <circle cx="68" cy="0" r="4" fill="#FACC15">
           <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
         </circle>
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
       </g>
-      <!-- Core Nucleus -->
       <circle r="16" fill="#003C71" stroke="#38BDF8" stroke-width="2"/>
       <circle r="6" fill="#FACC15">
         <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
@@ -100,13 +95,13 @@
     </g>
 
     <!-- Main Hero Name -->
-    <text x="56" y="142" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="2">BE4STz</text>
+    <text x="56" y="138" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="1.5">Punnaphong Arandorn</text>
 
     <!-- Faculty & University Subtitle -->
-    <text x="58" y="178" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">FACULTY OF SCIENCE  |  PRINCE OF SONGKLA UNIVERSITY</text>
+    <text x="58" y="176" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">FACULTY OF SCIENCE  |  PRINCE OF SONGKLA UNIVERSITY</text>
 
     <!-- Bottom Telemetry Metadata -->
-    <text x="58" y="216" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1">
+    <text x="58" y="214" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1">
       <tspan fill="#FACC15" font-weight="700">ID:</tspan> 6910210718   •   <tspan fill="#38BDF8" font-weight="700">MOTTO:</tspan> "OUR SOUL IS FOR THE BENEFIT OF MANKIND"
     </text>
   </g>

@@ -27,7 +27,7 @@
 
 ### 🌐 3D Isometric Contribution Hologram (Live-Extruded)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=6" alt="3D Isometric Contribution Hologram" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=8" alt="3D Isometric Contribution Hologram" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />

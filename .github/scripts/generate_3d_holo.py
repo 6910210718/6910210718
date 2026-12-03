@@ -72,21 +72,36 @@ def compute_streaks(days):
     return active, longest
 
 def build_3d_terrain_svg(user):
-    cal = user["contributionsCollection"]["contributionCalendar"]
+    cc = user["contributionsCollection"]
+    cal = cc["contributionCalendar"]
     weeks = cal["weeks"]
     total_contribs = cal["totalContributions"]
     all_days = [d for w in weeks for d in w["contributionDays"]]
     max_day = max([d["contributionCount"] for d in all_days] + [1])
     active_streak, longest_streak = compute_streaks(all_days)
 
-    tile_w = 9.6
-    tile_h = 4.9
-    origin_x = 382.0
-    origin_y = 122.0
-    max_h = 68.0
+    tile_w = 9.2
+    tile_h = 4.7
+    origin_x = 345.0
+    origin_y = 158.0
+    max_h = 92.0
+    slab_d = 14.0
+
+    # 3D Extruded Base Platform Coordinates
+    n_w = len(weeks)
+    p00 = (origin_x, origin_y - tile_h)
+    p10 = (origin_x + n_w * tile_w, origin_y + (n_w - 1) * tile_h)
+    p11 = (origin_x + (n_w - 7) * tile_w, origin_y + (n_w + 6) * tile_h)
+    p01 = (origin_x - 7 * tile_w, origin_y + 6 * tile_h)
+
+    base_top = f"{p00[0]:.1f},{p00[1]:.1f} {p10[0]:.1f},{p10[1]:.1f} {p11[0]:.1f},{p11[1]:.1f} {p01[0]:.1f},{p01[1]:.1f}"
+    base_left = f"{p01[0]:.1f},{p01[1]:.1f} {p11[0]:.1f},{p11[1]:.1f} {p11[0]:.1f},{p11[1]+slab_d:.1f} {p01[0]:.1f},{p01[1]+slab_d:.1f}"
+    base_right = f"{p11[0]:.1f},{p11[1]:.1f} {p10[0]:.1f},{p10[1]:.1f} {p10[0]:.1f},{p10[1]+slab_d:.1f} {p11[0]:.1f},{p11[1]+slab_d:.1f}"
 
     prisms = []
     beacons = []
+    peak_xy = None
+    peak_cnt = -1
 
     for w_idx, week in enumerate(weeks):
         for d_idx, day in enumerate(week["contributionDays"]):
@@ -95,20 +110,24 @@ def build_3d_terrain_svg(user):
             y = origin_y + (w_idx + d_idx) * tile_h
 
             if cnt == 0:
-                h = 2.5
-                c_top, c_left, c_right = "#111C30", "#0B1322", "#080E1A"
+                h = 3.0
+                c_top, c_left, c_right, edge_col = "#101B2E", "#0A1220", "#070D18", "#1E293B"
             else:
                 ratio = math.sqrt(cnt / max_day)
-                h = 7.0 + ratio * max_h
+                h = 14.0 + ratio * max_h
                 if ratio >= 0.72:
-                    c_top, c_left, c_right = "#FACC15", "#CA8A04", "#854D0E"
+                    c_top, c_left, c_right, edge_col = "#FEF08A", "#EAB308", "#A16207", "#FACC15"
                 elif ratio >= 0.38:
-                    c_top, c_left, c_right = "#38BDF8", "#0284C7", "#0369A1"
+                    c_top, c_left, c_right, edge_col = "#7DD3FC", "#0284C7", "#0369A1", "#38BDF8"
                 else:
-                    c_top, c_left, c_right = "#0EA5E9", "#003C71", "#00264D"
+                    c_top, c_left, c_right, edge_col = "#38BDF8", "#004B8D", "#002B54", "#0EA5E9"
 
-            wave_delay = round((w_idx * 0.045 + d_idx * 0.035), 2)
-            pulse_dy = -round(min(7.5, 2.0 + (cnt / max_day) * 5.5), 1)
+            if cnt > peak_cnt:
+                peak_cnt = cnt
+                peak_xy = (x, y - h)
+
+            wave_delay = round((w_idx * 0.04 + d_idx * 0.03), 2)
+            pulse_dy = -round(min(8.5, 2.5 + (cnt / max_day) * 6.0), 1)
 
             top_pts = f"{x:.1f},{y-h-tile_h:.1f} {x+tile_w:.1f},{y-h:.1f} {x:.1f},{y-h+tile_h:.1f} {x-tile_w:.1f},{y-h:.1f}"
             left_pts = f"{x-tile_w:.1f},{y-h:.1f} {x:.1f},{y-h+tile_h:.1f} {x:.1f},{y+tile_h:.1f} {x-tile_w:.1f},{y:.1f}"
@@ -118,85 +137,157 @@ def build_3d_terrain_svg(user):
             if cnt > 0:
                 anim = (
                     f'<animateTransform attributeName="transform" type="translate" '
-                    f'values="0,18; 0,{pulse_dy}; 0,0" dur="3.4s" begin="{wave_delay}s" '
+                    f'values="0,20; 0,{pulse_dy}; 0,0" dur="3.4s" begin="{wave_delay}s" '
                     f'calcMode="spline" keyTimes="0;0.45;1" keySplines="0.16 1 0.3 1; 0.4 0 0.2 1" repeatCount="indefinite"/>'
                 )
 
+            ridge = ""
+            if cnt > 0:
+                ridge = f'<line x1="{x:.1f}" y1="{y-h+tile_h:.1f}" x2="{x:.1f}" y2="{y+tile_h:.1f}" stroke="{edge_col}" stroke-width="0.7" stroke-opacity="0.85"/>'
+
             prisms.append(
                 f'<g>{anim}'
-                f'<polygon points="{left_pts}" fill="{c_left}" stroke="#060B14" stroke-width="0.35"/>'
-                f'<polygon points="{right_pts}" fill="{c_right}" stroke="#060B14" stroke-width="0.35"/>'
-                f'<polygon points="{top_pts}" fill="{c_top}" stroke="#060B14" stroke-width="0.35"/>'
-                f'</g>'
+                f'<polygon points="{left_pts}" fill="{c_left}" stroke="#050912" stroke-width="0.35"/>'
+                f'<polygon points="{right_pts}" fill="{c_right}" stroke="#050912" stroke-width="0.35"/>'
+                f'<polygon points="{top_pts}" fill="{c_top}" stroke="{edge_col}" stroke-width="0.45"/>'
+                f'{ridge}</g>'
             )
 
-            if cnt >= max(2, int(max_day * 0.65)):
+            if cnt > 0:
                 beacons.append(
                     f'<g>'
-                    f'<line x1="{x:.1f}" y1="{y-h:.1f}" x2="{x:.1f}" y2="{y-h-28:.1f}" stroke="#FACC15" stroke-width="1.2" stroke-opacity="0.8">'
-                    f'<animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/></line>'
-                    f'<circle cx="{x:.1f}" cy="{y-h-6:.1f}" r="2.4" fill="#FACC15">'
-                    f'<animateTransform attributeName="transform" type="translate" values="0,0; 0,-26" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/>'
+                    f'<line x1="{x:.1f}" y1="{y-h:.1f}" x2="{x:.1f}" y2="{y-h-34:.1f}" stroke="#FACC15" stroke-width="1.3" stroke-opacity="0.85">'
+                    f'<animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/></line>'
+                    f'<circle cx="{x:.1f}" cy="{y-h-6:.1f}" r="2.4" fill="#FEF08A">'
+                    f'<animateTransform attributeName="transform" type="translate" values="0,0; 0,-32" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/>'
                     f'<animate attributeName="opacity" values="1;0" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/></circle>'
                     f'</g>'
                 )
 
+    lock_reticle = ""
+    if peak_xy and peak_cnt > 0:
+        px, py = peak_xy
+        lock_reticle = f"""
+        <g transform="translate({px:.1f}, {py-12:.1f})">
+          <ellipse rx="22" ry="11" stroke="#FACC15" stroke-width="1.4" stroke-dasharray="6 4" fill="none">
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse rx="14" ry="7" stroke="#38BDF8" stroke-width="1.2" fill="none">
+            <animate attributeName="rx" values="12;18;12" dur="2s" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="6;9;6" dur="2s" repeatCount="indefinite"/>
+          </ellipse>
+          <rect x="-34" y="-32" width="68" height="18" rx="4" fill="#003C71" stroke="#FACC15" stroke-width="1"/>
+          <text x="0" y="-20" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK: {peak_cnt}</text>
+        </g>
+        """
+
+    # Top 5 Active Days Inspector Panel
+    active_days = sorted([d for d in all_days if d["contributionCount"] > 0], key=lambda x: (x["contributionCount"], x["date"]), reverse=True)[:5]
+    spire_rows = []
+    for idx, d in enumerate(active_days):
+        y_r = 165 + idx * 42
+        cnt = d["contributionCount"]
+        dt_str = datetime.strptime(d["date"], "%Y-%m-%d").strftime("%b %d, %Y").upper()
+        bw = max(14.0, (cnt / max_day) * 145.0)
+        col = "#FACC15" if idx == 0 else ("#38BDF8" if idx < 3 else "#0EA5E9")
+        spire_rows.append(
+            f'<g transform="translate(902, {y_r})">'
+            f'<text x="0" y="0" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">#{idx+1} {dt_str}</text>'
+            f'<text x="252" y="0" text-anchor="end" fill="{col}" font-family="ui-monospace, monospace" font-size="11" font-weight="700">{cnt} COMMITS</text>'
+            f'<rect x="0" y="7" width="252" height="7" rx="3.5" fill="#1E293B"/>'
+            f'<rect x="0" y="7" width="{bw * 1.73:.1f}" height="7" rx="3.5" fill="{col}"/>'
+            f'</g>'
+        )
+
+    if not spire_rows:
+        spire_rows.append('<text x="902" y="185" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Awaiting initial commit telemetry...</text>')
+
     now_th = (datetime.now(timezone.utc) + timedelta(hours=7)).strftime("%Y-%m-%d %H:%M ICT")
 
-    return f"""<svg width="100%" viewBox="0 0 1200 445" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg width="100%" viewBox="0 0 1200 490" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="holoBg" x1="0" y1="0" x2="1200" y2="445" gradientUnits="userSpaceOnUse">
+    <linearGradient id="holoBg" x1="0" y1="0" x2="1200" y2="490" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#04070F"/>
       <stop offset="50%" stop-color="#091528"/>
       <stop offset="100%" stop-color="#04070F"/>
     </linearGradient>
-    <linearGradient id="holoBorder" x1="0" y1="0" x2="1200" y2="445" gradientUnits="userSpaceOnUse">
+    <linearGradient id="holoBorder" x1="0" y1="0" x2="1200" y2="490" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#003C71"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#FACC15"/>
     </linearGradient>
     <linearGradient id="sweepBeam" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="holoClip"><rect x="2" y="2" width="1196" height="441" rx="16"/></clipPath>
+    <clipPath id="holoClip"><rect x="2" y="2" width="1196" height="486" rx="16"/></clipPath>
   </defs>
 
   <g clip-path="url(#holoClip)">
-    <rect width="1200" height="445" fill="url(#holoBg)"/>
-    <text x="32" y="38" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">3D ISOMETRIC CONTRIBUTION HOLOGRAM</text>
-    <text x="32" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">KINETIC TERRAIN EXTRUSION • SYNCED: {now_th}</text>
+    <rect width="1200" height="490" fill="url(#holoBg)"/>
 
+    <!-- Title & Sync Status -->
+    <text x="32" y="38" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.5">3D ISOMETRIC COMMIT CITADEL (2026 MATRIX)</text>
+    <text x="32" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">CRYSTAL TERRAIN EXTRUSION • SYNCED: {now_th}</text>
+
+    <!-- Top Right KPI Cards -->
     <g transform="translate(745, 22)">
-      <rect width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <rect width="135" height="44" rx="8" fill="#003C71" fill-opacity="0.5" stroke="#38BDF8" stroke-opacity="0.5"/>
       <text x="14" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">TOTAL 365D</text>
-      <text x="14" y="34" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{total_contribs}</text>
+      <text x="14" y="35" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="16" font-weight="700">{total_contribs}</text>
 
-      <rect x="145" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#FACC15" stroke-opacity="0.45"/>
+      <rect x="145" width="135" height="44" rx="8" fill="#003C71" fill-opacity="0.5" stroke="#FACC15" stroke-opacity="0.5"/>
       <text x="159" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">PEAK DAY</text>
-      <text x="159" y="34" fill="#FACC15" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{max_day} commits</text>
+      <text x="159" y="35" fill="#FACC15" font-family="ui-monospace, monospace" font-size="16" font-weight="700">{max_day} commits</text>
 
-      <rect x="290" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.45"/>
+      <rect x="290" width="135" height="44" rx="8" fill="#003C71" fill-opacity="0.5" stroke="#10B981" stroke-opacity="0.5"/>
       <text x="304" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">BEST STREAK</text>
-      <text x="304" y="34" fill="#10B981" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{longest_streak} days</text>
+      <text x="304" y="35" fill="#10B981" font-family="ui-monospace, monospace" font-size="16" font-weight="700">{longest_streak} days</text>
     </g>
 
-    <g>{''.join(prisms)}</g>
-    <g>{''.join(beacons)}</g>
+    <!-- 3D Extruded Beveled Base Platform -->
+    <g>
+      <polygon points="{base_left}" fill="#071224" stroke="#0284C7" stroke-width="1"/>
+      <polygon points="{base_right}" fill="#040B17" stroke="#FACC15" stroke-width="1" stroke-opacity="0.7"/>
+      <polygon points="{base_top}" fill="#0B172A" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.6"/>
+    </g>
 
-    <polygon points="315,120 382,86 450,120 382,154" fill="url(#sweepBeam)">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 498,254; 0,0" dur="7.5s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
+    <!-- Axis Coordinates -->
+    <text x="365" y="138" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" transform="rotate(27 365 138)">DEC ◄────────── 2026 TIMELINE ──────────► NOV / DEC</text>
+    <text x="275" y="198" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">MON-SUN</text>
+
+    <!-- 3D Crystal Commit Prisms -->
+    <g>{''.join(prisms)}</g>
+
+    <!-- Energy Beacons & Target Reticle -->
+    <g>{''.join(beacons)}</g>
+    {lock_reticle}
+
+    <!-- Holographic Sweep Beam -->
+    <polygon points="280,158 345,125 410,158 345,191" fill="url(#sweepBeam)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 485,248; 0,0" dur="7.5s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
     </polygon>
 
-    <g transform="translate(32, 412)">
-      <rect width="12" height="12" rx="2" fill="#003C71"/><text x="18" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">LOW</text>
-      <rect x="65" width="12" height="12" rx="2" fill="#38BDF8"/><text x="83" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">HIGH</text>
-      <rect x="135" width="12" height="12" rx="2" fill="#FACC15"/><text x="153" y="10" fill="#FACC15" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PEAK SPIRE + BEACON</text>
+    <!-- Right Side Inspector Card: Peak Commit Spires -->
+    <g>
+      <rect x="884" y="102" width="288" height="338" rx="14" fill="#071122" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.6"/>
+      <text x="902" y="130" fill="#FACC15" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">⚡ PEAK COMMIT SPIRES</text>
+      <line x1="902" y1="142" x2="1154" y2="142" stroke="#1E293B" stroke-width="1"/>
+      {''.join(spire_rows)}
+      <line x1="902" y1="382" x2="1154" y2="382" stroke="#1E293B" stroke-width="1"/>
+      <text x="902" y="405" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">COMMITS: <tspan fill="#38BDF8" font-weight="700">{cc["totalCommitContributions"]}</tspan>  •  PRs: <tspan fill="#10B981" font-weight="700">{cc["totalPullRequestContributions"]}</tspan></text>
+      <text x="902" y="424" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">ACTIVE STREAK: <tspan fill="#FACC15" font-weight="700">{active_streak} DAYS</tspan></text>
     </g>
-    <text x="1168" y="422" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">ACTIVE STREAK: {active_streak} DAYS</text>
+
+    <!-- Bottom Legend -->
+    <g transform="translate(32, 460)">
+      <rect width="12" height="12" rx="2" fill="#004B8D"/><text x="18" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">ACTIVE</text>
+      <rect x="75" width="12" height="12" rx="2" fill="#38BDF8"/><text x="93" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">SURGE</text>
+      <rect x="148" width="12" height="12" rx="2" fill="#FACC15"/><text x="166" y="10" fill="#FACC15" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PEAK CITADEL SPIRE + LOCK-ON</text>
+    </g>
   </g>
-  <rect x="2" y="2" width="1196" height="441" rx="16" stroke="url(#holoBorder)" stroke-width="1.3"/>
+  <rect x="2" y="2" width="1196" height="486" rx="16" stroke="url(#holoBorder)" stroke-width="1.4"/>
 </svg>
 """
 

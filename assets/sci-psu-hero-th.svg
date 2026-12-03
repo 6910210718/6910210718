@@ -1,0 +1,191 @@
+<svg width="100%" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04070F"/>
+      <stop offset="50%" stop-color="#09162B"/>
+      <stop offset="100%" stop-color="#050B16"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003C71"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="titleShimmer" x1="-300" y1="0" x2="350" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+      <animate attributeName="x1" values="-350;850;-350" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="250;1450;250" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orbitCyan" x1="-88" y1="0" x2="88" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="orbitGold" x1="-88" y1="0" x2="88" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#003C71" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="psuGlow" cx="0.2" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="#003C71" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#003C71" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="atomCoreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#FACC15" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="proton3D" cx="0.35" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="45%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#854D0E"/>
+    </radialGradient>
+    <radialGradient id="neutron3D" cx="0.35" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#003C71"/>
+    </radialGradient>
+    <radialGradient id="electronHaloGold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="electronHaloCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip"><rect x="2" y="2" width="1196" height="256" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="260" fill="url(#bgGrad)"/>
+    <rect width="1200" height="260" fill="url(#cyberGrid)" opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.1s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    </rect>
+    <rect width="1200" height="260" fill="url(#psuGlow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Quantum Atom Assembly -->
+    <g transform="translate(1015, 130)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="0.65;1" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+        <circle r="120" fill="url(#atomCoreGlow)">
+          <animate attributeName="r" values="108;126;108" dur="3.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="103" stroke="#0284C7" stroke-width="1" stroke-dasharray="3 7" opacity="0.6">
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="95" stroke="#FACC15" stroke-width="1.3" stroke-dasharray="32 16 4 16" opacity="0.55">
+          <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="20s" repeatCount="indefinite"/>
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="54s" repeatCount="indefinite"/>
+          <g transform="rotate(-30)">
+            <ellipse rx="86" ry="27" stroke="url(#orbitCyan)" stroke-width="1.6"/>
+            <g><circle r="4" fill="#FACC15" opacity="0.22"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.0s" begin="-0.16s" repeatCount="indefinite"/></g>
+            <g><circle r="6" fill="#FACC15" opacity="0.45"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.0s" begin="-0.08s" repeatCount="indefinite"/></g>
+            <g><circle r="10" fill="url(#electronHaloGold)"/><circle r="3.4" fill="#FFFFFF"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.0s" repeatCount="indefinite"/></g>
+          </g>
+          <g transform="rotate(30)">
+            <ellipse rx="86" ry="27" stroke="url(#orbitGold)" stroke-width="1.6"/>
+            <g><circle r="4" fill="#38BDF8" opacity="0.22"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.6s" begin="-1.36s" repeatCount="indefinite"/></g>
+            <g><circle r="6" fill="#38BDF8" opacity="0.45"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.6s" begin="-1.28s" repeatCount="indefinite"/></g>
+            <g><circle r="10" fill="url(#electronHaloCyan)"/><circle r="3.4" fill="#FFFFFF"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.6s" begin="-1.2s" repeatCount="indefinite"/></g>
+          </g>
+          <g transform="rotate(90)">
+            <ellipse rx="86" ry="27" stroke="url(#orbitCyan)" stroke-width="1.6"/>
+            <g><circle r="4" fill="#FACC15" opacity="0.22"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.3s" begin="-2.46s" repeatCount="indefinite"/></g>
+            <g><circle r="6" fill="#FACC15" opacity="0.45"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.3s" begin="-2.38s" repeatCount="indefinite"/></g>
+            <g><circle r="10" fill="url(#electronHaloGold)"/><circle r="3.4" fill="#FFFFFF"/><animateMotion path="M -86,0 A 86,27 0 1,0 86,0 A 86,27 0 1,0 -86,0" dur="3.3s" begin="-2.3s" repeatCount="indefinite"/></g>
+          </g>
+        </g>
+        <circle r="14" stroke="#38BDF8" stroke-width="1.3" fill="none">
+          <animate attributeName="r" values="14;38" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.9;0" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="14" stroke="#FACC15" stroke-width="1.1" fill="none">
+          <animate attributeName="r" values="14;38" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.8;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.95;1.07;0.95" dur="2.6s" repeatCount="indefinite"/>
+          <circle cx="-5" cy="-4" r="7" fill="url(#neutron3D)"/>
+          <circle cx="5" cy="-4" r="7" fill="url(#proton3D)"/>
+          <circle cx="-5" cy="5" r="7" fill="url(#proton3D)"/>
+          <circle cx="5" cy="5" r="7" fill="url(#neutron3D)"/>
+          <circle cx="0" cy="-6" r="6.5" fill="url(#proton3D)"/>
+          <circle cx="0" cy="1" r="7.5" fill="url(#neutron3D)"/>
+          <circle cx="0" cy="0" r="4.5" fill="url(#proton3D)"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Holographic Scan Beam -->
+    <g>
+      <rect x="0" y="-14" width="1200" height="14" fill="url(#scanGrad)" opacity="0.22"/>
+      <rect x="0" y="0" width="1200" height="2" fill="url(#scanGrad)"/>
+      <animateTransform attributeName="transform" type="translate" values="0,12; 0,248; 0,12" dur="5.5s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 24 44 L 24 24 L 44 24" stroke="#38BDF8" stroke-width="2" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="14,14; 0,0" dur="0.7s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    </path>
+    <path d="M 1176 44 L 1176 24 L 1156 24" stroke="#FACC15" stroke-width="2" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="-14,14; 0,0" dur="0.7s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    </path>
+    <path d="M 24 216 L 24 236 L 44 236" stroke="#38BDF8" stroke-width="2" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="14,-14; 0,0" dur="0.7s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    </path>
+    <path d="M 1176 216 L 1176 236 L 1156 236" stroke="#FACC15" stroke-width="2" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="-14,-14; 0,0" dur="0.7s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    </path>
+
+    <!-- Status Pill -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.1s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="36,46; 56,46" dur="0.65s" begin="0.1s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <rect width="315" height="28" rx="14" fill="#003C71" fill-opacity="0.6" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.55"/>
+      <circle cx="18" cy="14" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19" fill="#E2E8F0" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="13" font-weight="600" letter-spacing="0.8">คณะวิทยาศาสตร์ ม.อ. • วิทยาเขตหาดใหญ่</text>
+    </g>
+
+    <!-- Thai Display Name -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="-22,0; 0,0" dur="0.75s" begin="0.2s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <text x="56" y="138" fill="url(#titleShimmer)" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="50" font-weight="800" letter-spacing="1">ปุณณพงศ์ อรัญดร</text>
+    </g>
+
+    <!-- Thai Faculty & University -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.32s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="-16,0; 0,0" dur="0.75s" begin="0.32s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <text x="58" y="177" fill="#CBD5E1" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="18" font-weight="600" letter-spacing="1.2">คณะวิทยาศาสตร์  |  มหาวิทยาลัยสงขลานครินทร์</text>
+    </g>
+
+    <!-- Thai Motto & Student ID -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.44s" fill="freeze"/>
+      <text x="58" y="214" fill="#94A3B8" font-family="'Noto Sans Thai', 'Segoe UI', Tahoma, sans-serif" font-size="14" letter-spacing="0.5">
+        <tspan fill="#FACC15" font-weight="700">รหัสนักศึกษา:</tspan> 6910210718   •   <tspan fill="#38BDF8" font-weight="700">ปณิธาน:</tspan> "ประโยชน์ของเพื่อนมนุษย์ เป็นกิจที่หนึ่ง"
+      </text>
+    </g>
+  </g>
+  <rect x="2" y="2" width="1196" height="256" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

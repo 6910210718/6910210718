@@ -107,8 +107,8 @@ def build_3d_terrain_svg(user):
                 else:
                     c_top, c_left, c_right = "#0EA5E9", "#003C71", "#00264D"
 
-            delay = round((w_idx * 0.06 + d_idx * 0.04) % 4.0, 2)
-            pulse_dy = -round(min(6.0, 1.5 + (cnt / max_day) * 5.0), 1)
+            wave_delay = round((w_idx * 0.045 + d_idx * 0.035), 2)
+            pulse_dy = -round(min(7.5, 2.0 + (cnt / max_day) * 5.5), 1)
 
             top_pts = f"{x:.1f},{y-h-tile_h:.1f} {x+tile_w:.1f},{y-h:.1f} {x:.1f},{y-h+tile_h:.1f} {x-tile_w:.1f},{y-h:.1f}"
             left_pts = f"{x-tile_w:.1f},{y-h:.1f} {x:.1f},{y-h+tile_h:.1f} {x:.1f},{y+tile_h:.1f} {x-tile_w:.1f},{y:.1f}"
@@ -116,7 +116,11 @@ def build_3d_terrain_svg(user):
 
             anim = ""
             if cnt > 0:
-                anim = f'<animateTransform attributeName="transform" type="translate" values="0,0; 0,{pulse_dy}; 0,0" dur="3.6s" begin="{delay}s" repeatCount="indefinite"/>'
+                anim = (
+                    f'<animateTransform attributeName="transform" type="translate" '
+                    f'values="0,18; 0,{pulse_dy}; 0,0" dur="3.4s" begin="{wave_delay}s" '
+                    f'calcMode="spline" keyTimes="0;0.45;1" keySplines="0.16 1 0.3 1; 0.4 0 0.2 1" repeatCount="indefinite"/>'
+                )
 
             prisms.append(
                 f'<g>{anim}'
@@ -129,11 +133,11 @@ def build_3d_terrain_svg(user):
             if cnt >= max(2, int(max_day * 0.65)):
                 beacons.append(
                     f'<g>'
-                    f'<line x1="{x:.1f}" y1="{y-h:.1f}" x2="{x:.1f}" y2="{y-h-26:.1f}" stroke="#FACC15" stroke-width="1.2" stroke-opacity="0.75">'
-                    f'<animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.4s" begin="{delay}s" repeatCount="indefinite"/></line>'
-                    f'<circle cx="{x:.1f}" cy="{y-h-6:.1f}" r="2.2" fill="#FACC15">'
-                    f'<animateTransform attributeName="transform" type="translate" values="0,0; 0,-24" dur="2.4s" begin="{delay}s" repeatCount="indefinite"/>'
-                    f'<animate attributeName="opacity" values="1;0" dur="2.4s" begin="{delay}s" repeatCount="indefinite"/></circle>'
+                    f'<line x1="{x:.1f}" y1="{y-h:.1f}" x2="{x:.1f}" y2="{y-h-28:.1f}" stroke="#FACC15" stroke-width="1.2" stroke-opacity="0.8">'
+                    f'<animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/></line>'
+                    f'<circle cx="{x:.1f}" cy="{y-h-6:.1f}" r="2.4" fill="#FACC15">'
+                    f'<animateTransform attributeName="transform" type="translate" values="0,0; 0,-26" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="opacity" values="1;0" dur="2.2s" begin="{wave_delay}s" repeatCount="indefinite"/></circle>'
                     f'</g>'
                 )
 
@@ -142,18 +146,18 @@ def build_3d_terrain_svg(user):
     return f"""<svg width="100%" viewBox="0 0 1200 445" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="holoBg" x1="0" y1="0" x2="1200" y2="445" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#091426"/>
-      <stop offset="100%" stop-color="#050811"/>
+      <stop offset="0%" stop-color="#04070F"/>
+      <stop offset="50%" stop-color="#091528"/>
+      <stop offset="100%" stop-color="#04070F"/>
     </linearGradient>
     <linearGradient id="holoBorder" x1="0" y1="0" x2="1200" y2="445" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#003C71"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#FACC15"/>
     </linearGradient>
     <linearGradient id="sweepBeam" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="holoClip"><rect x="2" y="2" width="1196" height="441" rx="16"/></clipPath>
@@ -162,18 +166,18 @@ def build_3d_terrain_svg(user):
   <g clip-path="url(#holoClip)">
     <rect width="1200" height="445" fill="url(#holoBg)"/>
     <text x="32" y="38" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">3D ISOMETRIC CONTRIBUTION HOLOGRAM</text>
-    <text x="32" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">REAL-TIME TERRAIN EXTRUSION • SYNCED: {now_th}</text>
+    <text x="32" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">KINETIC TERRAIN EXTRUSION • SYNCED: {now_th}</text>
 
     <g transform="translate(745, 22)">
-      <rect width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <rect width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.45"/>
       <text x="14" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">TOTAL 365D</text>
       <text x="14" y="34" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{total_contribs}</text>
 
-      <rect x="145" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#FACC15" stroke-opacity="0.4"/>
+      <rect x="145" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#FACC15" stroke-opacity="0.45"/>
       <text x="159" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">PEAK DAY</text>
       <text x="159" y="34" fill="#FACC15" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{max_day} commits</text>
 
-      <rect x="290" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.4"/>
+      <rect x="290" width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.45"/>
       <text x="304" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">BEST STREAK</text>
       <text x="304" y="34" fill="#10B981" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{longest_streak} days</text>
     </g>
@@ -182,7 +186,7 @@ def build_3d_terrain_svg(user):
     <g>{''.join(beacons)}</g>
 
     <polygon points="315,120 382,86 450,120 382,154" fill="url(#sweepBeam)">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 498,254; 0,0" dur="8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 498,254; 0,0" dur="7.5s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
     </polygon>
 
     <g transform="translate(32, 412)">
@@ -218,15 +222,16 @@ def build_3d_telemetry_svg(user):
     lang_bars = []
     for idx, (lname, lval) in enumerate(sorted_langs):
         pct = round((lval / total_l) * 100, 1)
-        bar_w = max(8.0, (lval / total_l) * 340.0)
+        bar_w = max(8.0, (lval / total_l) * 340.0 * 0.82)
         y_off = 58 + idx * 28
         col = palette[idx % len(palette)]
+        b_delay = round(0.15 + idx * 0.12, 2)
         lang_bars.append(
             f'<text x="24" y="{y_off}" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">{lname}</text>'
             f'<text x="465" y="{y_off}" text-anchor="end" fill="{col}" font-family="ui-monospace, monospace" font-size="12" font-weight="700">{pct}%</text>'
             f'<rect x="125" y="{y_off-10}" width="280" height="8" rx="4" fill="#1E293B"/>'
-            f'<rect x="125" y="{y_off-10}" width="{bar_w*0.82:.1f}" height="8" rx="4" fill="{col}">'
-            f'<animate attributeName="width" from="0" to="{bar_w*0.82:.1f}" dur="1.2s" fill="freeze"/></rect>'
+            f'<rect x="125" y="{y_off-10}" width="0" height="8" rx="4" fill="{col}">'
+            f'<animate attributeName="width" values="0;{bar_w:.1f}" dur="1.1s" begin="{b_delay}s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/></rect>'
         )
 
     if not lang_bars:
@@ -235,17 +240,16 @@ def build_3d_telemetry_svg(user):
     return f"""<svg width="100%" viewBox="0 0 1200 225" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="panelGrad" x1="0" y1="0" x2="600" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#091526"/>
-      <stop offset="100%" stop-color="#050811"/>
+      <stop offset="0%" stop-color="#091526"/><stop offset="100%" stop-color="#050811"/>
     </linearGradient>
     <linearGradient id="edgeCyan" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#003C71"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#FACC15"/>
+      <stop offset="0%" stop-color="#003C71"/><stop offset="50%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#FACC15"/>
     </linearGradient>
   </defs>
 
-  <g transform="translate(24, 12)">
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="24,24; 24,12" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
     <rect x="8" y="8" width="556" height="196" rx="14" fill="#003C71" fill-opacity="0.35" stroke="#0284C7" stroke-opacity="0.4"/>
     <rect width="556" height="196" rx="14" fill="url(#panelGrad)" stroke="url(#edgeCyan)" stroke-width="1.3"/>
     <text x="24" y="32" fill="#FACC15" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.4">⚡ LIVE GITHUB TELEMETRY</text>
@@ -269,7 +273,9 @@ def build_3d_telemetry_svg(user):
     </g>
   </g>
 
-  <g transform="translate(612, 12)">
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.15s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="612,24; 612,12" dur="0.75s" begin="0.15s" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1" fill="freeze"/>
     <rect x="8" y="8" width="556" height="196" rx="14" fill="#003C71" fill-opacity="0.35" stroke="#FACC15" stroke-opacity="0.35"/>
     <rect width="556" height="196" rx="14" fill="url(#panelGrad)" stroke="url(#edgeCyan)" stroke-width="1.3"/>
     <text x="24" y="32" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.4">🧬 LANGUAGE DISTRIBUTION MATRIX</text>
@@ -285,4 +291,3 @@ if __name__ == "__main__":
         f.write(build_3d_terrain_svg(user_data))
     with open(os.path.join(OUT_DIR, "3d-telemetry.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_3d_telemetry_svg(user_data))
-    print("Generated 3D holographic SVGs successfully.")

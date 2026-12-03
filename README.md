@@ -164,14 +164,14 @@
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 <br/>
 
-<a id="thai-profile"></a>
 <details>
   <summary><b>🇹🇭 เวอร์ชันภาษาไทย (Thai Edition) — คลิกเพื่อเปิด / พับเก็บเนื้อหา</b></summary>
+  <a id="thai-profile"></a>
   <br/>
 
 <!-- แถบปุ่มสลับภาษา -->
 <div align="right">
-  <a href="#english-profile">
+  <a href="https://github.com/6910210718">
     <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-switch.svg?v=1" alt="Switch to English" />
   </a>
   <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-active.svg?v=1" alt="ใช้งานภาษาไทยอยู่" />

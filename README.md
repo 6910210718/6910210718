@@ -1,25 +1,25 @@
-<!-- Venom Cyber Header -->
+<!-- Animated Atomic & Cyber HUD Hero -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050811,50:0f172a,100:06b6d4&height=220&section=header&text=&fontSize=52&fontColor=38bdf8&animation=twinkling&fontAlignY=42&desc=%E2%9A%A1%20SYSTEM%20ARCHITECT%20%7C%20FULL-STACK%20%26%20AUTOMATION&descAlignY=64&descSize=16" alt="Header Banner" />
+  <img width="100%" src="./assets/sci-psu-hero.svg" alt="SCI-PSU Hero HUD" />
 </div>
 
-<!-- Terminal Typing Prompt & HUD Badges -->
+<!-- Snappy Kinetic Terminal & Badges -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&background=0D111700&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92++%5B6910210718%5D;%24+status+--live+%E2%86%92+Building+Secure+%26+Automated+Systems;%24+stack+--core+%E2%86%92+Full-Stack+%7C+Cloud+%7C+DevSecOps" alt="Terminal Prompt" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=900&color=FACC15&background=0D111700&center=true&vCenter=true&width=720&lines=%E2%96%B8+Scientific+Computing+%26+Full-Stack+Engineering;%E2%96%B8+Building+Automated%2C+Secure+%26+Modern+Systems;%E2%96%B8+Faculty+of+Science+%E2%80%A2+Prince+of+Songkla+University" alt="Kinetic Terminal" />
   <br/>
+  <img src="https://img.shields.io/badge/SCI--PSU-HAT%20YAI-facc15?style=for-the-badge&labelColor=003c71" alt="SCI-PSU Hat Yai" />
   <a href="https://github.com/6910210718">
-    <img src="https://komarev.com/ghpvc/?username=6910210718&color=06b6d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=6910210718&color=003c71&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   </a>
   <a href="https://github.com/=followers">
-    <img src="https://img.shields.io/github/followers/=for-the-badge&color=0284c7&labelColor=0f172a" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/=for-the-badge&color=eab308&labelColor=0d1117" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-10b981?style=for-the-badge&labelColor=0f172a" alt="System Online" />
 </div>
 
 <br/>
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:06b6d4,100:050811&height=3" alt="" />
+<img width="100%" src="./assets/pulse-divider.svg" alt="" />
 
-### 🏙️ 3D Cyber Skyline
+### 🏙️ 3D Contribution Skyline
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/main/profile-3d-contrib/profile-night-view.svg" />
@@ -28,28 +28,28 @@
   </picture>
 </div>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:06b6d4,100:050811&height=3" alt="" />
+<img width="100%" src="./assets/pulse-divider.svg" alt="" />
 
-### 🛠️ Tech Arsenal
+### ⚛️ Tech & Scientific Arsenal
 <div align="center">
-  <img loading="lazy" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,go,docker,postgres,git,linux,vscode&perline=12" alt="Tech Stack" />
+  <img loading="lazy" src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,go,docker,postgres,git,linux,vscode&perline=12" alt="Tech Stack" />
 </div>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:06b6d4,100:050811&height=3" alt="" />
+<img width="100%" src="./assets/pulse-divider.svg" alt="" />
 
-### 📊 Telemetry & Analytics
+### 📊 Telemetry & Research Metrics
 <div align="center">
-  <img loading="lazy" height="175em" src="https://github-readme-stats.vercel.app/api?username=6910210718&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=06b6d4&text_color=c9d1d9&hide_border=true&cache_seconds=3600" alt="GitHub Stats" />
-  <img loading="lazy" height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6910210718&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&hide_border=true&cache_seconds=3600" alt="Top Languages" />
+  <img loading="lazy" height="175em" src="https://github-readme-stats.vercel.app/api?username=6910210718&show_icons=true&bg_color=0d1117&title_color=facc15&icon_color=38bdf8&text_color=e2e8f0&hide_border=true&cache_seconds=3600" alt="GitHub Stats" />
+  <img loading="lazy" height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6910210718&layout=compact&bg_color=0d1117&title_color=facc15&text_color=e2e8f0&hide_border=true&cache_seconds=3600" alt="Top Languages" />
   <br/>
-  <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" alt="GitHub Streak" />
+  <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:06b6d4,100:050811&height=3" alt="" />
+<img width="100%" src="./assets/pulse-divider.svg" alt="" />
 
 ### 📈 30-Day Activity Pulse
 <div align="center">
-  <img loading="lazy" src="https://github-readme-activity-graph.vercel.app/graph?username=6910210718&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&area_color=06b6d4&hide_border=true" alt="Activity Graph" />
+  <img loading="lazy" src="https://github-readme-activity-graph.vercel.app/graph?username=6910210718&bg_color=0d1117&color=facc15&line=38bdf8&point=facc15&area=true&area_color=003c71&hide_border=true" alt="Activity Graph" />
 </div>
 
 <details open>
@@ -61,9 +61,9 @@
 
 </details>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:06b6d4,100:050811&height=3" alt="" />
+<img width="100%" src="./assets/pulse-divider.svg" alt="" />
 
-### 🐍 Contribution Snake
+### 🐍 Contribution Snake (SCI-PSU Edition)
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg" />
@@ -72,5 +72,5 @@
   </picture>
 </div>
 
-<!-- Venom Cyber Footer -->
-<img loading="lazy" width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:06b6d4,50:0f172a,100:050811&height=120&section=footer" alt="Footer Banner" />
+<!-- Fluid Wave Footer -->
+<img loading="lazy" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060a12,45:003c71,100:ca8a04&height=120&section=footer&text=Our%20Soul%20is%20for%20the%20Benefit%20of%20Mankind&fontSize=16&fontColor=facc15&animation=fadeIn&fontAlignY=68" alt="SCI-PSU Footer" />

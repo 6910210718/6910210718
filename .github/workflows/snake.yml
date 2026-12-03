@@ -1,21 +1,31 @@
 name: Generate Snake Animation
+
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */12 * * *"
   workflow_dispatch:
-permissions:
-  contents: write
+
+permissions: {}
+
+concurrency:
+  group: profile-snake-sync
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=eab308&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#003c71
+            dist/github-contribution-grid-snake-dark.svg?color_snake=facc15&color_dots=#161b22,#00284d,#004b8d,#0284c7,#38bdf8
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

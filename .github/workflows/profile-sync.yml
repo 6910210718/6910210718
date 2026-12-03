@@ -18,7 +18,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -28,6 +28,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          OUT_DIR: dist_out/assets
 
       - name: Generate 3D Contribution Skyline
         uses: yoshi389111/github-profile-3d-contrib@v0.7.1
@@ -35,17 +36,37 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit 3D Assets if changed
+      - name: Sync 3D Assets to output branch (keep main clean)
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain assets profile-3d-contrib)" ]; then
-            git add assets profile-3d-contrib
-            git commit -m "chore(3d): update 3D holographic terrain and telemetry"
-            git push
+          mkdir -p dist_out/profile-3d-contrib
+          cp -r profile-3d-contrib/. dist_out/profile-3d-contrib/
+          rm -rf profile-3d-contrib
+
+          git fetch origin output || true
+          if git show-ref --verify --quiet refs/remotes/origin/output; then
+            git worktree add /tmp/out origin/output
+            cd /tmp/out
+            git checkout -B output
+          else
+            git worktree add --detach /tmp/out
+            cd /tmp/out
+            git checkout --orphan output
+            git rm -rf . || true
           fi
 
-      - name: Update Recent Activity Feed
+          mkdir -p assets profile-3d-contrib
+          cp -r "$GITHUB_WORKSPACE/dist_out/assets/." assets/
+          cp -r "$GITHUB_WORKSPACE/dist_out/profile-3d-contrib/." profile-3d-contrib/
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add assets profile-3d-contrib
+            git commit -m "chore(3d): update 3D assets on output branch"
+            git push origin output
+          fi
+
+      - name: Update Recent Activity Feed on main
         uses: jamesgeorge007/github-activity-readme@v0.2.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 USERNAME = os.environ.get("USERNAME", "6910210718")
+OUT_DIR = os.environ.get("OUT_DIR", "assets")
 
 QUERY = """
 query($login: String!) {
@@ -160,12 +161,9 @@ def build_3d_terrain_svg(user):
 
   <g clip-path="url(#holoClip)">
     <rect width="1200" height="445" fill="url(#holoBg)"/>
-
-    <!-- Header Telemetry -->
     <text x="32" y="38" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">3D ISOMETRIC CONTRIBUTION HOLOGRAM</text>
     <text x="32" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">REAL-TIME TERRAIN EXTRUSION • SYNCED: {now_th}</text>
 
-    <!-- Top Right KPI Pills -->
     <g transform="translate(745, 22)">
       <rect width="135" height="42" rx="8" fill="#003C71" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.4"/>
       <text x="14" y="18" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">TOTAL 365D</text>
@@ -180,22 +178,13 @@ def build_3d_terrain_svg(user):
       <text x="304" y="34" fill="#10B981" font-family="ui-monospace, monospace" font-size="15" font-weight="700">{longest_streak} days</text>
     </g>
 
-    <!-- 3D Isometric Terrain -->
-    <g>
-      {''.join(prisms)}
-    </g>
+    <g>{''.join(prisms)}</g>
+    <g>{''.join(beacons)}</g>
 
-    <!-- Gold Energy Beacons -->
-    <g>
-      {''.join(beacons)}
-    </g>
-
-    <!-- Diagonal Isometric Laser Scan -->
     <polygon points="315,120 382,86 450,120 382,154" fill="url(#sweepBeam)">
       <animateTransform attributeName="transform" type="translate" values="0,0; 498,254; 0,0" dur="8s" repeatCount="indefinite"/>
     </polygon>
 
-    <!-- Bottom Legend -->
     <g transform="translate(32, 412)">
       <rect width="12" height="12" rx="2" fill="#003C71"/><text x="18" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">LOW</text>
       <rect x="65" width="12" height="12" rx="2" fill="#38BDF8"/><text x="83" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">HIGH</text>
@@ -241,7 +230,7 @@ def build_3d_telemetry_svg(user):
         )
 
     if not lang_bars:
-        lang_bars.append('<text x="24" y="80" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">Initializing repository language telemetry...</text>')
+        lang_bars.append('<text x="24" y="80" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">Ready to track repository languages...</text>')
 
     return f"""<svg width="100%" viewBox="0 0 1200 225" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -256,11 +245,8 @@ def build_3d_telemetry_svg(user):
     </linearGradient>
   </defs>
 
-  <!-- Left 3D Extruded Panel: GitHub Telemetry -->
   <g transform="translate(24, 12)">
-    <!-- 3D Depth Shadow Block -->
     <rect x="8" y="8" width="556" height="196" rx="14" fill="#003C71" fill-opacity="0.35" stroke="#0284C7" stroke-opacity="0.4"/>
-    <!-- Main Card Face -->
     <rect width="556" height="196" rx="14" fill="url(#panelGrad)" stroke="url(#edgeCyan)" stroke-width="1.3"/>
     <text x="24" y="32" fill="#FACC15" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.4">⚡ LIVE GITHUB TELEMETRY</text>
 
@@ -283,7 +269,6 @@ def build_3d_telemetry_svg(user):
     </g>
   </g>
 
-  <!-- Right 3D Extruded Panel: Language Matrix -->
   <g transform="translate(612, 12)">
     <rect x="8" y="8" width="556" height="196" rx="14" fill="#003C71" fill-opacity="0.35" stroke="#FACC15" stroke-opacity="0.35"/>
     <rect width="556" height="196" rx="14" fill="url(#panelGrad)" stroke="url(#edgeCyan)" stroke-width="1.3"/>
@@ -294,10 +279,10 @@ def build_3d_telemetry_svg(user):
 """
 
 if __name__ == "__main__":
-    os.makedirs("assets", exist_ok=True)
+    os.makedirs(OUT_DIR, exist_ok=True)
     user_data = fetch_github_data()
-    with open("assets/3d-holo-contrib.svg", "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(OUT_DIR, "3d-holo-contrib.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_3d_terrain_svg(user_data))
-    with open("assets/3d-telemetry.svg", "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(OUT_DIR, "3d-telemetry.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_3d_telemetry_svg(user_data))
-    print("Successfully generated 3D holographic terrain & telemetry SVGs.")
+    print("Generated 3D holographic SVGs successfully.")

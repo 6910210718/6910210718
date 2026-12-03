@@ -1,11 +1,11 @@
 <!-- True 3D Polyhedron & Cyber HUD Hero -->
 <div align="center">
-  <img width="100%" src="./assets/sci-psu-hero.svg?v=2" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
+  <img width="100%" src="./assets/sci-psu-hero.svg?v=3" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
 </div>
 
 <!-- Snappy Kinetic Terminal & Badges -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=900&color=FACC15&background=0D111700&center=true&vCenter=true&width=720&lines=%E2%96%B8+Punnaphong+Arandorn+%E2%80%A2+Faculty+of+Science%2C+PSU+Hat+Yai;%E2%96%B8+Scientific+Computing+%7C+Full-Stack+%7C+3D+Data+Visualization;%E2%96%B8+Automated+%26+Zero-Trust+Cloud+Workflows" alt="Kinetic Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=900&color=FACC15&background=0D111700&center=true&vCenter=true&width=860&lines=%E2%96%B8+Punnaphong+Arandorn+%E2%80%A2+Faculty+of+Science%2C+PSU+Hat+Yai;%E2%96%B8+Scientific+Computing+%7C+Full-Stack+%7C+3D+Data+Visualization;%E2%96%B8+Automated+%26+Zero-Trust+Cloud+Workflows" alt="Kinetic Terminal" />
   <br/>
   <img src="https://img.shields.io/badge/SCI--PSU-HAT%20YAI-facc15?style=for-the-badge&labelColor=003c71" alt="SCI-PSU Hat Yai" />
   <a href="https://github.com/6910210718">

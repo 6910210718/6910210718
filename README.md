@@ -8,7 +8,7 @@
 
 <!-- Animated Quantum Atom & Cyber HUD Hero -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-hero.svg?v=6" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-hero.svg?v=10" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
 </div>
 
 <!-- Snappy Kinetic Terminal & Badges -->
@@ -23,34 +23,50 @@
 </div>
 
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
-### 🌐 3D Isometric Contribution Hologram (Live-Extruded)
+### 🧬 About & Academic Focus
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=8" alt="3D Isometric Contribution Hologram" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-bio.svg?v=10" alt="Academic & Developer Profile" />
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
+
+### 🚀 Featured Repositories & Workspaces
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=10" alt="Featured Repositories" />
+  <br/>
+  <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_REPO-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
+
+### 🌐 3D Isometric Commit Citadel (Live-Extruded)
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=10" alt="3D Isometric Commit Citadel" />
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 📊 3D Telemetry & Language Matrix
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=6" alt="3D Telemetry HUD" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=10" alt="3D Telemetry HUD" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🏙️ 3D Isometric City Skyline
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=9" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=9" alt="3D Contribution Skyline" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=10" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=10" alt="3D Contribution Skyline" />
   </picture>
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### ⚛️ Tech & Scientific Arsenal
 <div align="center">
@@ -66,7 +82,7 @@
 
 </details>
 
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=6" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🐍 Contribution Snake (SCI-PSU Edition)
 <div align="center">
@@ -75,6 +91,21 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
     <img loading="lazy" alt="Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
   </picture>
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
+
+### 📡 Connect & Academic Collaboration
+<div align="center">
+  <a href="mailto:6910210718@email.psu.ac.th">
+    <img src="https://img.shields.io/badge/PSU_MAIL-6910210718%40email.psu.ac.th-facc15?style=for-the-badge&logo=gmail&logoColor=white&labelColor=003c71" alt="PSU Student Email" />
+  </a>
+  <a href="https://github.com/=repositories">
+    <img src="https://img.shields.io/badge/ALL_REPOSITORIES-EXPLORE_CODE-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="Explore Repositories" />
+  </a>
+  <a href="https://github.com/6910210718">
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW_%406910210718-10b981?style=for-the-badge&logo=github&labelColor=091526" alt="Follow on GitHub" />
+  </a>
 </div>
 
 <!-- Fluid Wave Footer -->

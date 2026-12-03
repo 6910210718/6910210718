@@ -1,0 +1,37 @@
+<svg width="100%" viewBox="0 0 1200 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyanSurge" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="goldSurge" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#FACC15" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="9" x2="1200" y2="9" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="180" y1="9" x2="1020" y2="9" stroke="#003C71" stroke-width="1.6" stroke-opacity="0.7"/>
+
+  <!-- Left -> Right Cyan Surge -->
+  <rect x="-220" y="7.5" width="220" height="3" rx="1.5" fill="url(#cyanSurge)">
+    <animate attributeName="x" values="-220;1200" dur="3.4s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right -> Left Gold Surge -->
+  <rect x="1200" y="7.5" width="220" height="3" rx="1.5" fill="url(#goldSurge)">
+    <animate attributeName="x" values="1200;-220" dur="3.4s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Diamond Core Reactor -->
+  <g transform="translate(600, 9)">
+    <polygon points="0,-6 8,0 0,6 -8,0" fill="#091526" stroke="#38BDF8" stroke-width="1.2">
+      <animate attributeName="stroke" values="#38BDF8;#FACC15;#38BDF8" dur="3.4s" repeatCount="indefinite"/>
+    </polygon>
+    <circle r="2.2" fill="#FACC15">
+      <animate attributeName="r" values="1.8;3.6;1.8" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

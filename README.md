@@ -6,6 +6,7 @@
     <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-switch.svg?v=2" alt="สลับเป็นภาษาไทย" />
   </a>
 </div>
+
 <!-- Animated Quantum Atom & Cyber HUD Hero -->
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/sci-psu-hero.svg?v=10" alt="Punnaphong Arandorn - SCI-PSU 3D Hero" />
@@ -36,7 +37,9 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=10" alt="Featured Repositories" />
   <br/>
+<!--START_SECTION:repo_buttons_en-->
   <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_REPO-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+<!--END_SECTION:repo_buttons_en-->
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
@@ -73,30 +76,19 @@
   <img loading="lazy" src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,go,docker,postgres,git,linux,vscode&perline=12" alt="Tech Stack" />
 </div>
 
-<details open>
-  <summary><b>⚡ Live Event Stream (Auto-Synced)</b></summary>
-  <br/>
-
+### ⚡ Live Event Stream (Auto-Synced)
 <!--START_SECTION:activity-->
+- ⚡ Syncing latest GitHub activity...
 <!--END_SECTION:activity-->
-
-<!-- Dynamic Back to Top (TH) -->
-<br/>
-<div align="center">
-  <a href="https://github.com/6910210718">
-    <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top-th.svg?v=3" alt="กลับขึ้นด้านบนสุด" />
-  </a>
-</div>
-</details>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🐍 Contribution Snake (SCI-PSU Edition)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
-    <img loading="lazy" alt="Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=10" />
+    <img loading="lazy" alt="Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=10" />
   </picture>
 </div>
 
@@ -107,56 +99,13 @@
   <a href="mailto:6910210718@email.psu.ac.th">
     <img src="https://img.shields.io/badge/PSU_MAIL-6910210718%40email.psu.ac.th-facc15?style=for-the-badge&logo=gmail&logoColor=white&labelColor=003c71" alt="PSU Student Email" />
   </a>
-  <a href="https://github.com/=repositories">
+  <a href="https://github.com/6910210718?tab=repositories">
     <img src="https://img.shields.io/badge/ALL_REPOSITORIES-EXPLORE_CODE-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="Explore Repositories" />
   </a>
   <a href="https://github.com/6910210718">
     <img src="https://img.shields.io/badge/GITHUB-FOLLOW_%406910210718-10b981?style=for-the-badge&logo=github&labelColor=091526" alt="Follow on GitHub" />
   </a>
 </div>
-
-<br/>
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
-<br/>
-
-<br/>
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
-
-### 🐍 เกมงูเก็บแต้ม Commit (เวอร์ชัน คณะวิทย์ ม.อ.)
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
-    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-<img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
-
-### 📡 ช่องทางติดต่อและความร่วมมือทางวิชาการ
-<div align="center">
-  <a href="mailto:6910210718@email.psu.ac.th">
-    <img src="https://img.shields.io/badge/PSU_MAIL-6910210718%40email.psu.ac.th-facc15?style=for-the-badge&logo=gmail&logoColor=white&labelColor=003c71" alt="อีเมลนักศึกษา ม.อ." />
-  </a>
-  <a href="https://github.com/=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-ALL_PROJECTS-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="ดูโปรเจกต์ทั้งหมด" />
-  </a>
-  <a href="https://github.com/6910210718">
-    <img src="https://img.shields.io/badge/GITHUB-FOLLOW_%406910210718-10b981?style=for-the-badge&logo=github&labelColor=091526" alt="ติดตามบน GitHub" />
-  </a>
-</div>
-
-<!-- Dynamic Back to Top (TH) -->
-<br/>
-<div align="center">
-  <a href="https://github.com/6910210718">
-    <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top-th.svg?v=3" alt="กลับขึ้นด้านบนสุด" />
-  </a>
-</div>
-</details>
 
 <!-- Dynamic Back to Top (EN) -->
 <br/>
@@ -173,14 +122,13 @@
 <details>
   <summary><b>🇹🇭 เวอร์ชันภาษาไทย (Thai Edition) — คลิกเพื่อเปิด / พับเก็บเนื้อหา</b></summary>
   <h3 id="thai-profile">🇹🇭 โปรไฟล์เวอร์ชันภาษาไทย (Thai Edition)</h3>
-  <br/>
 
 <!-- แถบปุ่มสลับภาษา -->
 <div align="right">
   <a href="https://github.com/6910210718">
-    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-switch.svg?v=1" alt="Switch to English" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-switch.svg?v=2" alt="Switch to English" />
   </a>
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-active.svg?v=1" alt="ใช้งานภาษาไทยอยู่" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-th-active.svg?v=2" alt="ใช้งานภาษาไทยอยู่" />
 </div>
 
 <!-- แบนเนอร์ 3D Quantum Atom เวอร์ชันภาษาไทย -->
@@ -213,7 +161,9 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=10" alt="ผลงานและโปรเจกต์เด่น" />
   <br/>
+<!--START_SECTION:repo_buttons_th-->
   <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_PROJECT-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+<!--END_SECTION:repo_buttons_th-->
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
@@ -250,30 +200,19 @@
   <img loading="lazy" src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,go,docker,postgres,git,linux,vscode&perline=12" alt="เทคโนโลยีที่ใช้งาน" />
 </div>
 
-<details open>
-  <summary><b>⚡ ความเคลื่อนไหวล่าสุดบน GitHub (ซิงก์อัตโนมัติ)</b></summary>
-  <br/>
-
+### ⚡ ความเคลื่อนไหวล่าสุดบน GitHub (ซิงก์อัตโนมัติ)
 <!--START_SECTION:activity_th-->
+- ⚡ กำลังซิงก์ความเคลื่อนไหวล่าสุดบน GitHub...
 <!--END_SECTION:activity_th-->
-
-<!-- Dynamic Back to Top (TH) -->
-<br/>
-<div align="center">
-  <a href="https://github.com/6910210718">
-    <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top-th.svg?v=3" alt="กลับขึ้นด้านบนสุด" />
-  </a>
-</div>
-</details>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🐍 เกมงูเก็บแต้ม Commit (เวอร์ชัน คณะวิทย์ ม.อ.)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
-    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=10" />
+    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=10" />
   </picture>
 </div>
 
@@ -284,7 +223,7 @@
   <a href="mailto:6910210718@email.psu.ac.th">
     <img src="https://img.shields.io/badge/PSU_MAIL-6910210718%40email.psu.ac.th-facc15?style=for-the-badge&logo=gmail&logoColor=white&labelColor=003c71" alt="อีเมลนักศึกษา ม.อ." />
   </a>
-  <a href="https://github.com/=repositories">
+  <a href="https://github.com/6910210718?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-ALL_PROJECTS-38bdf8?style=for-the-badge&logo=github&labelColor=091526" alt="ดูโปรเจกต์ทั้งหมด" />
   </a>
   <a href="https://github.com/6910210718">
@@ -299,6 +238,7 @@
     <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-back-to-top-th.svg?v=3" alt="กลับขึ้นด้านบนสุด" />
   </a>
 </div>
+
 </details>
 
 <!-- Fluid Wave Footer -->

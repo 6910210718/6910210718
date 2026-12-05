@@ -157,9 +157,9 @@
 ### 🐍 Contribution Snake (SCI-PSU Edition)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612052214" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052214" />
-    <img loading="lazy" alt="Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052214" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612052310" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052310" />
+    <img loading="lazy" alt="Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052310" />
   </picture>
 </div>
 
@@ -358,9 +358,9 @@
 ### 🐍 เกมงูเก็บแต้ม Commit (เวอร์ชัน คณะวิทย์ ม.อ.)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612052214" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052214" />
-    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052214" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612052310" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052310" />
+    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612052310" />
   </picture>
 </div>
 

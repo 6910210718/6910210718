@@ -1,9 +1,9 @@
 <!--START_SECTION:hero_dynamic_en-->
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052340" alt="Punnaphong Arandorn Quantum Core Dynamic Banner" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052343" alt="Punnaphong Arandorn Quantum Core Dynamic Banner" width="100%" />
 </picture>
 </div>
 <!--END_SECTION:hero_dynamic_en-->
@@ -42,7 +42,7 @@
 
 ### 🚀 Featured Repositories & Workspaces
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=202612052340" alt="Featured Repositories" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=202612052343" alt="Featured Repositories" />
   <br/>
 <!--START_SECTION:repo_buttons_en-->
 <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_REPO-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
@@ -51,14 +51,14 @@
 <!--START_SECTION:repo_directory_en-->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052340" />
-    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" alt="Animated Divider" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052343" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" alt="Animated Divider" width="100%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612052340" />
-    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052340" alt="Animated Repository Showcase" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612052343" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052343" alt="Animated Repository Showcase" width="100%" />
   </picture>
   <br />
   <p>
@@ -131,34 +131,34 @@
 <!--START_SECTION:bento_dashboard_en-->
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" alt="Animated Divider" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" alt="Animated Divider" width="100%" />
 </picture>
 </div>
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en.svg?v=202612052340" alt="Language DNA Telemetry" width="428" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-en.svg?v=202612052343" alt="Language DNA Telemetry" width="428" />
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en.svg?v=202612052340" alt="10-Day Coding Velocity" width="428" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-en.svg?v=202612052343" alt="10-Day Coding Velocity" width="428" />
 </picture>
 </p>
 <!--END_SECTION:bento_dashboard_en-->
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052340" alt="3D Isometric Commit Citadel" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052343" alt="3D Isometric Commit Citadel" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 📊 3D Telemetry & Language Matrix
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052340" alt="3D Telemetry HUD" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052343" alt="3D Telemetry HUD" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub Streak" />
 </div>
@@ -168,9 +168,9 @@
 ### 🏙️ 3D Isometric City Skyline
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052340" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052340" alt="3D Contribution Skyline" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052343" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052343" alt="3D Contribution Skyline" />
   </picture>
 </div>
 
@@ -231,7 +231,7 @@
 <!--START_SECTION:hero_dynamic_th-->
 <div align="center">
   
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" alt="เส้นคั่นเรืองแสงเคลื่อนไหว" width="100%" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" alt="เส้นคั่นเรืองแสงเคลื่อนไหว" width="100%" />
 </div>
 <!--END_SECTION:hero_dynamic_th-->
 
@@ -273,7 +273,7 @@
 
 ### 🚀 ผลงานและโปรเจกต์เด่น (Featured Repositories)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=202612052340" alt="ผลงานและโปรเจกต์เด่น" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=202612052343" alt="ผลงานและโปรเจกต์เด่น" />
   <br/>
 <!--START_SECTION:repo_buttons_th-->
 <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_PROJECT-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
@@ -282,14 +282,14 @@
 <!--START_SECTION:repo_directory_th-->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052340" />
-    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" alt="Animated Divider" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052343" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" alt="Animated Divider" width="100%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-light.svg?v=202612052340" />
-    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052340" alt="ดัชนีคลังโปรเจกต์เคลื่อนไหว" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-light.svg?v=202612052343" />
+    <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052343" alt="ดัชนีคลังโปรเจกต์เคลื่อนไหว" width="100%" />
   </picture>
   <br />
   <p>
@@ -360,14 +360,14 @@
 
 ### 🌐 โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ (อัปเดตสด)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052340" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052343" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 📊 มาตรวัดข้อมูลและสัดส่วนภาษาโปรแกรม 3 มิติ
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052340" alt="มาตรวัดข้อมูล 3 มิติ" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052343" alt="มาตรวัดข้อมูล 3 มิติ" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="สถิติความต่อเนื่อง" />
 </div>
@@ -377,9 +377,9 @@
 ### 🏙️ เส้นขอบฟ้าเมือง 3 มิติ (3D Isometric City Skyline)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052340" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052340" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052340" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052343" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052343" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052343" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
   </picture>
 </div>
 
@@ -439,14 +439,14 @@
 <!--START_SECTION:footer_dynamic-->
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052340" alt="Animated Divider" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052343" alt="Animated Divider" width="100%" />
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave.svg?v=202612052340" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave-light.svg?v=202612052340" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave.svg?v=202612052340" alt="Animated Footer Wave" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave.svg?v=202612052343" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave-light.svg?v=202612052343" />
+  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/footer-wave.svg?v=202612052343" alt="Animated Footer Wave" width="100%" />
 </picture>
 </div>
 <!--END_SECTION:footer_dynamic-->

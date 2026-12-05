@@ -40,59 +40,84 @@
 
     <!-- 3D Spherical Gradients for Quantum Nucleus & Luminous Electrons -->
     <radialGradient id="atomAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#CA8A04" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.30"/>
+      <stop offset="52%" stop-color="#CA8A04" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#003C71" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="shellGrad" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#0284C7" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.18"/>
+    <radialGradient id="shellGlass" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.08"/>
+      <stop offset="88%" stop-color="#003C71" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.28"/>
     </radialGradient>
 
-    <radialGradient id="nucleonBlue" cx="32%" cy="28%" r="70%">
-      <stop offset="0%" stop-color="#E0F2FE"/>
-      <stop offset="35%" stop-color="#38BDF8"/>
-      <stop offset="80%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#003C71"/>
+    <radialGradient id="shellSpecular" cx="30%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="nucleonGold" cx="32%" cy="28%" r="70%">
-      <stop offset="0%" stop-color="#FEF9C3"/>
-      <stop offset="38%" stop-color="#FACC15"/>
-      <stop offset="82%" stop-color="#EAB308"/>
-      <stop offset="100%" stop-color="#A16207"/>
+    <radialGradient id="nucleonBlue" cx="30%" cy="26%" r="72%" fx="28%" fy="24%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="30%" stop-color="#38BDF8"/>
+      <stop offset="76%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#00284D"/>
+    </radialGradient>
+
+    <radialGradient id="nucleonGold" cx="30%" cy="26%" r="72%" fx="28%" fy="24%">
+      <stop offset="0%" stop-color="#FEFCE8"/>
+      <stop offset="32%" stop-color="#FACC15"/>
+      <stop offset="78%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#854D0E"/>
     </radialGradient>
 
     <radialGradient id="electronCyanHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95"/>
-      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="electronGoldHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0.95"/>
-      <stop offset="40%" stop-color="#FACC15" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#FEFCE8" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#FACC15" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="orbitCyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.15"/>
+    <linearGradient id="orbitCyanFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.35"/>
     </linearGradient>
 
-    <linearGradient id="orbitGold" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#CA8A04" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.15"/>
+    <linearGradient id="orbitCyanBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#003C71" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.30"/>
     </linearGradient>
 
-    <linearGradient id="orbitMix" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#CA8A04" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.2"/>
+    <linearGradient id="orbitGoldFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CA8A04" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#FEF9C3" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="orbitGoldBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CA8A04" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#A16207" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="orbitMixFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#CA8A04" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="orbitMixBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#CA8A04" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.25"/>
     </linearGradient>
 
     <pattern id="cyberGrid" width="44" height="44" patternUnits="userSpaceOnUse">
@@ -109,6 +134,14 @@
 
     <filter id="glowSoft" x="-25%" y="-25%" width="150%" height="150%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowIntense" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -144,21 +177,27 @@
       0% { transform: scale(1); opacity: 0.9; }
       80%, 100% { transform: scale(2.7); opacity: 0; }
     }
-    @keyframes spinCW {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
     @keyframes coreFloat {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-5px); }
     }
-    @keyframes nucleusBreath {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.06); }
+    @keyframes nucleusSpinA {
+      0% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(180deg) scale(1.06); }
+      100% { transform: rotate(360deg) scale(1); }
     }
-    @keyframes shellGlow {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
+    @keyframes nucleusSpinB {
+      0% { transform: rotate(360deg) scale(1.04); }
+      50% { transform: rotate(180deg) scale(0.95); }
+      100% { transform: rotate(0deg) scale(1.04); }
+    }
+    @keyframes gyroWobble {
+      0%, 100% { transform: rotate(-16deg) scaleY(1); }
+      50% { transform: rotate(-11deg) scaleY(1.12); }
+    }
+    @keyframes shockwave3D {
+      0% { transform: scale(0.28); opacity: 0.85; }
+      100% { transform: scale(1.15); opacity: 0; }
     }
     @keyframes roleCycle {
       0% { opacity: 0; transform: translateY(14px); }
@@ -186,10 +225,12 @@
     .border-runner { stroke-dasharray: 220 420; animation: borderPulse 9s linear infinite; }
     .ping-ring { transform-origin: 68px 50px; animation: radarPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite; }
 
-    .ring-outer { transform-origin: 1016px 178px; animation: spinCW 36s linear infinite; }
     .core-bob { animation: coreFloat 5.2s ease-in-out infinite; }
-    .nucleus { transform-origin: 1016px 178px; animation: nucleusBreath 3.2s ease-in-out infinite; }
-    .shell-pulse { animation: shellGlow 3.2s ease-in-out infinite; }
+    .nuc-layer-front { transform-origin: 1016px 178px; animation: nucleusSpinA 9s linear infinite; }
+    .nuc-layer-back { transform-origin: 1016px 178px; animation: nucleusSpinB 12s linear infinite; }
+    .gyro-3d { transform-origin: 1016px 178px; animation: gyroWobble 7s ease-in-out infinite; }
+    .wave-3d-1 { transform-origin: 1016px 178px; animation: shockwave3D 4.2s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+    .wave-3d-2 { transform-origin: 1016px 178px; animation: shockwave3D 4.2s cubic-bezier(0.16, 1, 0.3, 1) infinite 2.1s; }
 
     .role-item { opacity: 0; animation: roleCycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     .role-1 { animation-delay: 0s; }
@@ -210,145 +251,145 @@
   <!-- Main Glass Frame -->
   <rect x="6" y="6" width="1188" height="344" rx="22" fill="url(#bgGrad)" stroke="#CBD5E1" stroke-width="1.5"/>
 
-  <g clip-path="url(#cardClip)">
-    <g class="grid-anim">
-      <rect x="0" y="0" width="1288" height="444" fill="url(#cyberGrid)"/>
-    </g>
-    <circle class="orb-a" cx="240" cy="70" r="240" fill="url(#orbCyan)"/>
-    <circle class="orb-b" cx="990" cy="260" r="260" fill="url(#orbGold)"/>
-    <circle class="orb-a" cx="850" cy="60" r="190" fill="url(#orbCyan)"/>
-    <rect class="scanner" x="0" y="0" width="240" height="356" fill="url(#scanBeam)"/>
-
-    <circle class="star-1" cx="780" cy="64" r="2.2" fill="#0284C7"/>
-    <circle class="star-2" cx="835" cy="296" r="2.4" fill="#CA8A04"/>
-    <circle class="star-3" cx="735" cy="148" r="1.8" fill="#0EA5E9"/>
-    <circle class="star-2" cx="1142" cy="62" r="2.2" fill="#0284C7"/>
-  </g>
-
-  <!-- Quantum HUD Corner Brackets -->
-  <path d="M26 42 L26 24 L44 24" fill="none" stroke="#0284C7" stroke-opacity="0.72" stroke-width="2"/>
-  <path d="M1156 24 L1174 24 L1174 42" fill="none" stroke="#CA8A04" stroke-opacity="0.72" stroke-width="2"/>
-  <path d="M26 314 L26 332 L44 332" fill="none" stroke="#0284C7" stroke-opacity="0.72" stroke-width="2"/>
-  <path d="M1156 332 L1174 332 L1174 314" fill="none" stroke="#CA8A04" stroke-opacity="0.72" stroke-width="2"/>
-
-  <!-- Animated Neon Border Flow -->
-  <rect class="border-runner" x="6" y="6" width="1188" height="344" rx="22" fill="none" stroke="url(#borderFlow)" stroke-width="2.4" filter="url(#glowSoft)"/>
-
-  <!-- Top Live Status & Sync Pills -->
-  <g>
-    <rect x="48" y="34" width="356" height="32" rx="16" fill="#E0F2FE" fill-opacity="0.92" stroke="#003C71" stroke-opacity="0.65" stroke-width="1"/>
-    <circle class="ping-ring" cx="68" cy="50" r="5" fill="#22C55E"/>
-    <circle cx="68" cy="50" r="4.5" fill="#22C55E"/>
-    <text x="84" y="55" class="font-mono" font-size="12.5" font-weight="600" fill="#003C71" letter-spacing="0.8">SCI-PSU · QUANTUM CORE · ONLINE</text>
-  </g>
-
-  <g>
-    <rect x="418" y="34" width="218" height="32" rx="16" fill="#FEF9C3" fill-opacity="0.9" stroke="#CA8A04" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#A16207" letter-spacing="0.6">SYNCED 06 Dec 06:40 ICT</text>
-  </g>
-
-  <!-- Unified Identity Block -->
-  <text x="52" y="118" class="font-main" font-size="45" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.4">Punnaphong Arandorn</text>
-  <text x="54" y="146" class="font-mono" font-size="14" font-weight="600" fill="#334155" letter-spacing="1.1">FACULTY OF SCIENCE | PRINCE OF SONGKLA UNIVERSITY</text>
-  <text x="54" y="170" class="font-mono" font-size="12.5" font-weight="600" fill="#A16207" letter-spacing="0.5">ID: 6910210718  ·  @BE4STz  ·  MOTTO: &quot;OUR SOUL IS FOR THE BENEFIT OF MANKIND&quot;</text>
-
-  <!-- Dynamic Kinetic Role Transition Box -->
-  <rect x="52" y="190" width="764" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
-  <g clip-path="url(#roleClip)">
-    <text x="72" y="215" class="font-mono" font-size="13.5" font-weight="700" fill="#A16207">&gt;_</text>
-    <text x="98" y="215" class="font-mono role-item role-1" font-size="13.5" font-weight="600" fill="#003C71" letter-spacing="0.6">COMPUTER SCIENCE · SCI-PSU HAT YAI</text>
-    <text x="98" y="215" class="font-mono role-item role-2" font-size="13.5" font-weight="600" fill="#0284C7" letter-spacing="0.6">FULL-STACK &amp; AUTOMATION WORKFLOW ARCHITECT</text>
-    <text x="98" y="215" class="font-mono role-item role-3" font-size="13.5" font-weight="600" fill="#B45309" letter-spacing="0.6">DRONEBOT · EMBEDDED &amp; OBJECT-ORIENTED SYSTEMS</text>
-    <text x="98" y="215" class="font-mono role-item role-4" font-size="13.5" font-weight="600" fill="#0369A1" letter-spacing="0.6">REAL-TIME 3D TELEMETRY &amp; ADAPTIVE GITHUB ENGINE</text>
-  </g>
-  <rect class="prog-bar" x="54" y="227" width="760" height="2.5" rx="1.25" fill="url(#borderFlow)"/>
-
-  <!-- 4 Staggered Live Telemetry Stat Chips -->
-  <g class="chip-1">
-    <rect x="52" y="246" width="136" height="76" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="70" y="272" class="font-mono" font-size="10.5" font-weight="700" fill="#475569" letter-spacing="0.8">TOTAL REPOS</text>
-    <text x="70" y="305" class="font-main" font-size="25" font-weight="800" fill="#0F172A">6</text>
-  </g>
-
-  <g class="chip-2">
-    <rect x="202" y="246" width="136" height="76" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#003C71" stroke-opacity="0.65" stroke-width="1"/>
-    <text x="220" y="272" class="font-mono" font-size="10.5" font-weight="700" fill="#0284C7" letter-spacing="0.8">PUBLIC</text>
-    <text x="220" y="305" class="font-main" font-size="25" font-weight="800" fill="#0284C7">1</text>
-  </g>
-
-  <g class="chip-3">
-    <rect x="352" y="246" width="136" height="76" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#CA8A04" stroke-opacity="0.6" stroke-width="1"/>
-    <text x="370" y="272" class="font-mono" font-size="10.5" font-weight="700" fill="#A16207" letter-spacing="0.8">PRIVATE</text>
-    <text x="370" y="305" class="font-main" font-size="25" font-weight="800" fill="#A16207">5</text>
-  </g>
-
-  <g class="chip-4">
-    <rect x="502" y="246" width="314" height="76" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="520" y="272" class="font-mono" font-size="10.5" font-weight="700" fill="#475569" letter-spacing="0.8">ACTIVE STACK</text>
-    <text x="520" y="303" class="font-mono" font-size="13.5" font-weight="700" fill="#0F172A">TypeScript · Java · PowerShell</text>
-  </g>
-
-  <!-- Right-Side Refined Classic 3-Orbit SCI-PSU Quantum Atom -->
+  <!-- Right-Side True 3D Z-Layered SCI-PSU Quantum Atom -->
   <g class="core-bob">
-    <!-- Soft Ambient Quantum Field -->
-    <circle cx="1016" cy="178" r="120" fill="url(#atomAura)"/>
+    <!-- Layer 1: Ambient 3D Quantum Field & Equatorial Shockwave Ripples -->
+    <circle cx="1016" cy="178" r="126" fill="url(#atomAura)"/>
+    <ellipse class="wave-3d-1" cx="1016" cy="178" rx="108" ry="36" fill="none" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+    <ellipse class="wave-3d-2" cx="1016" cy="178" rx="108" ry="36" fill="none" stroke="#CA8A04" stroke-opacity="0.40" stroke-width="1.2"/>
 
-    <!-- Minimalist Outer Orbital Calibration Ring -->
-    <g class="ring-outer">
-      <circle cx="1016" cy="178" r="108" fill="none" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="3 9"/>
-      <circle cx="1016" cy="70" r="2.8" fill="#0284C7" filter="url(#glowSoft)"/>
-      <circle cx="1016" cy="286" r="2.8" fill="#CA8A04" filter="url(#glowSoft)"/>
-      <circle cx="1124" cy="178" r="2.2" fill="#0EA5E9" fill-opacity="0.75"/>
-      <circle cx="908" cy="178" r="2.2" fill="#CA8A04" fill-opacity="0.75"/>
+    <!-- Layer 2: Back-Hemisphere 3D Orbital Arcs & Gyroscope Gimbal (Occluded Behind Nucleus) -->
+    <g class="gyro-3d">
+      <path d="M 1130,178 A 114,34 0 1,0 902,178" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="4 7"/>
     </g>
-
-    <!-- 3 Harmonic 120-Degree Elliptical Electron Orbits -->
-    <g transform="rotate(-30 1016 178)">
-      <ellipse cx="1016" cy="178" rx="94" ry="34" fill="none" stroke="url(#orbitCyan)" stroke-width="1.8"/>
+    <g transform="rotate(-32 1016 178) translate(1016 178)">
+      <path d="M 96,0 A 96,31 0 1,0 -96,0" fill="none" stroke="url(#orbitCyanBack)" stroke-width="1.25"/>
     </g>
-    <g transform="rotate(30 1016 178)">
-      <ellipse cx="1016" cy="178" rx="94" ry="34" fill="none" stroke="url(#orbitGold)" stroke-width="1.8"/>
+    <g transform="rotate(32 1016 178) translate(1016 178)">
+      <path d="M 96,0 A 96,31 0 1,0 -96,0" fill="none" stroke="url(#orbitGoldBack)" stroke-width="1.25"/>
     </g>
-    <g transform="rotate(90 1016 178)">
-      <ellipse cx="1016" cy="178" rx="94" ry="34" fill="none" stroke="url(#orbitMix)" stroke-width="1.65"/>
+    <g transform="rotate(90 1016 178) translate(1016 178)">
+      <path d="M 96,0 A 96,31 0 1,0 -96,0" fill="none" stroke="url(#orbitMixBack)" stroke-width="1.2"/>
     </g>
 
-    <!-- True Path-Locked Electrons Gliding Smoothly Along Each Ellipse -->
-    <g transform="rotate(-30 1016 178) translate(1016 178)">
+    <!-- Layer 3: 3D Shaded Rotating Nucleon Core Inside Translucent Glass Containment Sphere -->
+    <g class="nuc-layer-back">
+      <circle cx="1008" cy="184" r="7.2" fill="url(#nucleonBlue)" opacity="0.82"/>
+      <circle cx="1024" cy="173" r="7.2" fill="url(#nucleonGold)" opacity="0.82"/>
+      <circle cx="1022" cy="185" r="6.8" fill="url(#nucleonBlue)" opacity="0.78"/>
+    </g>
+
+    <circle cx="1016" cy="178" r="11" fill="#FEF9C3" fill-opacity="0.48" filter="url(#glowIntense)"/>
+
+    <g class="nuc-layer-front">
+      <circle cx="1010" cy="173" r="8.6" fill="url(#nucleonBlue)"/>
+      <circle cx="1023" cy="179" r="8.4" fill="url(#nucleonGold)"/>
+      <circle cx="1014" cy="185" r="8.2" fill="url(#nucleonGold)"/>
+      <circle cx="1016" cy="177" r="6.6" fill="url(#nucleonBlue)"/>
+    </g>
+
+    <!-- 3D Glass Sphere Shell, Specular Highlight & Equatorial Belt -->
+    <circle cx="1016" cy="178" r="26" fill="url(#shellGlass)" stroke="#CA8A04" stroke-opacity="0.52" stroke-width="1.15"/>
+    <ellipse cx="1008" cy="168" rx="12" ry="7" transform="rotate(-28 1008 168)" fill="url(#shellSpecular)"/>
+    <ellipse cx="1016" cy="178" rx="26" ry="8" transform="rotate(-16 1016 178)" fill="none" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Layer 4: Front-Hemisphere 3D Orbital Arcs (Wrapping in Front of the 3D Nucleus) -->
+    <g transform="rotate(-32 1016 178) translate(1016 178)">
+      <path d="M -96,0 A 96,31 0 1,0 96,0" fill="none" stroke="url(#orbitCyanFront)" stroke-width="2.1" filter="url(#glowSoft)"/>
+    </g>
+    <g transform="rotate(32 1016 178) translate(1016 178)">
+      <path d="M -96,0 A 96,31 0 1,0 96,0" fill="none" stroke="url(#orbitGoldFront)" stroke-width="2.1" filter="url(#glowSoft)"/>
+    </g>
+    <g transform="rotate(90 1016 178) translate(1016 178)">
+      <path d="M -96,0 A 96,31 0 1,0 96,0" fill="none" stroke="url(#orbitMixFront)" stroke-width="1.95" filter="url(#glowSoft)"/>
+    </g>
+    <g class="gyro-3d">
+      <path d="M 902,178 A 114,34 0 1,0 1130,178" fill="none" stroke="#CA8A04" stroke-opacity="0.45" stroke-width="1.35"/>
+    </g>
+
+    <!-- Layer 5: 3D Perspective-Scaled Electrons with Luminous Comet Wake Trails -->
+    <!-- Orbit 1 (-32 deg, Cyan) -->
+    <g transform="rotate(-32 1016 178) translate(1016 178)">
       <g>
-        <animateMotion dur="5.2s" repeatCount="indefinite" path="M -94,0 A 94,34 0 1,0 94,0 A 94,34 0 1,0 -94,0"/>
-        <circle cx="0" cy="0" r="11" fill="url(#electronCyanHalo)"/>
-        <circle cx="0" cy="0" r="4.2" fill="#38BDF8" filter="url(#glowSoft)"/>
-        <circle cx="-1" cy="-1" r="1.8" fill="#FFFFFF"/>
+        <animateMotion dur="4.8s" begin="-0.28s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.35;1;0.55;1" keyTimes="0;0.25;0.5;0.75;1" dur="4.8s" begin="-0.28s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="1.6" fill="#38BDF8" opacity="0.32"/>
+        </g>
+      </g>
+      <g>
+        <animateMotion dur="4.8s" begin="-0.14s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.4;1;0.58;1" keyTimes="0;0.25;0.5;0.75;1" dur="4.8s" begin="-0.14s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="2.6" fill="#7DD3FC" opacity="0.58"/>
+        </g>
+      </g>
+      <g>
+        <animateMotion dur="4.8s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.46;1;0.56;1" keyTimes="0;0.25;0.5;0.75;1" dur="4.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.88;1;0.88;0.38;0.88" keyTimes="0;0.25;0.5;0.75;1" dur="4.8s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="12" fill="url(#electronCyanHalo)"/>
+          <circle cx="0" cy="0" r="4.3" fill="#38BDF8" filter="url(#glowIntense)"/>
+          <circle cx="-1.1" cy="-1.1" r="1.9" fill="#FFFFFF"/>
+        </g>
       </g>
     </g>
 
-    <g transform="rotate(30 1016 178) translate(1016 178)">
+    <!-- Orbit 2 (+32 deg, PSU Gold) -->
+    <g transform="rotate(32 1016 178) translate(1016 178)">
       <g>
-        <animateMotion dur="6.0s" begin="-2.1s" repeatCount="indefinite" path="M 94,0 A 94,34 0 1,0 -94,0 A 94,34 0 1,0 94,0"/>
-        <circle cx="0" cy="0" r="11" fill="url(#electronGoldHalo)"/>
-        <circle cx="0" cy="0" r="4.2" fill="#FACC15" filter="url(#glowSoft)"/>
-        <circle cx="-1" cy="-1" r="1.8" fill="#FFFFFF"/>
+        <animateMotion dur="5.6s" begin="-2.08s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.35;1;0.55;1" keyTimes="0;0.25;0.5;0.75;1" dur="5.6s" begin="-2.08s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="1.6" fill="#FACC15" opacity="0.32"/>
+        </g>
+      </g>
+      <g>
+        <animateMotion dur="5.6s" begin="-1.94s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.4;1;0.58;1" keyTimes="0;0.25;0.5;0.75;1" dur="5.6s" begin="-1.94s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="2.6" fill="#FEF08A" opacity="0.58"/>
+        </g>
+      </g>
+      <g>
+        <animateMotion dur="5.6s" begin="-1.8s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.46;1;0.56;1" keyTimes="0;0.25;0.5;0.75;1" dur="5.6s" begin="-1.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.88;1;0.88;0.38;0.88" keyTimes="0;0.25;0.5;0.75;1" dur="5.6s" begin="-1.8s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="12" fill="url(#electronGoldHalo)"/>
+          <circle cx="0" cy="0" r="4.3" fill="#FACC15" filter="url(#glowIntense)"/>
+          <circle cx="-1.1" cy="-1.1" r="1.9" fill="#FFFFFF"/>
+        </g>
       </g>
     </g>
 
+    <!-- Orbit 3 (90 deg, Sky/Gold Harmonic) -->
     <g transform="rotate(90 1016 178) translate(1016 178)">
       <g>
-        <animateMotion dur="6.8s" begin="-4.3s" repeatCount="indefinite" path="M -94,0 A 94,34 0 1,0 94,0 A 94,34 0 1,0 -94,0"/>
-        <circle cx="0" cy="0" r="10" fill="url(#electronCyanHalo)"/>
-        <circle cx="0" cy="0" r="3.8" fill="#7DD3FC" filter="url(#glowSoft)"/>
-        <circle cx="-0.9" cy="-0.9" r="1.6" fill="#FFFFFF"/>
+        <animateMotion dur="6.4s" begin="-4.08s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.35;1;0.55;1" keyTimes="0;0.25;0.5;0.75;1" dur="6.4s" begin="-4.08s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="1.5" fill="#7DD3FC" opacity="0.32"/>
+        </g>
       </g>
-    </g>
-
-    <!-- Translucent Containment Shell & 3D Shaded SCI-PSU Nucleus Cluster -->
-    <circle class="shell-pulse" cx="1016" cy="178" r="24" fill="url(#shellGrad)" stroke="#CA8A04" stroke-opacity="0.48" stroke-width="1"/>
-    <g class="nucleus">
-      <circle cx="1010" cy="183" r="8.2" fill="url(#nucleonBlue)"/>
-      <circle cx="1022" cy="182" r="8.0" fill="url(#nucleonGold)"/>
-      <circle cx="1021" cy="172" r="8.2" fill="url(#nucleonBlue)"/>
-      <circle cx="1011" cy="173" r="8.6" fill="url(#nucleonGold)"/>
-      <circle cx="1016" cy="178" r="5.5" fill="#FEF9C3" fill-opacity="0.55" filter="url(#glowSoft)"/>
+      <g>
+        <animateMotion dur="6.4s" begin="-3.94s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.4;1;0.58;1" keyTimes="0;0.25;0.5;0.75;1" dur="6.4s" begin="-3.94s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="2.4" fill="#BAE6FD" opacity="0.58"/>
+        </g>
+      </g>
+      <g>
+        <animateMotion dur="6.4s" begin="-3.8s" repeatCount="indefinite" path="M -96,0 A 96,31 0 1,0 96,0 A 96,31 0 1,0 -96,0"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.44;1;0.56;1" keyTimes="0;0.25;0.5;0.75;1" dur="6.4s" begin="-3.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.88;1;0.88;0.38;0.88" keyTimes="0;0.25;0.5;0.75;1" dur="6.4s" begin="-3.8s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="11" fill="url(#electronCyanHalo)"/>
+          <circle cx="0" cy="0" r="4.0" fill="#7DD3FC" filter="url(#glowIntense)"/>
+          <circle cx="-1.0" cy="-1.0" r="1.8" fill="#FFFFFF"/>
+        </g>
+      </g>
     </g>
   </g>
 </svg>

@@ -16,25 +16,25 @@
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F8FAFC"/>
       <stop offset="46%" stop-color="#F8FAFC"/>
-      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="74%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#FDE047"/>
     </linearGradient>
 
     <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.13"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
     </linearGradient>
 
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="orbGold" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#FACC15" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#EAB308" stop-opacity="0.06"/>
+      <stop offset="65%" stop-color="#EAB308" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
     </radialGradient>
 
@@ -53,7 +53,7 @@
     </clipPath>
 
     <filter id="glowSoft" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -102,8 +102,8 @@
       50% { transform: translateY(-6px); }
     }
     @keyframes nucleusPulse {
-      0%, 100% { transform: scale(1); opacity: 0.9; }
-      50% { transform: scale(1.14); opacity: 1; }
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.12); opacity: 1; }
     }
     @keyframes roleCycle {
       0% { opacity: 0; transform: translateY(14px); }
@@ -134,7 +134,7 @@
     .ring-outer { transform-origin: 1008px 178px; animation: spinCW 26s linear infinite; }
     .orbit-1 { transform-origin: 1008px 178px; animation: spinCW 9s linear infinite; }
     .orbit-2 { transform-origin: 1008px 178px; animation: spinCCW 11s linear infinite; }
-    .orbit-3 { transform-origin: 1008px 178px; animation: spinCW 13s linear infinite; }
+    .orbit-3 { transform-origin: 1008px 178px; animation: spinCW 13.5s linear infinite; }
     .core-bob { animation: coreFloat 4.8s ease-in-out infinite; }
     .nucleus { transform-origin: 1008px 178px; animation: nucleusPulse 2.8s ease-in-out infinite; }
 
@@ -173,70 +173,70 @@
   </g>
 
   <!-- Quantum HUD Corner Brackets -->
-  <path d="M26 42 L26 24 L44 24" fill="none" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="2"/>
-  <path d="M1156 24 L1174 24 L1174 42" fill="none" stroke="#FACC15" stroke-opacity="0.7" stroke-width="2"/>
-  <path d="M26 314 L26 332 L44 332" fill="none" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="2"/>
-  <path d="M1156 332 L1174 332 L1174 314" fill="none" stroke="#FACC15" stroke-opacity="0.7" stroke-width="2"/>
+  <path d="M26 42 L26 24 L44 24" fill="none" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="2"/>
+  <path d="M1156 24 L1174 24 L1174 42" fill="none" stroke="#FACC15" stroke-opacity="0.72" stroke-width="2"/>
+  <path d="M26 314 L26 332 L44 332" fill="none" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="2"/>
+  <path d="M1156 332 L1174 332 L1174 314" fill="none" stroke="#FACC15" stroke-opacity="0.72" stroke-width="2"/>
 
   <!-- Animated Neon Border Flow -->
   <rect class="border-runner" x="6" y="6" width="1188" height="344" rx="22" fill="none" stroke="url(#borderFlow)" stroke-width="2.4" filter="url(#glowSoft)"/>
 
   <!-- Top Live Status & Sync Pills -->
   <g>
-    <rect x="48" y="34" width="356" height="32" rx="16" fill="#0D1B2E" fill-opacity="0.9" stroke="#0284C7" stroke-opacity="0.7" stroke-width="1"/>
+    <rect x="48" y="34" width="356" height="32" rx="16" fill="#0D1B2E" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1"/>
     <circle class="ping-ring" cx="68" cy="50" r="5" fill="#22C55E"/>
-    <circle cx="68" cy="50" r="4.5" fill="#4ADE80"/>
+    <circle cx="68" cy="50" r="4.5" fill="#22C55E"/>
     <text x="84" y="55" class="font-mono" font-size="12.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.8">SCI-PSU · QUANTUM CORE · ONLINE</text>
   </g>
 
   <g>
-    <rect x="418" y="34" width="218" height="32" rx="16" fill="#131B2E" fill-opacity="0.85" stroke="#FACC15" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#FDE047" letter-spacing="0.6">อัปเดต 06 Dec 06:10 ICT</text>
+    <rect x="418" y="34" width="218" height="32" rx="16" fill="#131B2E" fill-opacity="0.9" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#FDE047" letter-spacing="0.6">อัปเดต 06 Dec 06:35 ICT</text>
   </g>
 
-  <!-- Unified Identity Block (Punnaphong Arandorn · SCI-PSU) -->
-  <text x="52" y="122" class="font-main" font-size="45" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.4" filter="url(#glowSoft)">Punnaphong Arandorn</text>
+  <!-- Unified Identity Block -->
+  <text x="52" y="122" class="font-main" font-size="45" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.4">Punnaphong Arandorn</text>
   <text x="54" y="150" class="font-mono" font-size="14" font-weight="600" fill="#CBD5E1" letter-spacing="1.1">คณะวิทยาศาสตร์ | มหาวิทยาลัยสงขลานครินทร์ (ม.อ. หาดใหญ่)</text>
   <text x="54" y="174" class="font-mono" font-size="12.5" font-weight="600" fill="#FDE047" letter-spacing="0.5">ID: 6910210718  ·  @BE4STz  ·  &quot;ประโยชน์ของเพื่อนมนุษย์เป็นกิจที่หนึ่ง&quot;</text>
 
   <!-- Dynamic Kinetic Role Transition Box -->
-  <rect x="52" y="194" width="760" height="40" rx="10" fill="#0B1628" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="52" y="194" width="760" height="40" rx="10" fill="#0B1526" fill-opacity="0.92" stroke="#1E3A5F" stroke-width="1"/>
   <text x="70" y="219" class="font-mono" font-size="14" font-weight="700" fill="#FACC15">&gt;_</text>
   <g>
     <text x="96" y="219" class="font-mono role-item role-1" font-size="14" font-weight="600" fill="#E0F2FE" letter-spacing="0.6">วิทยาการคอมพิวเตอร์ · คณะวิทยาศาสตร์ ม.อ. (SCI-PSU)</text>
     <text x="96" y="219" class="font-mono role-item role-2" font-size="14" font-weight="600" fill="#7DD3FC" letter-spacing="0.6">FULL-STACK &amp; AUTOMATION WORKFLOW ARCHITECT</text>
     <text x="96" y="219" class="font-mono role-item role-3" font-size="14" font-weight="600" fill="#FDE047" letter-spacing="0.6">DRONEBOT · EMBEDDED &amp; OBJECT-ORIENTED SYSTEMS</text>
-    <text x="96" y="219" class="font-mono role-item role-4" font-size="14" font-weight="600" fill="#38BDF8" letter-spacing="0.6">REAL-TIME 3D TELEMETRY &amp; DYNAMIC GITHUB ENGINE</text>
+    <text x="96" y="219" class="font-mono role-item role-4" font-size="14" font-weight="600" fill="#38BDF8" letter-spacing="0.6">REAL-TIME 3D TELEMETRY &amp; ADAPTIVE GITHUB ENGINE</text>
   </g>
   <rect x="54" y="231" width="756" height="2.6" rx="1.3" fill="#1E293B"/>
   <rect class="prog-bar" x="54" y="231" width="756" height="2.6" rx="1.3" fill="url(#borderFlow)"/>
 
   <!-- Live Telemetry Stat Chips -->
   <g class="chip-1">
-    <rect x="52" y="252" width="132" height="66" rx="12" fill="#0D192B" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1"/>
+    <rect x="52" y="252" width="132" height="66" rx="12" fill="#0D192B" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1"/>
     <text x="66" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="0.9">คลังทั้งหมด</text>
-    <text x="66" y="304" class="font-main" font-size="25" font-weight="800" fill="#F8FAFC">6</text>
+    <text x="66" y="304" class="font-main" font-size="25" font-weight="800" fill="#F1F5F9">6</text>
   </g>
 
   <g class="chip-2">
-    <rect x="196" y="252" width="118" height="66" rx="12" fill="#0D192B" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+    <rect x="196" y="252" width="118" height="66" rx="12" fill="#0D192B" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
     <text x="210" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="0.9">สาธารณะ</text>
     <text x="210" y="304" class="font-main" font-size="25" font-weight="800" fill="#38BDF8">1</text>
   </g>
 
   <g class="chip-3">
-    <rect x="326" y="252" width="118" height="66" rx="12" fill="#0D192B" fill-opacity="0.92" stroke="#EAB308" stroke-opacity="0.5" stroke-width="1"/>
+    <rect x="326" y="252" width="118" height="66" rx="12" fill="#0D192B" fill-opacity="0.94" stroke="#FACC15" stroke-opacity="0.5" stroke-width="1"/>
     <text x="340" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#FDE047" letter-spacing="0.9">ส่วนตัว</text>
     <text x="340" y="304" class="font-main" font-size="25" font-weight="800" fill="#FACC15">5</text>
   </g>
 
   <g class="chip-4">
-    <rect x="456" y="252" width="356" height="66" rx="12" fill="#0D192B" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <rect x="456" y="252" width="356" height="66" rx="12" fill="#0D192B" fill-opacity="0.94" stroke="#334155" stroke-width="1"/>
     <text x="472" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="1">ACTIVE STACK</text>
-    <text x="472" y="302" class="font-mono" font-size="13.5" font-weight="600" fill="#E2E8F0">Python · Java · TypeScript</text>
+    <text x="472" y="302" class="font-mono" font-size="13.5" font-weight="600" fill="#F1F5F9">TypeScript · Java · PowerShell</text>
   </g>
 
-  <!-- Right-Side Hybrid Quantum Atom + Orbital Gyroscope Core -->
+  <!-- Right-Side Hybrid Quantum Atom + 3-Axis Orbital Gyroscope Core -->
   <g class="core-bob">
     <g class="ring-outer">
       <circle cx="1008" cy="178" r="114" fill="none" stroke="#0284C7" stroke-opacity="0.4" stroke-width="1.4" stroke-dasharray="16 10 4 10"/>
@@ -244,7 +244,6 @@
       <circle cx="1008" cy="292" r="4" fill="#FACC15" filter="url(#glowSoft)"/>
     </g>
 
-    <!-- Static Tilted Quantum Ellipses -->
     <g transform="rotate(30 1008 178)">
       <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.6"/>
     </g>
@@ -252,22 +251,28 @@
       <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#FACC15" stroke-opacity="0.62" stroke-width="1.6"/>
     </g>
     <g transform="rotate(90 1008 178)">
-      <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.4"/>
+      <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#7DD3FC" stroke-opacity="0.48" stroke-width="1.4"/>
     </g>
 
-    <!-- Orbiting Quantum Electrons -->
+    <!-- Orbiting Quantum Electrons (3-Axis Dynamic Motion) -->
     <g class="orbit-1">
-      <circle cx="1008" cy="88" r="5" fill="#38BDF8" filter="url(#glowSoft)"/>
+      <circle cx="1008" cy="84" r="5" fill="#38BDF8" filter="url(#glowSoft)"/>
     </g>
     <g class="orbit-2">
+      <circle cx="1089" cy="225" r="4.8" fill="#FACC15" filter="url(#glowSoft)"/>
+    </g>
+    <g class="orbit-3">
+      <circle cx="927" cy="225" r="4.4" fill="#7DD3FC" filter="url(#glowSoft)"/>
+    </g>
+
     <!-- Glowing Multi-Particle Quantum Core Nucleus -->
     <g class="nucleus">
       <circle cx="1008" cy="178" r="24" fill="url(#nucleusGrad)" fill-opacity="0.32" filter="url(#glowSoft)"/>
-      <circle cx="1001" cy="174" r="9.5" fill="#38BDF8" stroke="#E0F2FE" stroke-opacity="0.8" stroke-width="1"/>
-      <circle cx="1015" cy="175" r="9" fill="#FACC15" stroke="#FEF9C3" stroke-opacity="0.8" stroke-width="1"/>
-      <circle cx="1008" cy="185" r="9.5" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.8" stroke-width="1"/>
+      <circle cx="1001" cy="174" r="9.5" fill="#38BDF8" stroke="#E0F2FE" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="1015" cy="175" r="9" fill="#FACC15" stroke="#FEF9C3" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="1008" cy="185" r="9.5" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.85" stroke-width="1"/>
       <circle cx="1008" cy="177" r="5.5" fill="#FEF08A" filter="url(#glowSoft)"/>
     </g>
-    <circle cx="1008" cy="178" r="34" fill="none" stroke="#FACC15" stroke-opacity="0.48" stroke-width="1.1" stroke-dasharray="6 6"/>
+    <circle cx="1008" cy="178" r="34" fill="none" stroke="#FACC15" stroke-opacity="0.52" stroke-width="1.1" stroke-dasharray="6 6"/>
   </g>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 452" width="1200" height="452" role="img" aria-label="Animated Repository Showcase">
   <defs>
     <linearGradient id="deckBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060B17"/>
-      <stop offset="100%" stop-color="#0A1526"/>
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0A192F"/>
     </linearGradient>
     <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
@@ -58,7 +58,7 @@
     <text x="533" y="104.5" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="0.8">PUBLIC</text>
     <text x="54" y="133" class="font-main" font-size="12.5" fill="#94A3B8">Public repository &amp; active development workspace</text>
     <circle cx="57" cy="157" r="4.2" fill="#38BDF8"/>
-    <text x="68" y="161" class="font-mono" font-size="11.5" font-weight="600" fill="#CBD5E1">Workspace</text>
+    <text x="68" y="161" class="font-mono" font-size="11.5" font-weight="600" fill="#CBD5E1">Workspace  ·  ★ 1</text>
     <text x="570" y="161" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">UPDATED 2026-12-05</text>
   </g>
   <g class="repo-card" style="animation-delay:0.08s;">
@@ -118,7 +118,7 @@
     <text x="1113" y="226.5" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#FACC15" letter-spacing="0.8">PRIVATE</text>
     <text x="634" y="255" class="font-main" font-size="12.5" fill="#94A3B8">Private workspace · internal lab &amp; engineering build</text>
     <circle cx="637" cy="279" r="4.2" fill="#F97316"/>
-    <text x="648" y="283" class="font-mono" font-size="11.5" font-weight="600" fill="#CBD5E1">Java</text>
+    <text x="648" y="283" class="font-mono" font-size="11.5" font-weight="600" fill="#CBD5E1">Java  ·  ★ 2</text>
     <text x="1150" y="283" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">UPDATED 2026-12-05</text>
   </g>
   <g class="repo-card" style="animation-delay:0.32s;">

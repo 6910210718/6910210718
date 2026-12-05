@@ -35,25 +35,80 @@
 
 ### 🚀 Featured Repositories & Workspaces
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=202612052221" alt="Featured Repositories" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=202612052248" alt="Featured Repositories" />
   <br/>
 <!--START_SECTION:repo_buttons_en-->
 <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_REPO-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
 <!--END_SECTION:repo_buttons_en-->
+
+<!--START_SECTION:repo_directory_en-->
+<div align="center">
+  <p><strong>📦 Repository Directory & Active Workspaces</strong> &nbsp;·&nbsp; <code>5 Total</code> &nbsp;|&nbsp; <code>🌐 1 Public</code> &nbsp;|&nbsp; <code>🔒 4 Private</code></p>
+  <p>
+  <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/%F0%9F%93%82%206910210718-PUBLIC-0284C7?style=for-the-badge&logo=github&logoColor=FACC15&labelColor=0D1117" alt="6910210718 (Public)" /></a>
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20profile--engine-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="profile-engine (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20310--126--oop-PRIVATE%20%C2%B7%20Java-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="310-126-oop (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech-PRIVATE%20%C2%B7%20TypeScript-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech--prototype-PRIVATE%20%C2%B7%20PowerShell-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech-prototype (Private)" />
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Repository</th>
+        <th align="center">Visibility</th>
+        <th align="center">Language</th>
+        <th align="center">Updated</th>
+      </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td align="left">📂 <a href="https://github.com/6910210718/6910210718"><strong>6910210718/6910210718</strong></a></td>
+      <td align="center"><code>PUBLIC</code></td>
+      <td align="center"><code>—</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/profile-engine</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>—</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/310-126-oop</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>Java</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/dronebot-tech</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center"><code>2026-12-03</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/dronebot-tech-prototype</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>PowerShell</code></td>
+      <td align="center"><code>2026-12-01</code></td>
+    </tr>
+    </tbody>
+  </table>
+</div>
+<!--END_SECTION:repo_directory_en-->
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🌐 3D Isometric Commit Citadel (Live-Extruded)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052221" alt="3D Isometric Commit Citadel" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052248" alt="3D Isometric Commit Citadel" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 📊 3D Telemetry & Language Matrix
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052221" alt="3D Telemetry HUD" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052248" alt="3D Telemetry HUD" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub Streak" />
 </div>
@@ -63,9 +118,9 @@
 ### 🏙️ 3D Isometric City Skyline
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052221" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052221" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052221" alt="3D Contribution Skyline" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052248" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052248" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052248" alt="3D Contribution Skyline" />
   </picture>
 </div>
 
@@ -160,25 +215,80 @@
 
 ### 🚀 ผลงานและโปรเจกต์เด่น (Featured Repositories)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=202612052221" alt="ผลงานและโปรเจกต์เด่น" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=202612052248" alt="ผลงานและโปรเจกต์เด่น" />
   <br/>
 <!--START_SECTION:repo_buttons_th-->
 <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_PROJECT-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
 <!--END_SECTION:repo_buttons_th-->
+
+<!--START_SECTION:repo_directory_th-->
+<div align="center">
+  <p><strong>📦 ดัชนีคลังโปรเจกต์ทั้งหมด (Repository Index)</strong> &nbsp;·&nbsp; <code>ทั้งหมด 5 คลัง</code> &nbsp;|&nbsp; <code>🌐 สาธารณะ 1</code> &nbsp;|&nbsp; <code>🔒 ส่วนตัว 4</code></p>
+  <p>
+  <a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/%F0%9F%93%82%206910210718-PUBLIC-0284C7?style=for-the-badge&logo=github&logoColor=FACC15&labelColor=0D1117" alt="6910210718 (Public)" /></a>
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20profile--engine-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="profile-engine (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20310--126--oop-PRIVATE%20%C2%B7%20Java-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="310-126-oop (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech-PRIVATE%20%C2%B7%20TypeScript-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech (Private)" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech--prototype-PRIVATE%20%C2%B7%20PowerShell-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech-prototype (Private)" />
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">ชื่อ Repository</th>
+        <th align="center">สถานะ</th>
+        <th align="center">ภาษาหลัก</th>
+        <th align="center">อัปเดตล่าสุด</th>
+      </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td align="left">📂 <a href="https://github.com/6910210718/6910210718"><strong>6910210718/6910210718</strong></a></td>
+      <td align="center"><code>PUBLIC</code></td>
+      <td align="center"><code>—</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/profile-engine</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>—</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/310-126-oop</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>Java</code></td>
+      <td align="center"><code>2026-12-05</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/dronebot-tech</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center"><code>2026-12-03</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔒 <code>6910210718/dronebot-tech-prototype</code></td>
+      <td align="center"><code>PRIVATE</code></td>
+      <td align="center"><code>PowerShell</code></td>
+      <td align="center"><code>2026-12-01</code></td>
+    </tr>
+    </tbody>
+  </table>
+</div>
+<!--END_SECTION:repo_directory_th-->
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 🌐 โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ (อัปเดตสด)
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052221" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052248" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
 
 ### 📊 มาตรวัดข้อมูลและสัดส่วนภาษาโปรแกรม 3 มิติ
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052221" alt="มาตรวัดข้อมูล 3 มิติ" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052248" alt="มาตรวัดข้อมูล 3 มิติ" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="สถิติความต่อเนื่อง" />
 </div>
@@ -188,9 +298,9 @@
 ### 🏙️ เส้นขอบฟ้าเมือง 3 มิติ (3D Isometric City Skyline)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052221" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052221" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052221" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052248" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612052248" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612052248" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
   </picture>
 </div>
 

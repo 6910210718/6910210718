@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="img" aria-label="Dynamic Neon Divider">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#FACC15" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowDiv" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style><![CDATA[
+    @keyframes travelRight {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1220px); opacity: 0; }
+    }
+    @keyframes travelLeft {
+      0% { transform: translateX(1220px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateX(-220px); opacity: 0; }
+    }
+    @keyframes coreBeat {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50% { transform: scale(1.28); opacity: 1; }
+    }
+    .beam-r { animation: travelRight 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .beam-l { animation: travelLeft 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite 1.4s; }
+    .center-gem { transform-origin: 600px 12px; animation: coreBeat 2.8s ease-in-out infinite; }
+  ]]></style>
+  <rect x="20" y="11" width="1160" height="2" rx="1" fill="url(#railGrad)"/>
+  <rect class="beam-r" x="0" y="10" width="210" height="4" rx="2" fill="url(#pulseCyan)" filter="url(#glowDiv)"/>
+  <rect class="beam-l" x="0" y="10.5" width="150" height="3" rx="1.5" fill="url(#pulseCyan)" filter="url(#glowDiv)"/>
+  <polygon class="center-gem" points="600,5 607,12 600,19 593,12" fill="#FACC15" stroke="#38BDF8" stroke-width="1" filter="url(#glowDiv)"/>
+</svg>

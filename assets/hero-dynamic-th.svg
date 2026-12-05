@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="BE4STz · 6910210718 Dynamic Holographic Profile Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="48%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+
+    <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#EAB308" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="6" y="6" width="1188" height="328" rx="22"/>
+    </clipPath>
+
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .font-main { font-family: 'Segoe UI', 'Noto Sans Thai', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace; }
+
+    @keyframes gridDrift {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(-44px, -44px); }
+    }
+    @keyframes orbFloatA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(45px, -22px) scale(1.12); }
+    }
+    @keyframes orbFloatB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-38px, 24px) scale(1.08); }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-340px); }
+      100% { transform: translateX(1320px); }
+    }
+    @keyframes borderPulse {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -640; }
+    }
+    @keyframes radarPing {
+      0% { transform: scale(1); opacity: 0.9; }
+      80%, 100% { transform: scale(2.8); opacity: 0; }
+    }
+    @keyframes spinCW {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes coreFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(14px); }
+      5%, 21% { opacity: 1; transform: translateY(0px); }
+      26%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes progressSlide {
+      0% { transform: scaleX(0); opacity: 0.7; }
+      88% { transform: scaleX(1); opacity: 1; }
+      100% { transform: scaleX(1); opacity: 0; }
+    }
+    @keyframes chipIn {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+
+    .grid-anim { animation: gridDrift 8s linear infinite; }
+    .orb-a { animation: orbFloatA 11s ease-in-out infinite; }
+    .orb-b { animation: orbFloatB 13s ease-in-out infinite; }
+    .scanner { animation: scanSweep 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .border-runner { stroke-dasharray: 220 420; animation: borderPulse 7s linear infinite; }
+    .ping-ring { transform-origin: 68px 54px; animation: radarPing 2.2s ease-out infinite; }
+    .ring-outer { transform-origin: 1005px 168px; animation: spinCW 24s linear infinite; }
+    .ring-mid { transform-origin: 1005px 168px; animation: spinCCW 16s linear infinite; }
+    .ring-inner { transform-origin: 1005px 168px; animation: spinCW 10s linear infinite; }
+    .core-bob { animation: coreFloat 4.8s ease-in-out infinite; }
+
+    .role-item { opacity: 0; animation: roleCycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .role-1 { animation-delay: 0s; }
+    .role-2 { animation-delay: 3s; }
+    .role-3 { animation-delay: 6s; }
+    .role-4 { animation-delay: 9s; }
+    .prog-bar { transform-origin: 54px 206px; animation: progressSlide 3s ease-in-out infinite; }
+
+    .chip-1 { animation: chipIn 0.7s ease-out both; animation-delay: 0.1s; }
+    .chip-2 { animation: chipIn 0.7s ease-out both; animation-delay: 0.22s; }
+    .chip-3 { animation: chipIn 0.7s ease-out both; animation-delay: 0.34s; }
+    .chip-4 { animation: chipIn 0.7s ease-out both; animation-delay: 0.46s; }
+    .star-1 { animation: twinkle 3.2s ease-in-out infinite; }
+    .star-2 { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+    .star-3 { animation: twinkle 2.8s ease-in-out infinite 0.5s; }
+  ]]></style>
+
+  <!-- Main Glass Frame -->
+  <rect x="6" y="6" width="1188" height="328" rx="22" fill="url(#bgGrad)" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Moving Cyber Grid -->
+    <g class="grid-anim">
+      <rect x="0" y="0" width="1288" height="428" fill="url(#cyberGrid)"/>
+    </g>
+
+    <!-- Drifting Plasma Aurora Orbs -->
+    <circle class="orb-a" cx="240" cy="70" r="240" fill="url(#orbCyan)"/>
+    <circle class="orb-b" cx="980" cy="250" r="260" fill="url(#orbGold)"/>
+    <circle class="orb-a" cx="840" cy="60" r="190" fill="url(#orbCyan)"/>
+
+    <!-- Sweeping Hologram Scan Beam -->
+    <rect class="scanner" x="0" y="0" width="240" height="340" fill="url(#scanBeam)"/>
+
+    <!-- Twinkling Accent Nodes -->
+    <circle class="star-1" cx="760" cy="68" r="2.2" fill="#38BDF8"/>
+    <circle class="star-2" cx="820" cy="282" r="2.5" fill="#FACC15"/>
+    <circle class="star-3" cx="695" cy="145" r="1.8" fill="#7DD3FC"/>
+    <circle class="star-2" cx="1135" cy="62" r="2.2" fill="#38BDF8"/>
+  </g>
+
+  <!-- Animated Neon Border Flow -->
+  <rect class="border-runner" x="6" y="6" width="1188" height="328" rx="22" fill="none" stroke="url(#borderFlow)" stroke-width="2.4" filter="url(#glowSoft)"/>
+
+  <!-- Live Status Pill -->
+  <g>
+    <rect x="48" y="38" width="376" height="32" rx="16" fill="#0D1B2E" fill-opacity="0.88" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1"/>
+    <circle class="ping-ring" cx="68" cy="54" r="5" fill="#22C55E"/>
+    <circle cx="68" cy="54" r="4.5" fill="#4ADE80"/>
+    <text x="84" y="59" class="font-mono" font-size="12.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.8">ONLINE · ระบบซิงก์อัตโนมัติทำงานปกติ</text>
+  </g>
+
+  <!-- Synced Timestamp Pill -->
+  <g>
+    <rect x="438" y="38" width="212" height="32" rx="16" fill="#131B2E" fill-opacity="0.82" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="544" y="59" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#FDE047" letter-spacing="0.6">อัปเดตล่าสุด 06 Dec 05:59 ICT</text>
+  </g>
+
+  <!-- Main Display Name + Tagline -->
+  <text x="52" y="128" class="font-main" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.6" filter="url(#glowSoft)">BE4STz · 6910210718</text>
+  <text x="54" y="156" class="font-mono" font-size="14.5" font-weight="500" fill="#94A3B8" letter-spacing="1.2">@6910210718  ·  Computer Science · SCI-PSU</text>
+
+  <!-- Dynamic Kinetic Role Transition Box -->
+  <rect x="52" y="172" width="690" height="40" rx="10" fill="#0B1628" fill-opacity="0.85" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="70" y="197" class="font-mono" font-size="14" font-weight="700" fill="#FACC15">&gt;_</text>
+  <g>
+    <text x="96" y="197" class="font-mono role-item role-1" font-size="14.5" font-weight="600" fill="#E0F2FE" letter-spacing="0.7">วิทยาการคอมพิวเตอร์ · คณะวิทยาศาสตร์ ม.อ. (SCI-PSU)</text>
+    <text x="96" y="197" class="font-mono role-item role-2" font-size="14.5" font-weight="600" fill="#7DD3FC" letter-spacing="0.7">FULL-STACK &amp; AUTOMATION WORKFLOW ARCHITECT</text>
+    <text x="96" y="197" class="font-mono role-item role-3" font-size="14.5" font-weight="600" fill="#FDE047" letter-spacing="0.7">DRONEBOT · EMBEDDED &amp; OBJECT-ORIENTED SYSTEMS</text>
+    <text x="96" y="197" class="font-mono role-item role-4" font-size="14.5" font-weight="600" fill="#38BDF8" letter-spacing="0.7">REAL-TIME 3D TELEMETRY &amp; DYNAMIC GITHUB ENGINE</text>
+  </g>
+  <!-- Animated Transition Progress Bar -->
+  <rect x="54" y="209" width="686" height="2.6" rx="1.3" fill="#1E293B"/>
+  <rect class="prog-bar" x="54" y="209" width="686" height="2.6" rx="1.3" fill="url(#borderFlow)"/>
+
+  <!-- Live Telemetry Stat Chips (Staggered Entrance) -->
+  <g class="chip-1">
+    <rect x="52" y="232" width="146" height="68" rx="12" fill="#0D192B" fill-opacity="0.9" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="68" y="255" class="font-mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="1">คลังทั้งหมด</text>
+    <text x="68" y="286" class="font-main" font-size="26" font-weight="800" fill="#F8FAFC">6</text>
+  </g>
+
+  <g class="chip-2">
+    <rect x="210" y="232" width="136" height="68" rx="12" fill="#0D192B" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="226" y="255" class="font-mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="1">สาธารณะ</text>
+    <text x="226" y="286" class="font-main" font-size="26" font-weight="800" fill="#38BDF8">1</text>
+  </g>
+
+  <g class="chip-3">
+    <rect x="358" y="232" width="136" height="68" rx="12" fill="#0D192B" fill-opacity="0.9" stroke="#EAB308" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="374" y="255" class="font-mono" font-size="10.5" font-weight="600" fill="#FDE047" letter-spacing="1">ส่วนตัว</text>
+    <text x="374" y="286" class="font-main" font-size="26" font-weight="800" fill="#FACC15">5</text>
+  </g>
+
+  <g class="chip-4">
+    <rect x="506" y="232" width="320" height="68" rx="12" fill="#0D192B" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+    <text x="522" y="255" class="font-mono" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="1">ACTIVE STACK</text>
+    <text x="522" y="283" class="font-mono" font-size="13.5" font-weight="600" fill="#E2E8F0">Python · Java · TypeScript · Powe…</text>
+  </g>
+
+  <!-- Right-Side 3D-Feel Orbital Hologram Gyroscope -->
+  <g class="core-bob">
+    <g class="ring-outer">
+      <circle cx="1005" cy="168" r="108" fill="none" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="18 10 4 10"/>
+      <circle cx="1005" cy="60" r="4.5" fill="#38BDF8" filter="url(#glowSoft)"/>
+      <circle cx="1005" cy="276" r="4" fill="#FACC15" filter="url(#glowSoft)"/>
+    </g>
+
+    <g class="ring-mid">
+      <polygon points="1005,84 1078,126 1078,210 1005,252 932,210 932,126" fill="#07162B" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="1.8"/>
+      <circle cx="1078" cy="126" r="3.5" fill="#FACC15"/>
+      <circle cx="932" cy="210" r="3.5" fill="#38BDF8"/>
+    </g>
+
+    <g class="ring-inner">
+      <circle cx="1005" cy="168" r="62" fill="none" stroke="#FACC15" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="32 18 10 18"/>
+    </g>
+
+    <circle cx="1005" cy="168" r="46" fill="#0B1B33" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="1005" y="164" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#FACC15" letter-spacing="1.2">SCI-PSU CORE</text>
+    <text x="1005" y="182" text-anchor="middle" class="font-mono" font-size="10" font-weight="600" fill="#7DD3FC" letter-spacing="1.5">LIVE MOTION</text>
+  </g>
+</svg>

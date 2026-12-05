@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00284D" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00284D" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="85%" stop-color="#EAB308" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="4" y="4" width="1192" height="108" rx="18"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .font-mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace; }
+    @keyframes waveFlowA {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes waveFlowB {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes textGlow {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    .wave-a { animation: waveFlowA 11s linear infinite; }
+    .wave-b { animation: waveFlowB 8.5s linear infinite; }
+    .sig-text { animation: textGlow 3.4s ease-in-out infinite; }
+  ]]></style>
+
+  <rect x="4" y="4" width="1192" height="108" rx="18" fill="#060D1C" stroke="#1E3A5F" stroke-width="1.2"/>
+  <g clip-path="url(#footerClip)">
+    <g class="wave-a">
+      <path d="M0,62 C150,24 300,96 600,62 C900,28 1050,96 1200,62 C1350,28 1500,96 1800,62 L1800,120 L0,120 Z" fill="url(#waveBack)"/>
+    </g>
+    <g class="wave-b">
+      <path d="M0,74 C180,104 360,40 600,74 C840,108 1020,40 1200,74 C1380,108 1560,40 1800,74 L1800,120 L0,120 Z" fill="url(#waveFront)"/>
+    </g>
+  </g>
+  <text x="600" y="48" text-anchor="middle" class="font-mono sig-text" font-size="13" font-weight="700" fill="#E0F2FE" letter-spacing="1.8">✦  @6910210718 · DYNAMIC AUTOMATED PROFILE ENGINE · SCI-PSU  ✦</text>
+</svg>

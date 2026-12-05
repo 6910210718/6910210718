@@ -44,6 +44,24 @@
       <stop offset="100%" stop-color="#0369A1"/>
     </radialGradient>
 
+    <radialGradient id="coreAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#CA8A04" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#003C71" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="orbitGradCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="orbitGradGold" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CA8A04" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FEF08A" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.14"/>
+    </linearGradient>
+
     <pattern id="cyberGrid" width="44" height="44" patternUnits="userSpaceOnUse">
       <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#0284C7" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
@@ -102,8 +120,16 @@
       50% { transform: translateY(-6px); }
     }
     @keyframes nucleusPulse {
-      0%, 100% { transform: scale(1); opacity: 0.92; }
-      50% { transform: scale(1.12); opacity: 1; }
+      0%, 100% { transform: scale(1); opacity: 0.94; }
+      50% { transform: scale(1.1); opacity: 1; }
+    }
+    @keyframes shockWave {
+      0% { transform: scale(0.62); opacity: 0.78; }
+      100% { transform: scale(1.85); opacity: 0; }
+    }
+    @keyframes energyStream {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
     }
     @keyframes roleCycle {
       0% { opacity: 0; transform: translateY(14px); }
@@ -126,17 +152,17 @@
 
     .grid-anim { animation: gridDrift 8s linear infinite; }
     .orb-a { animation: orbFloatA 11s ease-in-out infinite; }
-    .orb-b { animation: orbFloatB 13s ease-in-out infinite; }
-    .scanner { animation: scanSweep 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-    .border-runner { stroke-dasharray: 230 410; animation: borderPulse 7s linear infinite; }
-    .ping-ring { transform-origin: 68px 50px; animation: radarPing 2.2s ease-out infinite; }
-
-    .ring-outer { transform-origin: 1008px 178px; animation: spinCW 26s linear infinite; }
-    .orbit-1 { transform-origin: 1008px 178px; animation: spinCW 9s linear infinite; }
-    .orbit-2 { transform-origin: 1008px 178px; animation: spinCCW 11s linear infinite; }
-    .orbit-3 { transform-origin: 1008px 178px; animation: spinCW 13.5s linear infinite; }
+    .ring-outer { transform-origin: 1016px 178px; animation: spinCW 26s linear infinite; }
+    .ring-mid { transform-origin: 1016px 178px; animation: spinCCW 18s linear infinite; }
+    .orbit-1 { transform-origin: 1016px 178px; animation: spinCW 7.5s linear infinite; }
+    .orbit-2 { transform-origin: 1016px 178px; animation: spinCCW 9.5s linear infinite; }
+    .orbit-3 { transform-origin: 1016px 178px; animation: spinCW 11.5s linear infinite; }
+    .orbit-4 { transform-origin: 1016px 178px; animation: spinCCW 13.5s linear infinite; }
     .core-bob { animation: coreFloat 4.8s ease-in-out infinite; }
-    .nucleus { transform-origin: 1008px 178px; animation: nucleusPulse 2.8s ease-in-out infinite; }
+    .nucleus { transform-origin: 1016px 178px; animation: nucleusPulse 2.8s ease-in-out infinite; }
+    .shock-ring { transform-origin: 1016px 178px; animation: shockWave 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+    .shock-ring-b { transform-origin: 1016px 178px; animation: shockWave 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite 1.6s; }
+    .energy-dash { stroke-dasharray: 10 14; animation: energyStream 4.5s linear infinite; }
 
     .role-item { opacity: 0; animation: roleCycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     .role-1 { animation-delay: 0s; }
@@ -191,7 +217,7 @@
 
   <g>
     <rect x="418" y="34" width="218" height="32" rx="16" fill="#FEF9C3" fill-opacity="0.9" stroke="#CA8A04" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#A16207" letter-spacing="0.6">SYNCED 06 Dec 06:35 ICT</text>
+    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#A16207" letter-spacing="0.6">SYNCED 06 Dec 06:37 ICT</text>
   </g>
 
   <!-- Unified Identity Block -->
@@ -201,78 +227,78 @@
 
   <!-- Dynamic Kinetic Role Transition Box -->
   <rect x="52" y="194" width="760" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
-  <text x="70" y="219" class="font-mono" font-size="14" font-weight="700" fill="#CA8A04">&gt;_</text>
-  <g>
-    <text x="96" y="219" class="font-mono role-item role-1" font-size="14" font-weight="600" fill="#003C71" letter-spacing="0.6">COMPUTER SCIENCE · SCI-PSU HAT YAI</text>
-    <text x="96" y="219" class="font-mono role-item role-2" font-size="14" font-weight="600" fill="#0284C7" letter-spacing="0.6">FULL-STACK &amp; AUTOMATION WORKFLOW ARCHITECT</text>
-    <text x="96" y="219" class="font-mono role-item role-3" font-size="14" font-weight="600" fill="#B45309" letter-spacing="0.6">DRONEBOT · EMBEDDED &amp; OBJECT-ORIENTED SYSTEMS</text>
-    <text x="96" y="219" class="font-mono role-item role-4" font-size="14" font-weight="600" fill="#0369A1" letter-spacing="0.6">REAL-TIME 3D TELEMETRY &amp; ADAPTIVE GITHUB ENGINE</text>
-  </g>
-  <rect x="54" y="231" width="756" height="2.6" rx="1.3" fill="#E2E8F0"/>
-  <rect class="prog-bar" x="54" y="231" width="756" height="2.6" rx="1.3" fill="url(#borderFlow)"/>
-
-  <!-- Live Telemetry Stat Chips -->
-  <g class="chip-1">
-    <rect x="52" y="252" width="132" height="66" rx="12" fill="#F8FAFC" fill-opacity="0.94" stroke="#003C71" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="66" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#0EA5E9" letter-spacing="0.9">TOTAL REPOS</text>
-    <text x="66" y="304" class="font-main" font-size="25" font-weight="800" fill="#0F172A">6</text>
-  </g>
-
-  <g class="chip-2">
-    <rect x="196" y="252" width="118" height="66" rx="12" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="210" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#0284C7" letter-spacing="0.9">PUBLIC</text>
-    <text x="210" y="304" class="font-main" font-size="25" font-weight="800" fill="#0284C7">1</text>
-  </g>
-
-  <g class="chip-3">
-    <rect x="326" y="252" width="118" height="66" rx="12" fill="#F8FAFC" fill-opacity="0.94" stroke="#CA8A04" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="340" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#A16207" letter-spacing="0.9">PRIVATE</text>
-    <text x="340" y="304" class="font-main" font-size="25" font-weight="800" fill="#CA8A04">5</text>
-  </g>
-
-  <g class="chip-4">
-    <rect x="456" y="252" width="356" height="66" rx="12" fill="#F8FAFC" fill-opacity="0.94" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="472" y="274" class="font-mono" font-size="10.5" font-weight="600" fill="#475569" letter-spacing="1">ACTIVE STACK</text>
-    <text x="472" y="302" class="font-mono" font-size="13.5" font-weight="600" fill="#0F172A">TypeScript · Java · PowerShell</text>
-  </g>
-
-  <!-- Right-Side Hybrid Quantum Atom + 3-Axis Orbital Gyroscope Core -->
+  <!-- Right-Side Enhanced Quantum Atom + Multi-Axis Orbital Core -->
   <g class="core-bob">
+    <!-- Ambient Quantum Field & Expanding Shockwaves -->
+    <circle cx="1016" cy="178" r="126" fill="url(#coreAura)"/>
+    <circle class="shock-ring" cx="1016" cy="178" r="46" fill="none" stroke="#0284C7" stroke-width="1.4"/>
+    <circle class="shock-ring-b" cx="1016" cy="178" r="46" fill="none" stroke="#CA8A04" stroke-width="1.2"/>
+
+    <!-- Outer Telemetry & Phase Calibration Rings -->
     <g class="ring-outer">
-      <circle cx="1008" cy="178" r="114" fill="none" stroke="#003C71" stroke-opacity="0.4" stroke-width="1.4" stroke-dasharray="16 10 4 10"/>
-      <circle cx="1008" cy="64" r="4" fill="#0284C7" filter="url(#glowSoft)"/>
-      <circle cx="1008" cy="292" r="4" fill="#CA8A04" filter="url(#glowSoft)"/>
+      <circle cx="1016" cy="178" r="112" fill="none" stroke="#003C71" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="18 9 4 9"/>
+      <circle cx="1016" cy="66" r="4.2" fill="#0284C7" filter="url(#glowSoft)"/>
+      <circle cx="1016" cy="290" r="4.2" fill="#CA8A04" filter="url(#glowSoft)"/>
+      <circle cx="1128" cy="178" r="3" fill="#0EA5E9"/>
+      <circle cx="904" cy="178" r="3" fill="#CA8A04"/>
     </g>
 
-    <g transform="rotate(30 1008 178)">
-      <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.6"/>
-    </g>
-    <g transform="rotate(-30 1008 178)">
-      <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#CA8A04" stroke-opacity="0.62" stroke-width="1.6"/>
-    </g>
-    <g transform="rotate(90 1008 178)">
-      <ellipse cx="1008" cy="178" rx="94" ry="38" fill="none" stroke="#0EA5E9" stroke-opacity="0.48" stroke-width="1.4"/>
+    <g class="ring-mid">
+      <circle cx="1016" cy="178" r="99" fill="none" stroke="#0284C7" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 10"/>
     </g>
 
-    <!-- Orbiting Quantum Electrons (3-Axis Dynamic Motion) -->
+    <!-- 4 Tilted Atomic Orbital Tracks with Energy Flow -->
+    <g transform="rotate(28 1016 178)">
+      <ellipse cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="url(#orbitGradCyan)" stroke-width="1.75"/>
+      <ellipse class="energy-dash" cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="#0EA5E9" stroke-opacity="0.5" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(-32 1016 178)">
+      <ellipse cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="url(#orbitGradGold)" stroke-width="1.7"/>
+      <ellipse class="energy-dash" cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="#CA8A04" stroke-opacity="0.45" stroke-width="1.1"/>
+    </g>
+    <g transform="rotate(86 1016 178)">
+      <ellipse cx="1016" cy="178" rx="92" ry="33" fill="none" stroke="url(#orbitGradCyan)" stroke-opacity="0.72" stroke-width="1.45"/>
+    </g>
+    <g transform="rotate(-82 1016 178)">
+      <ellipse cx="1016" cy="178" rx="84" ry="26" fill="none" stroke="#CA8A04" stroke-opacity="0.34" stroke-width="1.1" stroke-dasharray="7 7"/>
+    </g>
+
+    <!-- Orbiting Quantum Electrons with Luminous Trails (4-Axis Motion) -->
     <g class="orbit-1">
-      <circle cx="1008" cy="84" r="5" fill="#0284C7" filter="url(#glowSoft)"/>
+      <g transform="rotate(28 1016 178)">
+        <ellipse cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="#0284C7" stroke-opacity="0.85" stroke-width="2.6" stroke-dasharray="16 260"/>
+        <circle cx="1112" cy="178" r="5.4" fill="#E0F2FE" filter="url(#glowSoft)"/>
+        <circle cx="1112" cy="178" r="3" fill="#0284C7"/>
+      </g>
     </g>
     <g class="orbit-2">
-      <circle cx="1089" cy="225" r="4.8" fill="#CA8A04" filter="url(#glowSoft)"/>
+      <g transform="rotate(-32 1016 178)">
+        <ellipse cx="1016" cy="178" rx="96" ry="36" fill="none" stroke="#CA8A04" stroke-opacity="0.85" stroke-width="2.5" stroke-dasharray="14 262"/>
+        <circle cx="920" cy="178" r="5.2" fill="#FEF9C3" filter="url(#glowSoft)"/>
+        <circle cx="920" cy="178" r="2.8" fill="#CA8A04"/>
+      </g>
     </g>
     <g class="orbit-3">
-      <circle cx="927" cy="225" r="4.4" fill="#0EA5E9" filter="url(#glowSoft)"/>
+      <g transform="rotate(86 1016 178)">
+        <circle cx="1016" cy="145" r="4.4" fill="#0EA5E9" filter="url(#glowSoft)"/>
+      </g>
+    </g>
+    <g class="orbit-4">
+      <g transform="rotate(-82 1016 178)">
+        <circle cx="1100" cy="178" r="3.8" fill="#CA8A04" filter="url(#glowSoft)"/>
+      </g>
     </g>
 
-    <!-- Glowing Multi-Particle Quantum Core Nucleus -->
+    <!-- Multi-Particle Quantum Core Nucleus with Specular Highlights -->
     <g class="nucleus">
-      <circle cx="1008" cy="178" r="24" fill="url(#nucleusGrad)" fill-opacity="0.32" filter="url(#glowSoft)"/>
-      <circle cx="1001" cy="174" r="9.5" fill="#38BDF8" stroke="#E0F2FE" stroke-opacity="0.85" stroke-width="1"/>
-      <circle cx="1015" cy="175" r="9" fill="#FACC15" stroke="#FEF9C3" stroke-opacity="0.85" stroke-width="1"/>
-      <circle cx="1008" cy="185" r="9.5" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.85" stroke-width="1"/>
-      <circle cx="1008" cy="177" r="5.5" fill="#FEF08A" filter="url(#glowSoft)"/>
+      <circle cx="1016" cy="178" r="28" fill="url(#nucleusGrad)" fill-opacity="0.28" filter="url(#glowSoft)"/>
+      <circle cx="1008" cy="173" r="10.2" fill="#38BDF8" stroke="#E0F2FE" stroke-opacity="0.9" stroke-width="1.1"/>
+      <circle cx="1024" cy="174" r="9.6" fill="#FACC15" stroke="#FEF9C3" stroke-opacity="0.9" stroke-width="1.1"/>
+      <circle cx="1015" cy="186" r="10.2" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.9" stroke-width="1.1"/>
+      <circle cx="1021" cy="184" r="6.8" fill="#EAB308" stroke="#FEF08A" stroke-opacity="0.75" stroke-width="0.9"/>
+      <circle cx="1016" cy="177" r="6.2" fill="#FEF08A" filter="url(#glowSoft)"/>
+      <circle cx="1014" cy="174.5" r="2.2" fill="#FFFFFF" fill-opacity="0.9"/>
     </g>
-    <circle cx="1008" cy="178" r="34" fill="none" stroke="#CA8A04" stroke-opacity="0.52" stroke-width="1.1" stroke-dasharray="6 6"/>
+    <circle cx="1016" cy="178" r="35" fill="none" stroke="#CA8A04" stroke-opacity="0.56" stroke-width="1.15" stroke-dasharray="6 6"/>
   </g>
 </svg>

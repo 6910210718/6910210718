@@ -15,8 +15,9 @@
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="58%" stop-color="#7DD3FC"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="46%" stop-color="#F8FAFC"/>
+      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FDE047"/>
     </linearGradient>
 
     <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -190,7 +191,7 @@
 
   <g>
     <rect x="418" y="34" width="218" height="32" rx="16" fill="#131B2E" fill-opacity="0.85" stroke="#FACC15" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#FDE047" letter-spacing="0.6">อัปเดต 06 Dec 06:04 ICT</text>
+    <text x="527" y="55" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#FDE047" letter-spacing="0.6">อัปเดต 06 Dec 06:10 ICT</text>
   </g>
 
   <!-- Unified Identity Block (Punnaphong Arandorn · SCI-PSU) -->
@@ -259,14 +260,14 @@
       <circle cx="1008" cy="88" r="5" fill="#38BDF8" filter="url(#glowSoft)"/>
     </g>
     <g class="orbit-2">
-      <circle cx="1086" cy="134" r="4.8" fill="#FACC15" filter="url(#glowSoft)"/>
+    <!-- Glowing Multi-Particle Quantum Core Nucleus -->
+    <g class="nucleus">
+      <circle cx="1008" cy="178" r="24" fill="url(#nucleusGrad)" fill-opacity="0.32" filter="url(#glowSoft)"/>
+      <circle cx="1001" cy="174" r="9.5" fill="#38BDF8" stroke="#E0F2FE" stroke-opacity="0.8" stroke-width="1"/>
+      <circle cx="1015" cy="175" r="9" fill="#FACC15" stroke="#FEF9C3" stroke-opacity="0.8" stroke-width="1"/>
+      <circle cx="1008" cy="185" r="9.5" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.8" stroke-width="1"/>
+      <circle cx="1008" cy="177" r="5.5" fill="#FEF08A" filter="url(#glowSoft)"/>
     </g>
-    <g class="orbit-3">
-      <circle cx="932" cy="222" r="4.5" fill="#7DD3FC" filter="url(#glowSoft)"/>
-    </g>
-
-    <!-- Glowing Quantum Core Nucleus -->
-    <circle class="nucleus" cx="1008" cy="178" r="22" fill="url(#nucleusGrad)" stroke="#E0F2FE" stroke-opacity="0.7" stroke-width="1.4" filter="url(#glowSoft)"/>
-    <circle cx="1008" cy="178" r="32" fill="none" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="6 6"/>
+    <circle cx="1008" cy="178" r="34" fill="none" stroke="#FACC15" stroke-opacity="0.48" stroke-width="1.1" stroke-dasharray="6 6"/>
   </g>
 </svg>

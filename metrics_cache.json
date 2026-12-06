@@ -6,7 +6,7 @@
   "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29317647849",
+  "latest_event_id": "29334456348",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -58,7 +58,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 7
+      "count": 3
     },
     {
       "date": "2026-12-02",
@@ -78,22 +78,10 @@
     },
     {
       "date": "2026-12-06",
-      "count": 56
+      "count": 60
     }
   ],
   "repos": [
-    {
-      "name": "github-3d-dynamic-profile",
-      "full_name": "6910210718/github-3d-dynamic-profile",
-      "html_url": "https://github.com/6910210718/github-3d-dynamic-profile",
-      "description": "",
-      "language": "Python",
-      "private": true,
-      "stars": 0,
-      "forks": 0,
-      "updated_at": "2026-12-05T22:53:20Z",
-      "pushed_at": "2026-12-06T12:52:23Z"
-    },
     {
       "name": "6910210718",
       "full_name": "6910210718/6910210718",
@@ -104,7 +92,7 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-06T10:56:37Z"
+      "pushed_at": "2026-12-06T13:42:24Z"
     },
     {
       "name": "profile-workspace-backup",
@@ -116,7 +104,19 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-06T07:50:10Z"
+      "pushed_at": "2026-12-06T13:39:51Z"
+    },
+    {
+      "name": "github-3d-dynamic-profile",
+      "full_name": "6910210718/github-3d-dynamic-profile",
+      "html_url": "https://github.com/6910210718/github-3d-dynamic-profile",
+      "description": "",
+      "language": "Python",
+      "private": true,
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-05T22:53:20Z",
+      "pushed_at": "2026-12-06T12:52:23Z"
     },
     {
       "name": "profile-engine",
@@ -171,6 +171,30 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 14:52 ICT",
+      "time_th": "06 ธ.ค. 14:52 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 20:00 ICT",
+      "time_th": "06 ธ.ค. 20:00 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 20:42 ICT",
+      "time_th": "06 ธ.ค. 20:42 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 14:15 ICT",
+      "time_th": "06 ธ.ค. 14:15 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "06 Dec 17:56 ICT",
       "time_th": "06 ธ.ค. 17:56 น."
     },
@@ -179,32 +203,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "06 Dec 08:57 ICT",
       "time_th": "06 ธ.ค. 08:57 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 07:36 ICT",
-      "time_th": "06 ธ.ค. 07:36 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 07:39 ICT",
-      "time_th": "06 ธ.ค. 07:39 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 07:17 ICT",
-      "time_th": "06 ธ.ค. 07:17 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/profile-engine",
-      "time_en": "06 Dec 07:17 ICT",
-      "time_th": "06 ธ.ค. 07:17 น."
     }
   ],
-  "synced_en": "SYNCED 06 Dec 20:00 ICT",
-  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 20:00 น."
+  "synced_en": "SYNCED 06 Dec 23:52 ICT",
+  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 23:52 น."
 }

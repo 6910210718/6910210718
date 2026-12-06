@@ -1,92 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="ปัณณพงศ์ อรัญดร Quantum Core Dynamic Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" shape-rendering="geometricPrecision" role="img" aria-label="ปัณณพงศ์ อรัญดร Quantum Core Dynamic Banner">
   <defs>
     <linearGradient id="bgGrad-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#040B16" />
       <stop offset="55%" stop-color="#07162B" />
       <stop offset="100%" stop-color="#0A1E38" />
     </linearGradient>
-
     <radialGradient id="auroraCyan-hero-th-dark" cx="78%" cy="48%" r="48%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
-
     <radialGradient id="auroraGold-hero-th-dark" cx="22%" cy="18%" r="45%">
       <stop offset="0%" stop-color="#FACC15" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
     </radialGradient>
-
     <linearGradient id="borderFlow-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" />
       <stop offset="50%" stop-color="#FACC15" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
-
     <linearGradient id="nameGrad-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F8FAFC" />
       <stop offset="52%" stop-color="#7DD3FC" />
       <stop offset="100%" stop-color="#FACC15" />
     </linearGradient>
-
     <linearGradient id="orbitGradCyan-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#003C71" />
       <stop offset="50%" stop-color="#38BDF8" />
       <stop offset="100%" stop-color="#7DD3FC" />
     </linearGradient>
-
     <linearGradient id="orbitGradGold-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FACC15" />
       <stop offset="50%" stop-color="#FEF08A" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
-
     <linearGradient id="orbitGradMix-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" />
       <stop offset="50%" stop-color="#FFFFFF" />
       <stop offset="100%" stop-color="#FACC15" />
     </linearGradient>
-
     <radialGradient id="glassSphere-hero-th-dark" cx="35%" cy="30%" r="68%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
       <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.28" />
       <stop offset="85%" stop-color="#0284C7" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#003C71" stop-opacity="0.45" />
     </radialGradient>
-
     <radialGradient id="nucleonBlue-hero-th-dark" cx="32%" cy="30%" r="68%">
       <stop offset="0%" stop-color="#FFFFFF" />
       <stop offset="45%" stop-color="#7DD3FC" />
       <stop offset="100%" stop-color="#003C71" />
     </radialGradient>
-
     <radialGradient id="nucleonGold-hero-th-dark" cx="32%" cy="30%" r="68%">
       <stop offset="0%" stop-color="#FFFFFF" />
       <stop offset="45%" stop-color="#FEF08A" />
       <stop offset="100%" stop-color="#FACC15" />
     </radialGradient>
-
     <pattern id="cyberGrid-hero-th-dark" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#173154" stroke-width="0.6" stroke-opacity="0.32" />
     </pattern>
-
     <filter id="softGlow-hero-th-dark" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="3.2" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
-
     <filter id="intenseGlow-hero-th-dark" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4.5" result="blur1" />
-      <feGaussianBlur stdDeviation="1.8" result="blur2" />
-      <feMerge>
-        <feMergeNode in="blur1" />
-        <feMergeNode in="blur2" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
+      <feGaussianBlur stdDeviation="4.2" result="blur1" />
+      <feGaussianBlur stdDeviation="1.6" result="blur2" />
+      <feMerge><feMergeNode in="blur1" /><feMergeNode in="blur2" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
-
     <style>
       @keyframes roleCycle1-hero-th-dark { 0%, 22% { opacity: 1; transform: translateY(0); } 25%, 97% { opacity: 0; transform: translateY(-6px); } 100% { opacity: 1; transform: translateY(0); } }
       @keyframes roleCycle2-hero-th-dark { 0%, 23% { opacity: 0; transform: translateY(6px); } 25%, 47% { opacity: 1; transform: translateY(0); } 50%, 100% { opacity: 0; transform: translateY(-6px); } }
@@ -98,43 +77,36 @@
       @keyframes tessOuter-hero-th-dark { 0% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(180deg) scale(1.06); } 100% { transform: rotate(360deg) scale(1); } }
       @keyframes tessInner-hero-th-dark { 0% { transform: rotate(360deg) scale(0.92); } 50% { transform: rotate(180deg) scale(1.08); } 100% { transform: rotate(0deg) scale(0.92); } }
       @keyframes waveExpand-hero-th-dark { 0% { r: 22; opacity: 0.72; } 100% { r: 96; opacity: 0; } }
-
-      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s infinite; }
-      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s infinite; }
-      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s infinite; }
-      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s infinite; }
+      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s infinite; will-change: transform, opacity; }
+      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s infinite; will-change: transform, opacity; }
+      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s infinite; will-change: transform, opacity; }
+      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s infinite; will-change: transform, opacity; }
       .prog-hero-th-dark { animation: progBar-hero-th-dark 16s linear infinite; }
       .flow-fast-hero-th-dark { stroke-dasharray: 28 192; animation: flowPulse-hero-th-dark 2.6s linear infinite; }
       .flow-rev-hero-th-dark { stroke-dasharray: 24 196; animation: flowRev-hero-th-dark 3.1s linear infinite; }
-      .tess-out-hero-th-dark { animation: tessOuter-hero-th-dark 26s linear infinite; }
-      .tess-in-hero-th-dark { animation: tessInner-hero-th-dark 18s linear infinite; }
+      .tess-out-hero-th-dark { animation: tessOuter-hero-th-dark 26s linear infinite; will-change: transform; }
+      .tess-in-hero-th-dark { animation: tessInner-hero-th-dark 18s linear infinite; will-change: transform; }
       .wave1-hero-th-dark { animation: waveExpand-hero-th-dark 4.2s ease-out infinite; }
       .wave2-hero-th-dark { animation: waveExpand-hero-th-dark 4.2s ease-out 2.1s infinite; }
     </style>
   </defs>
 
-  <!-- พื้นหลังหลักและโครงข่าย Cyber-Grid -->
   <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#bgGrad-hero-th-dark)" />
   <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#cyberGrid-hero-th-dark)" />
   <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraCyan-hero-th-dark)" />
   <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraGold-hero-th-dark)" />
   <rect x="2" y="2" width="876" height="260" rx="18" fill="none" stroke="#1D4ED8" stroke-opacity="0.48" stroke-width="1.4" />
 
-  <!-- แถบแสงวิ่งขอบบน-ล่าง -->
   <rect x="52" y="1.5" width="160" height="3" rx="1.5" fill="url(#borderFlow-hero-th-dark)" opacity="0.9" />
   <rect x="650" y="259.5" width="170" height="3" rx="1.5" fill="url(#borderFlow-hero-th-dark)" opacity="0.9" />
 
-  <!-- มุม HUD ทั้ง 4 มุม -->
   <path d="M 16 32 L 16 16 L 32 16" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
   <path d="M 864 32 L 864 16 L 848 16" fill="none" stroke="#FACC15" stroke-width="1.8" stroke-linecap="round" />
   <path d="M 16 232 L 16 248 L 32 248" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
   <path d="M 864 232 L 864 248 L 848 248" fill="none" stroke="#FACC15" stroke-width="1.8" stroke-linecap="round" />
 
-  <!-- ===================================================================== -->
-  <!-- ฝั่งขวา: DYNAMIC 3D/4D HYPER-QUANTUM ATOM                             -->
-  <!-- ===================================================================== -->
+  <!-- DYNAMIC 3D/4D HYPER-QUANTUM ATOM -->
   <g transform="translate(730, 128)">
-    <!-- วงแหวน Astrolabe มิติที่ 4 รอบนอกสุด -->
     <circle r="102" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="3 7" opacity="0.45">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite" />
     </circle>
@@ -142,11 +114,9 @@
       <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="34s" repeatCount="indefinite" />
     </circle>
 
-    <!-- คลื่นความน่าจะเป็น 4 มิติแผ่ออกจากแกนกลาง -->
     <circle r="22" fill="none" stroke="#38BDF8" stroke-width="1.1" class="wave1-hero-th-dark" />
     <circle r="22" fill="none" stroke="#FACC15" stroke-width="1.0" class="wave2-hero-th-dark" />
 
-    <!-- โครงสร้าง 4D Tesseract Hypercube (ชั้นนอก + ชั้นใน + เส้นเชื่อมแกน W-Axis) -->
     <g class="tess-out-hero-th-dark" opacity="0.36">
       <polygon points="-58,-34 58,-34 58,34 -58,34" fill="none" stroke="#38BDF8" stroke-width="0.9" />
       <polygon points="-42,-52 42,-52 42,52 -42,52" fill="none" stroke="#FACC15" stroke-width="0.9" />
@@ -163,50 +133,34 @@
       <line x1="-32" y1="20" x2="0" y2="38" stroke="#FACC15" stroke-width="0.6" />
     </g>
 
-    <!-- LAYER 1 (BACK Z < 0): วงโคจรครึ่งหลังและอิเล็กตรอนที่วิ่งอ้อมด้านหลังนิวเคลียส -->
+    <!-- LAYER 1: BACK Z < 0 -->
     <g transform="rotate(-32)">
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-5 0 0; 5 0 0; -5 0 0" dur="9s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradCyan-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        
-        <g opacity="0.45">
-          <animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.8s" begin="0s" repeatCount="indefinite" />
-          <circle r="5.5" fill="#38BDF8" opacity="0.25" />
-          <circle r="2.6" fill="#7DD3FC" />
-        </g>
+        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.8s" begin="0s" repeatCount="indefinite" /><circle r="5.2" fill="#38BDF8" opacity="0.25" /><circle r="2.5" fill="#7DD3FC" /></g>
       </g>
     </g>
     <g transform="rotate(32)">
       <g>
         <animateTransform attributeName="transform" type="rotate" values="5 0 0; -5 0 0; 5 0 0" dur="10.5s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradGold-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        
-        <g opacity="0.45">
-          <animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" />
-          <circle r="5.5" fill="#FACC15" opacity="0.25" />
-          <circle r="2.6" fill="#FEF08A" />
-        </g>
+        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" /><circle r="5.2" fill="#FACC15" opacity="0.25" /><circle r="2.5" fill="#FEF08A" /></g>
       </g>
     </g>
     <g transform="rotate(86)">
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" dur="8.2s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradMix-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        
-        <g opacity="0.45">
-          <animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" />
-          <circle r="5.5" fill="#38BDF8" opacity="0.25" />
-          <circle r="2.6" fill="#FFFFFF" />
-        </g>
+        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" /><circle r="5.2" fill="#38BDF8" opacity="0.25" /><circle r="2.5" fill="#FFFFFF" /></g>
       </g>
     </g>
 
-    <!-- LAYER 2 (CENTER 3D NUCLEUS & GLASS SPHERE): แกนกลางนิวเคลียส 3 มิติในเกราะแก้ว -->
+    <!-- LAYER 2: CENTER 3D NUCLEUS -->
     <g filter="url(#softGlow-hero-th-dark)">
       <circle r="24" fill="#38BDF8" opacity="0.18">
         <animate attributeName="r" values="21;26;21" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <!-- กลุ่มอนุภาคโปรตอน-นิวตรอนหมุนสวนทางกัน -->
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite" />
         <circle cx="-6" cy="-5" r="6.8" fill="url(#nucleonBlue-hero-th-dark)" />
@@ -219,29 +173,18 @@
         <circle cx="0" cy="0" r="6.5" fill="url(#nucleonBlue-hero-th-dark)" />
         <circle cx="4" cy="-2" r="5.2" fill="url(#nucleonGold-hero-th-dark)" opacity="0.92" />
       </g>
-      <!-- เกราะแก้วทรงกลม 3 มิติ + แสงสะท้อนโค้ง -->
       <circle r="21" fill="url(#glassSphere-hero-th-dark)" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.72" />
       <ellipse cx="0" cy="0" rx="21" ry="6.5" fill="none" stroke="#FEF08A" stroke-width="0.9" stroke-opacity="0.65" transform="rotate(-18)" />
       <path d="M -13 -10 A 16 16 0 0 1 8 -15" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
     </g>
 
-    <!-- LAYER 3 (FRONT Z > 0): วงโคจรครึ่งหน้าและอิเล็กตรอนเรืองแสงพาดผ่านด้านหน้านิวเคลียส -->
+    <!-- LAYER 3: FRONT Z > 0 -->
     <g transform="rotate(-32)">
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-5 0 0; 5 0 0; -5 0 0" dur="9s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradCyan-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.85" />
-        
-        <g filter="url(#intenseGlow-hero-th-dark)">
-          <animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.8s" begin="0s" repeatCount="indefinite" />
-          <circle r="9.5" fill="#38BDF8" opacity="0.32">
-            <animate attributeName="r" values="6;10.5;6" dur="3.8s" repeatCount="indefinite" />
-          </circle>
-          <circle r="4.6" fill="#7DD3FC">
-            <animate attributeName="r" values="3.2;5.2;3.2" dur="3.8s" repeatCount="indefinite" />
-          </circle>
-          <circle r="2.0" fill="#FFFFFF" />
-        </g>
+        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.8s" begin="0s" repeatCount="indefinite" /><circle r="9.0" fill="#38BDF8" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="3.8s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#7DD3FC"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.8s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
       </g>
     </g>
     <g transform="rotate(32)">
@@ -249,17 +192,7 @@
         <animateTransform attributeName="transform" type="rotate" values="5 0 0; -5 0 0; 5 0 0" dur="10.5s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradGold-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-rev-hero-th-dark" opacity="0.85" />
-        
-        <g filter="url(#intenseGlow-hero-th-dark)">
-          <animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" />
-          <circle r="9.5" fill="#FACC15" opacity="0.32">
-            <animate attributeName="r" values="6;10.5;6" dur="4.4s" repeatCount="indefinite" />
-          </circle>
-          <circle r="4.6" fill="#FEF08A">
-            <animate attributeName="r" values="3.2;5.2;3.2" dur="4.4s" repeatCount="indefinite" />
-          </circle>
-          <circle r="2.0" fill="#FFFFFF" />
-        </g>
+        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" /><circle r="9.0" fill="#FACC15" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="4.4s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#FEF08A"><animate attributeName="r" values="3.2;5.2;3.2" dur="4.4s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
       </g>
     </g>
     <g transform="rotate(86)">
@@ -267,43 +200,31 @@
         <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" dur="8.2s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradMix-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.85" />
-        
-        <g filter="url(#intenseGlow-hero-th-dark)">
-          <animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" />
-          <circle r="9.5" fill="#38BDF8" opacity="0.32">
-            <animate attributeName="r" values="6;10.5;6" dur="3.4s" repeatCount="indefinite" />
-          </circle>
-          <circle r="4.6" fill="#FFFFFF">
-            <animate attributeName="r" values="3.2;5.2;3.2" dur="3.4s" repeatCount="indefinite" />
-          </circle>
-          <circle r="2.0" fill="#FFFFFF" />
-        </g>
+        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" /><circle r="9.0" fill="#38BDF8" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="3.4s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#FFFFFF"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.4s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
       </g>
     </g>
 
-    <text x="0" y="122" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">แกนควอนตัม 4 มิติ · SCI-PSU</text>
+    <text x="0" y="122" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9" font-weight="700" letter-spacing="1.4">แกนควอนตัม 4 มิติ · SCI-PSU</text>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- ฝั่งซ้าย: ข้อมูลตัวตน สถานะสด และสถิติคลังโปรเจกต์                    -->
-  <!-- ===================================================================== -->
+  <!-- ฝั่งซ้าย: ข้อมูลตัวตน สถานะสด และสถิติคลังโปรเจกต์ -->
   <rect x="32" y="20" width="268" height="26" rx="13" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
   <circle cx="48" cy="33" r="4.2" fill="#22C55E">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="60" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">SCI-PSU · แกนควอนตัม · ออนไลน์</text>
+  <text x="60" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">SCI-PSU · แกนควอนตัม · ออนไลน์</text>
 
   <rect x="310" y="20" width="186" height="26" rx="13" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
-  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">ซิงก์ล่าสุด 06 ธ.ค. 07:09 น.</text>
+  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ซิงก์ล่าสุด 06 ธ.ค. 07:14 น.</text>
 
-  <text x="32" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.4" fill="url(#nameGrad-hero-th-dark)">ปัณณพงศ์<tspan> อรัญดร</tspan></text>
-  <text x="33" y="106" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0">คณะวิทยาศาสตร์ | มหาวิทยาลัยสงขลานครินทร์</text>
-  <text x="33" y="125" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.4">รหัส: 6910210718 · @BE4STz · คติพจน์: &quot;ขอให้ถือประโยชน์ส่วนตน เป็นที่สอง ประโยชน์ของเ…</text>
+  <text x="32" y="85" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.3" fill="url(#nameGrad-hero-th-dark)">ปัณณพงศ์<tspan> อรัญดร</tspan></text>
+  <text x="33" y="107" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">คณะวิทยาศาสตร์ | มหาวิทยาลัยสงขลานครินทร์</text>
+  <text x="33" y="126" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.2" font-weight="700" letter-spacing="0.3">รหัส: 6910210718 · @BE4STz · คติพจน์: &quot;ขอให้ถือประโยชน์ส่วนตน เป็นที่สอง ประโยชน์ของเ…</text>
 
   <rect x="32" y="138" width="548" height="32" rx="8" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
   <rect x="34" y="167.5" width="0" height="2" rx="1" fill="#38BDF8" class="prog-hero-th-dark" />
-  <text x="46" y="158" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800">&gt;_</text>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="0.6">
+  <text x="46" y="158" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="12" font-weight="800">&gt;_</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="0.5">
     <text x="68" y="158" class="r1-hero-th-dark">นักศึกษาคณะวิทยาศาสตร์ · มหาวิทยาลัยสงขลานครินทร์</text>
     <text x="68" y="158" class="r2-hero-th-dark" opacity="0">ระบบหุ่นยนต์โดรนอัตโนมัติ · วิทยาการคอมพิวเตอร์</text>
     <text x="68" y="158" class="r3-hero-th-dark" opacity="0">สถาปัตยกรรมซอฟต์แวร์เชิงวัตถุ &amp; ระบบฝังตัว</text>
@@ -311,18 +232,18 @@
   </g>
 
   <rect x="32" y="184" width="102" height="60" rx="10" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
-  <text x="46" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">คลังทั้งหมด</text>
-  <text x="46" y="232" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">7</text>
+  <text x="46" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">คลังทั้งหมด</text>
+  <text x="46" y="232" fill="#F8FAFC" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">7</text>
 
   <rect x="144" y="184" width="96" height="60" rx="10" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
-  <text x="158" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">สาธารณะ</text>
-  <text x="158" y="232" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">1</text>
+  <text x="158" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">สาธารณะ</text>
+  <text x="158" y="232" fill="#38BDF8" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">1</text>
 
   <rect x="250" y="184" width="96" height="60" rx="10" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
-  <text x="264" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">ส่วนตัว</text>
-  <text x="264" y="232" fill="#FACC15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">6</text>
+  <text x="264" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">ส่วนตัว</text>
+  <text x="264" y="232" fill="#FACC15" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">6</text>
 
   <rect x="356" y="184" width="224" height="60" rx="10" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
-  <text x="370" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">เทคโนโลยีหลัก</text>
-  <text x="370" y="230" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">TypeScript · Python · Java</text>
+  <text x="370" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">เทคโนโลยีหลัก</text>
+  <text x="370" y="230" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700">TypeScript · Python · Java</text>
 </svg>

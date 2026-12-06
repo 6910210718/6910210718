@@ -6,30 +6,30 @@
   "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29267922164",
+  "latest_event_id": "29275339671",
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 289556,
-      "pct": 46.7,
+      "pct": 48.6,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 216469,
-      "pct": 34.9,
+      "bytes": 191775,
+      "pct": 32.2,
       "color": "#3572A5"
     },
     {
       "name": "Java",
       "bytes": 55581,
-      "pct": 9.0,
+      "pct": 9.3,
       "color": "#b07219"
     },
     {
       "name": "PowerShell",
       "bytes": 46526,
-      "pct": 7.5,
+      "pct": 7.8,
       "color": "#012456"
     },
     {
@@ -78,22 +78,10 @@
     },
     {
       "date": "2026-12-06",
-      "count": 12
+      "count": 27
     }
   ],
   "repos": [
-    {
-      "name": "github-3d-dynamic-profile",
-      "full_name": "6910210718/github-3d-dynamic-profile",
-      "html_url": "https://github.com/6910210718/github-3d-dynamic-profile",
-      "description": "",
-      "language": "Python",
-      "private": true,
-      "stars": 0,
-      "forks": 0,
-      "updated_at": "2026-12-05T22:53:20Z",
-      "pushed_at": "2026-12-06T00:55:48Z"
-    },
     {
       "name": "6910210718",
       "full_name": "6910210718/6910210718",
@@ -104,7 +92,7 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-06T00:46:30Z"
+      "pushed_at": "2026-12-06T01:57:32Z"
     },
     {
       "name": "profile-workspace-backup",
@@ -116,7 +104,19 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-06T00:46:07Z"
+      "pushed_at": "2026-12-06T01:51:54Z"
+    },
+    {
+      "name": "github-3d-dynamic-profile",
+      "full_name": "6910210718/github-3d-dynamic-profile",
+      "html_url": "https://github.com/6910210718/github-3d-dynamic-profile",
+      "description": "",
+      "language": "Python",
+      "private": true,
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-05T22:53:20Z",
+      "pushed_at": "2026-12-06T00:55:48Z"
     },
     {
       "name": "profile-engine",
@@ -170,41 +170,41 @@
   "recent_events": [
     {
       "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 00:18 ICT",
-      "time_th": "06 ธ.ค. 00:18 น."
+      "repo": "6910210718/profile-engine",
+      "time_en": "06 Dec 07:39 ICT",
+      "time_th": "06 ธ.ค. 07:39 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 04:45 ICT",
+      "time_th": "06 ธ.ค. 04:45 น."
     },
     {
       "type": "PushEvent",
       "repo": "6910210718/profile-engine",
-      "time_en": "06 Dec 06:34 ICT",
-      "time_th": "06 ธ.ค. 06:34 น."
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 07:33 ICT",
-      "time_th": "06 ธ.ค. 07:33 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 05:21 ICT",
-      "time_th": "06 ธ.ค. 05:21 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 05:14 ICT",
-      "time_th": "06 ธ.ค. 05:14 น."
+      "time_en": "06 Dec 07:19 ICT",
+      "time_th": "06 ธ.ค. 07:19 น."
     },
     {
       "type": "PushEvent",
       "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 01:54 ICT",
-      "time_th": "06 ธ.ค. 01:54 น."
+      "time_en": "06 Dec 01:21 ICT",
+      "time_th": "06 ธ.ค. 01:21 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/profile-workspace-backup",
+      "time_en": "06 Dec 07:14 ICT",
+      "time_th": "06 ธ.ค. 07:14 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/profile-engine",
+      "time_en": "06 Dec 07:14 ICT",
+      "time_th": "06 ธ.ค. 07:14 น."
     }
   ],
-  "synced_en": "SYNCED 06 Dec 08:13 ICT",
-  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 08:13 น."
+  "synced_en": "SYNCED 06 Dec 09:55 ICT",
+  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 09:55 น."
 }

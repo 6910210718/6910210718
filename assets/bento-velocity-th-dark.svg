@@ -20,5 +20,5 @@
   <circle cx="38" cy="177" r="4" fill="#22C55E">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="50" y="181" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">อัปเดตล่าสุด: profile-engine · บอททำงาน 24/7</text>
+  <text x="50" y="181" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">อัปเดตล่าสุด: 6910210718 · บอททำงาน 24/7</text>
 </svg>

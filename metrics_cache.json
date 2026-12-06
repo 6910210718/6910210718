@@ -3,10 +3,10 @@
   "total_repos": 7,
   "public_repos": 1,
   "private_repos": 6,
-  "total_stars": 3,
+  "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29263957320",
+  "latest_event_id": "22409105887",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -78,7 +78,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 9
+      "count": 10
     }
   ],
   "repos": [
@@ -92,7 +92,7 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-06T00:29:40Z"
+      "pushed_at": "2026-12-06T00:36:20Z"
     },
     {
       "name": "profile-engine",
@@ -104,7 +104,7 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-03T02:48:37Z",
-      "pushed_at": "2026-12-06T00:29:40Z"
+      "pushed_at": "2026-12-06T00:36:20Z"
     },
     {
       "name": "6910210718",
@@ -116,7 +116,7 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-06T00:29:38Z"
+      "pushed_at": "2026-12-06T00:36:19Z"
     },
     {
       "name": "github-3d-dynamic-profile",
@@ -137,9 +137,9 @@
       "description": "",
       "language": "Java",
       "private": true,
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
-      "updated_at": "2026-11-28T04:19:45Z",
+      "updated_at": "2026-12-06T00:33:42Z",
       "pushed_at": "2026-12-05T21:06:39Z"
     },
     {
@@ -169,6 +169,12 @@
   ],
   "recent_events": [
     {
+      "type": "WatchEvent",
+      "repo": "6910210718/310-126-oop",
+      "time_en": "06 Dec 07:33 ICT",
+      "time_th": "06 ธ.ค. 07:33 น."
+    },
+    {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
       "time_en": "06 Dec 05:21 ICT",
@@ -197,14 +203,8 @@
       "repo": "6910210718/310-126-oop",
       "time_en": "05 Dec 22:09 ICT",
       "time_th": "05 ธ.ค. 22:09 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 03:55 ICT",
-      "time_th": "06 ธ.ค. 03:55 น."
     }
   ],
-  "synced_en": "SYNCED 06 Dec 07:29 ICT",
-  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 07:29 น."
+  "synced_en": "SYNCED 06 Dec 07:36 ICT",
+  "synced_th": "ซิงก์ล่าสุด 06 ธ.ค. 07:36 น."
 }

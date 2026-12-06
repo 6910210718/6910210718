@@ -117,20 +117,20 @@
     <circle r="22" fill="none" stroke="#38BDF8" stroke-width="1.1" class="wave1-hero-en-dark" />
     <circle r="22" fill="none" stroke="#FACC15" stroke-width="1.0" class="wave2-hero-en-dark" />
 
-    <g class="tess-out-hero-en-dark" opacity="0.36">
-      <polygon points="-58,-34 58,-34 58,34 -58,34" fill="none" stroke="#38BDF8" stroke-width="0.9" />
-      <polygon points="-42,-52 42,-52 42,52 -42,52" fill="none" stroke="#FACC15" stroke-width="0.9" />
-      <line x1="-58" y1="-34" x2="-42" y2="-52" stroke="#38BDF8" stroke-width="0.7" />
-      <line x1="58" y1="-34" x2="42" y2="-52" stroke="#FACC15" stroke-width="0.7" />
-      <line x1="58" y1="34" x2="42" y2="52" stroke="#38BDF8" stroke-width="0.7" />
-      <line x1="-58" y1="34" x2="-42" y2="52" stroke="#FACC15" stroke-width="0.7" />
+    <g class="tess-out-hero-en-dark" opacity="0.28">
+      <polygon points="-58,-34 58,-34 58,34 -58,34" fill="none" stroke="#38BDF8" stroke-width="0.75" />
+      <polygon points="-42,-52 42,-52 42,52 -42,52" fill="none" stroke="#FACC15" stroke-width="0.75" />
+      <line x1="-58" y1="-34" x2="-42" y2="-52" stroke="#38BDF8" stroke-width="0.65" />
+      <line x1="58" y1="-34" x2="42" y2="-52" stroke="#FACC15" stroke-width="0.65" />
+      <line x1="58" y1="34" x2="42" y2="52" stroke="#38BDF8" stroke-width="0.65" />
+      <line x1="-58" y1="34" x2="-42" y2="52" stroke="#FACC15" stroke-width="0.65" />
     </g>
-    <g class="tess-in-hero-en-dark" opacity="0.42">
-      <polygon points="-32,-20 32,-20 32,20 -32,20" fill="none" stroke="#FEF08A" stroke-width="0.8" />
-      <line x1="-32" y1="-20" x2="0" y2="-38" stroke="#38BDF8" stroke-width="0.6" />
-      <line x1="32" y1="-20" x2="0" y2="-38" stroke="#FACC15" stroke-width="0.6" />
-      <line x1="32" y1="20" x2="0" y2="38" stroke="#38BDF8" stroke-width="0.6" />
-      <line x1="-32" y1="20" x2="0" y2="38" stroke="#FACC15" stroke-width="0.6" />
+    <g class="tess-in-hero-en-dark" opacity="0.34">
+      <polygon points="-32,-20 32,-20 32,20 -32,20" fill="none" stroke="#FEF08A" stroke-width="0.7" />
+      <line x1="-32" y1="-20" x2="0" y2="-38" stroke="#38BDF8" stroke-width="0.55" />
+      <line x1="32" y1="-20" x2="0" y2="-38" stroke="#FACC15" stroke-width="0.55" />
+      <line x1="32" y1="20" x2="0" y2="38" stroke="#38BDF8" stroke-width="0.55" />
+      <line x1="-32" y1="20" x2="0" y2="38" stroke="#FACC15" stroke-width="0.55" />
     </g>
 
     <!-- LAYER 1: BACK Z < 0 -->
@@ -215,7 +215,7 @@
   <text x="60" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">SCI-PSU · QUANTUM CORE · ONLINE</text>
 
   <rect x="310" y="20" width="186" height="26" rx="13" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
-  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">SYNCED 06 Dec 07:14 ICT</text>
+  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">SYNCED 06 Dec 07:17 ICT</text>
 
   <text x="32" y="85" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.3" fill="url(#nameGrad-hero-en-dark)">Punnaphong<tspan> Arandorn</tspan></text>
   <text x="33" y="107" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">FACULTY OF SCIENCE | PRINCE OF SONGKLA UNIVERSITY</text>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 24" width="880" height="24" role="img" aria-label="Quantum Section Divider">
+  <defs>
+    <linearGradient id="line-div-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FACC15" stop-opacity="1" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="860" y2="12" stroke="url(#line-div-dark)" stroke-width="1.6" />
+  <polygon points="440,5 447,12 440,19 433,12" fill="#040B16" stroke="#FACC15" stroke-width="1.6" />
+  <circle cx="440" cy="12" r="2.4" fill="#38BDF8" />
+</svg>

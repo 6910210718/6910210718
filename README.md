@@ -1,4 +1,30 @@
 <a id="english-profile"></a>
+
+<!--START_HERO_EN-->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612060009" />
+  <img alt="Punnaphong Arandorn 4D Hyper-Quantum Core" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612060009" width="100%" />
+</picture>
+</p>
+<!--END_HERO_EN-->
+
+<!--START_BENTO_EN-->
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-light.svg?v=202612060009" />
+  <img alt="Language DNA Matrix" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612060009" width="430" />
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-light.svg?v=202612060009" />
+  <img alt="10-Day Coding Velocity" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612060009" width="430" />
+</picture>
+</p>
+<!--END_BENTO_EN-->
+
 <!-- Language Switcher Bar -->
 <div align="right">
   <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/btn-en-active.svg?v=2" alt="English Active" />
@@ -9,12 +35,7 @@
 
 <!--START_SECTION:hero_dynamic_en-->
 <div align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052353" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612052353" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic.svg?v=202612052353" alt="Punnaphong Arandorn Quantum Core Dynamic Banner" width="100%" />
-</picture>
-</div>
+  </div>
 <!--END_SECTION:hero_dynamic_en-->
 
 <!-- Animated Quantum Atom & Cyber HUD Hero -->
@@ -45,7 +66,14 @@
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos.svg?v=202612052353" alt="Featured Repositories" />
   <br/>
 <!--START_SECTION:repo_buttons_en-->
-<a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_REPO-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+| Repository | Stack | Visibility | Stars |
+| :--- | :---: | :---: | :---: |
+| [**profile-engine**](https://github.com/6910210718/profile-engine) | `Markdown` | `Private` | ★ 0 |
+| [**profile-workspace-backup**](https://github.com/6910210718/profile-workspace-backup) | `Python` | `Private` | ★ 0 |
+| [**6910210718**](https://github.com/6910210718/6910210718) | `Markdown` | `Public` | ★ 1 |
+| [**github-3d-dynamic-profile**](https://github.com/6910210718/github-3d-dynamic-profile) | `Python` | `Private` | ★ 0 |
+| [**310-126-oop**](https://github.com/6910210718/310-126-oop) | `Java` | `Private` | ★ 2 |
+| [**dronebot-tech**](https://github.com/6910210718/dronebot-tech) | `TypeScript` | `Private` | ★ 0 |
 <!--END_SECTION:repo_buttons_en-->
 
 <!--START_SECTION:repo_directory_en-->
@@ -57,7 +85,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052353" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612052353" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612060009" />
     <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated.svg?v=202612052353" alt="Animated Repository Showcase" width="100%" />
   </picture>
   <br />
@@ -69,8 +97,35 @@
   <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech-PRIVATE%20%C2%B7%20TypeScript-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech (Private)" />
   <img src="https://img.shields.io/badge/%F0%9F%94%92%20dronebot--tech--prototype-PRIVATE%20%C2%B7%20PowerShell-334155?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="dronebot-tech-prototype (Private)" />
   </p>
-  <details>
+
+<details>
     <summary><strong>📋 Expand Full Repository Directory Table (6 Total · 🌐 1 Public · 🔒 5 Private)</strong></summary>
+
+<!--START_HERO_TH-->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-light.svg?v=202612060009" />
+  <img alt="ปัณณพงศ์ อรัญดร แกนควอนตัม 4 มิติ" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612060009" width="100%" />
+</picture>
+</p>
+<!--END_HERO_TH-->
+
+<!--START_BENTO_TH-->
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-light.svg?v=202612060009" />
+  <img alt="เมทริกซ์ดีเอ็นเอภาษาโปรแกรม" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612060009" width="430" />
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612060009" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-light.svg?v=202612060009" />
+  <img alt="ความเร็วการพัฒนา 10 วันล่าสุด" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612060009" width="430" />
+</picture>
+</p>
+<!--END_BENTO_TH-->
+
     <br />
     <table>
       <thead>
@@ -151,7 +206,7 @@
 <!--END_SECTION:bento_dashboard_en-->
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052353" alt="3D Isometric Commit Citadel" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612060009" alt="3D Isometric Commit Citadel" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
@@ -230,12 +285,7 @@
 
 <!--START_SECTION:hero_dynamic_th-->
 <div align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th.svg?v=202612052353" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-light.svg?v=202612052353" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th.svg?v=202612052353" alt="แบนเนอร์โปรไฟล์ Quantum Core เคลื่อนไหว" width="100%" />
-</picture>
-</div>
+  </div>
 <!--END_SECTION:hero_dynamic_th-->
 
 <h3 id="thai-profile">🇹🇭 โปรไฟล์เวอร์ชันภาษาไทย (Thai Edition)</h3>
@@ -279,7 +329,14 @@
   <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-featured-repos-th.svg?v=202612052353" alt="ผลงานและโปรเจกต์เด่น" />
   <br/>
 <!--START_SECTION:repo_buttons_th-->
-<a href="https://github.com/6910210718/6910210718"><img src="https://img.shields.io/badge/OPEN_PROJECT-6910210718-0284c7?style=for-the-badge&logo=github&labelColor=091526" alt="6910210718" /></a>
+| คลังโปรเจกต์ | ภาษาหลัก | สถานะ | ดาว |
+| :--- | :---: | :---: | :---: |
+| [**profile-engine**](https://github.com/6910210718/profile-engine) | `Markdown` | `ส่วนตัว` | ★ 0 |
+| [**profile-workspace-backup**](https://github.com/6910210718/profile-workspace-backup) | `Python` | `ส่วนตัว` | ★ 0 |
+| [**6910210718**](https://github.com/6910210718/6910210718) | `Markdown` | `สาธารณะ` | ★ 1 |
+| [**github-3d-dynamic-profile**](https://github.com/6910210718/github-3d-dynamic-profile) | `Python` | `ส่วนตัว` | ★ 0 |
+| [**310-126-oop**](https://github.com/6910210718/310-126-oop) | `Java` | `ส่วนตัว` | ★ 2 |
+| [**dronebot-tech**](https://github.com/6910210718/dronebot-tech) | `TypeScript` | `ส่วนตัว` | ★ 0 |
 <!--END_SECTION:repo_buttons_th-->
 
 <!--START_SECTION:repo_directory_th-->
@@ -291,7 +348,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052353" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-light.svg?v=202612052353" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-light.svg?v=202612060009" />
     <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th.svg?v=202612052353" alt="ดัชนีคลังโปรเจกต์เคลื่อนไหว" width="100%" />
   </picture>
   <br />
@@ -385,7 +442,7 @@
 <!--END_SECTION:bento_dashboard_th-->
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612052353" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
+  <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-holo-contrib.svg?v=202612060009" alt="โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ" />
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />
@@ -417,8 +474,11 @@
 
 ### ⚡ ความเคลื่อนไหวล่าสุดบน GitHub (ซิงก์อัตโนมัติ)
 <!--START_SECTION:activity_th-->
-- 🚀 อัปเดตโค้ด **1 commit** ไปยัง [6910210718/6910210718](https://github.com/6910210718/6910210718) `2026-12-03`
-- ⭐ กดดาวให้โปรเจกต์ [6910210718/6910210718](https://github.com/6910210718/6910210718) `2026-12-03`
+- **`อัปเดตโค้ด`** ที่คลัง [**6910210718/6910210718**](https://github.com/6910210718/6910210718) — *06 ธ.ค. 05:14 น.*
+- **`อัปเดตโค้ด`** ที่คลัง [**6910210718/310-126-oop**](https://github.com/6910210718/310-126-oop) — *06 ธ.ค. 01:54 น.*
+- **`อัปเดตโค้ด`** ที่คลัง [**6910210718/310-126-oop**](https://github.com/6910210718/310-126-oop) — *06 ธ.ค. 04:02 น.*
+- **`อัปเดตโค้ด`** ที่คลัง [**6910210718/310-126-oop**](https://github.com/6910210718/310-126-oop) — *05 ธ.ค. 22:09 น.*
+- **`อัปเดตโค้ด`** ที่คลัง [**6910210718/310-126-oop**](https://github.com/6910210718/310-126-oop) — *06 ธ.ค. 03:55 น.*
 <!--END_SECTION:activity_th-->
 
 <img width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/pulse-divider.svg?v=10" alt="" />

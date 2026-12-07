@@ -108,10 +108,10 @@
       .prog-hero-en-dark { transform-origin: 34px 168px; animation: progBar-hero-en-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
       .flow-fast-hero-en-dark { stroke-dasharray: 22 78; animation: flowPulse-hero-en-dark 2.8s linear infinite; }
       .flow-rev-hero-en-dark { stroke-dasharray: 20 80; animation: flowRev-hero-en-dark 3.4s linear infinite; }
-      .tess-out-hero-en-dark { transform-origin: 0px 0px; animation: tessOuter-hero-en-dark 32s linear infinite; will-change: transform; }
-      .tess-in-hero-en-dark { transform-origin: 0px 0px; animation: tessInner-hero-en-dark 22s linear infinite; will-change: transform; }
-      .wave1-hero-en-dark { transform-origin: 0px 0px; animation: waveExpand-hero-en-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
-      .wave2-hero-en-dark { transform-origin: 0px 0px; animation: waveExpand-hero-en-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) -2.4s infinite; will-change: transform, opacity; }
+      .tess-out-hero-en-dark { transform-box: fill-box; transform-origin: center; animation: tessOuter-hero-en-dark 32s linear infinite; will-change: transform; }
+      .tess-in-hero-en-dark { transform-box: fill-box; transform-origin: center; animation: tessInner-hero-en-dark 22s linear infinite; will-change: transform; }
+      .wave1-hero-en-dark { transform-box: fill-box; transform-origin: center; animation: waveExpand-hero-en-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .wave2-hero-en-dark { transform-box: fill-box; transform-origin: center; animation: waveExpand-hero-en-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) -2.4s infinite; will-change: transform, opacity; }
       .shimmer-hero-en-dark { animation: shimmerSweep-hero-en-dark 8.5s ease-in-out infinite; will-change: transform, opacity; }
     </style>
   </defs>
@@ -247,7 +247,7 @@
   <text x="345" y="36" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="8.6" font-weight="500" letter-spacing="0.5">QUANTUM ARCHITECT · LVL 76</text>
 
   <rect x="436" y="20" width="162" height="25" rx="12.5" fill="#081426" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1" />
-  <text x="517" y="36" text-anchor="middle" fill="#FACC15" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="8.6" font-weight="400" letter-spacing="0.5">SYNCED 08 Dec 06:09 ICT</text>
+  <text x="517" y="36" text-anchor="middle" fill="#FACC15" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="8.6" font-weight="400" letter-spacing="0.5">SYNCED 08 Dec 06:17 ICT</text>
 
   <text x="32" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans Thai', 'Segoe UI', system-ui, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.7" fill="url(#nameGrad-hero-en-dark)">Punnaphong<tspan font-weight="300" fill="#F8FAFC" fill-opacity="0.90"> Arandorn</tspan></text>
   <text x="33" y="106" fill="#BAE6FD" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans Thai', 'Segoe UI', system-ui, sans-serif" font-size="10.6" font-weight="500" letter-spacing="1.4" opacity="0.88">FACULTY OF SCIENCE | PRINCE OF SONGKLA UNIVERSITY</text>

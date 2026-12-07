@@ -36,7 +36,7 @@
   <rect x="2" y="2" width="876" height="252" rx="16" fill="none" stroke="#1E3A5F" stroke-width="1.2" />
 
   <text x="26" y="34" fill="#38BDF8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Noto Sans Thai', 'Segoe UI', system-ui, sans-serif" font-size="11.4" font-weight="600" letter-spacing="1.4">3D ISOMETRIC CONTRIBUTION SKYLINE · SCI-PSU EDITION</text>
-  <text x="854" y="34" text-anchor="end" fill="#FACC15" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="9.4" font-weight="400" opacity="0.90">SYNCED 08 Dec 06:09 ICT</text>
+  <text x="854" y="34" text-anchor="end" fill="#FACC15" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="9.4" font-weight="400" opacity="0.90">SYNCED 08 Dec 06:17 ICT</text>
 
   <!-- แผงควบคุม Telemetry HUD Console ด้านซ้าย -->
   <rect x="26" y="52" width="332" height="182" rx="12" fill="#081426" stroke="#1E3A5F" stroke-width="1" />

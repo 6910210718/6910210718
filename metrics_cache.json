@@ -5,38 +5,38 @@
   "private_repos": 6,
   "total_stars": 4,
   "total_forks": 0,
-  "total_code_bytes": 626562,
+  "total_code_bytes": 664281,
   "followers": 0,
-  "latest_event_id": "29450418426",
+  "latest_event_id": "29450804379",
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 289556,
-      "pct": 46.2,
+      "pct": 43.6,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 222577,
-      "pct": 35.5,
+      "bytes": 260296,
+      "pct": 39.2,
       "color": "#3572A5"
     },
     {
       "name": "Java",
       "bytes": 55581,
-      "pct": 8.9,
+      "pct": 8.4,
       "color": "#b07219"
     },
     {
       "name": "PowerShell",
       "bytes": 46526,
-      "pct": 7.4,
+      "pct": 7.0,
       "color": "#012456"
     },
     {
       "name": "CSS",
       "bytes": 6023,
-      "pct": 1.0,
+      "pct": 0.9,
       "color": "#663399"
     }
   ],
@@ -67,7 +67,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-12-06",
@@ -75,7 +75,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-12-08",
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T20:36:46Z"
+      "pushed_at": "2026-12-07T20:59:55Z"
     },
     {
       "name": "profile-workspace-backup",
@@ -105,7 +105,7 @@
       "private": true,
       "stars": 0,
       "forks": 0,
-      "size_bytes": 176631,
+      "size_bytes": 214350,
       "updated_at": "2026-12-05T23:53:44Z",
       "pushed_at": "2026-12-07T20:36:21Z"
     },
@@ -179,6 +179,18 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "07 Dec 21:34 ICT",
+      "time_th": "07 ธ.ค. 21:34 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 07:46 ICT",
+      "time_th": "06 ธ.ค. 07:46 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "06 Dec 07:39 ICT",
       "time_th": "06 ธ.ค. 07:39 น."
     },
@@ -199,20 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "06 Dec 07:36 ICT",
       "time_th": "06 ธ.ค. 07:36 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 07:29 ICT",
-      "time_th": "06 ธ.ค. 07:29 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/profile-engine",
-      "time_en": "06 Dec 06:47 ICT",
-      "time_th": "06 ธ.ค. 06:47 น."
     }
   ],
-  "synced_en": "SYNCED 08 Dec 03:59 ICT",
-  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 03:59 น."
+  "synced_en": "SYNCED 08 Dec 06:09 ICT",
+  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 06:09 น."
 }

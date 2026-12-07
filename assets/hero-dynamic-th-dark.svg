@@ -38,6 +38,30 @@
       <stop offset="50%" stop-color="#FFFFFF" />
       <stop offset="100%" stop-color="#FACC15" />
     </linearGradient>
+    <radialGradient id="eGlowCyan-hero-th-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.72" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="eGlowGold-hero-th-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#FEF08A" stop-opacity="0.72" />
+      <stop offset="60%" stop-color="#FACC15" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="eGlowMix-hero-th-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#7DD3FC" stop-opacity="0.68" />
+      <stop offset="62%" stop-color="#FACC15" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coreAura-hero-th-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.46" />
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="78%" stop-color="#FACC15" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
     <radialGradient id="glassSphere-hero-th-dark" cx="35%" cy="30%" r="68%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
       <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.28" />
@@ -57,37 +81,28 @@
     <pattern id="cyberGrid-hero-th-dark" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#173154" stroke-width="0.6" stroke-opacity="0.32" />
     </pattern>
-    <filter id="softGlow-hero-th-dark" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="3.0" result="blur" />
-      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-    <filter id="intenseGlow-hero-th-dark" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4.2" result="blur1" />
-      <feGaussianBlur stdDeviation="1.6" result="blur2" />
-      <feMerge><feMergeNode in="blur1" /><feMergeNode in="blur2" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
     <style>
       @keyframes roleCycle1-hero-th-dark { 0%, 22% { opacity: 1; transform: translateY(0); } 25%, 97% { opacity: 0; transform: translateY(-6px); } 100% { opacity: 1; transform: translateY(0); } }
       @keyframes roleCycle2-hero-th-dark { 0%, 23% { opacity: 0; transform: translateY(6px); } 25%, 47% { opacity: 1; transform: translateY(0); } 50%, 100% { opacity: 0; transform: translateY(-6px); } }
       @keyframes roleCycle3-hero-th-dark { 0%, 48% { opacity: 0; transform: translateY(6px); } 50%, 72% { opacity: 1; transform: translateY(0); } 75%, 100% { opacity: 0; transform: translateY(-6px); } }
       @keyframes roleCycle4-hero-th-dark { 0%, 73% { opacity: 0; transform: translateY(6px); } 75%, 97% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-6px); } }
       @keyframes progBar-hero-th-dark { 0% { width: 0px; } 24% { width: 544px; } 25% { width: 0px; } 49% { width: 544px; } 50% { width: 0px; } 74% { width: 544px; } 75% { width: 0px; } 99% { width: 544px; } 100% { width: 0px; } }
-      @keyframes flowPulse-hero-th-dark { 0% { stroke-dashoffset: 220; } 100% { stroke-dashoffset: 0; } }
-      @keyframes flowRev-hero-th-dark { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 220; } }
-      @keyframes tessOuter-hero-th-dark { 0% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(180deg) scale(1.06); } 100% { transform: rotate(360deg) scale(1); } }
-      @keyframes tessInner-hero-th-dark { 0% { transform: rotate(360deg) scale(0.92); } 50% { transform: rotate(180deg) scale(1.08); } 100% { transform: rotate(0deg) scale(0.92); } }
-      @keyframes waveExpand-hero-th-dark { 0% { r: 22; opacity: 0.72; } 100% { r: 96; opacity: 0; } }
-      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s infinite; will-change: transform, opacity; }
-      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s infinite; will-change: transform, opacity; }
-      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s infinite; will-change: transform, opacity; }
-      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s infinite; will-change: transform, opacity; }
+      @keyframes flowPulse-hero-th-dark { 0% { stroke-dashoffset: 100; } 100% { stroke-dashoffset: 0; } }
+      @keyframes flowRev-hero-th-dark { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 100; } }
+      @keyframes tessOuter-hero-th-dark { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes tessInner-hero-th-dark { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+      @keyframes waveExpand-hero-th-dark { 0% { transform: scale(0.24); opacity: 0; } 18% { opacity: 0.52; } 100% { transform: scale(1); opacity: 0; } }
+      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
+      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
+      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
+      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
       .prog-hero-th-dark { animation: progBar-hero-th-dark 16s linear infinite; }
-      .flow-fast-hero-th-dark { stroke-dasharray: 28 192; animation: flowPulse-hero-th-dark 2.6s linear infinite; }
-      .flow-rev-hero-th-dark { stroke-dasharray: 24 196; animation: flowRev-hero-th-dark 3.1s linear infinite; }
-      .tess-out-hero-th-dark { animation: tessOuter-hero-th-dark 26s linear infinite; will-change: transform; }
-      .tess-in-hero-th-dark { animation: tessInner-hero-th-dark 18s linear infinite; will-change: transform; }
-      .wave1-hero-th-dark { animation: waveExpand-hero-th-dark 4.2s ease-out infinite; }
-      .wave2-hero-th-dark { animation: waveExpand-hero-th-dark 4.2s ease-out 2.1s infinite; }
+      .flow-fast-hero-th-dark { stroke-dasharray: 22 78; animation: flowPulse-hero-th-dark 2.8s linear infinite; }
+      .flow-rev-hero-th-dark { stroke-dasharray: 20 80; animation: flowRev-hero-th-dark 3.4s linear infinite; }
+      .tess-out-hero-th-dark { transform-origin: 0px 0px; animation: tessOuter-hero-th-dark 32s linear infinite; will-change: transform; }
+      .tess-in-hero-th-dark { transform-origin: 0px 0px; animation: tessInner-hero-th-dark 22s linear infinite; will-change: transform; }
+      .wave1-hero-th-dark { transform-origin: 0px 0px; animation: waveExpand-hero-th-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .wave2-hero-th-dark { transform-origin: 0px 0px; animation: waveExpand-hero-th-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) -2.4s infinite; will-change: transform, opacity; }
     </style>
   </defs>
 
@@ -105,19 +120,19 @@
   <path d="M 16 232 L 16 248 L 32 248" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
   <path d="M 864 232 L 864 248 L 848 248" fill="none" stroke="#FACC15" stroke-width="1.8" stroke-linecap="round" />
 
-  <!-- DYNAMIC 3D/4D HYPER-QUANTUM ATOM -->
+  <!-- ULTRA-SMOOTH 60FPS 3D/4D HYPER-QUANTUM ATOM -->
   <g transform="translate(730, 128)">
     <circle r="102" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="3 7" opacity="0.45">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite" />
     </circle>
     <circle r="90" fill="none" stroke="#FACC15" stroke-width="0.8" stroke-dasharray="14 10 2 10" opacity="0.38">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="34s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="38s" repeatCount="indefinite" />
     </circle>
 
-    <circle r="22" fill="none" stroke="#38BDF8" stroke-width="1.1" class="wave1-hero-th-dark" />
-    <circle r="22" fill="none" stroke="#FACC15" stroke-width="1.0" class="wave2-hero-th-dark" />
+    <circle r="96" fill="none" stroke="#38BDF8" stroke-width="1.15" class="wave1-hero-th-dark" />
+    <circle r="96" fill="none" stroke="#FACC15" stroke-width="1.05" class="wave2-hero-th-dark" />
 
-    <g class="tess-out-hero-th-dark" opacity="0.28">
+    <g class="tess-out-hero-th-dark" opacity="0.26">
       <polygon points="-58,-34 58,-34 58,34 -58,34" fill="none" stroke="#38BDF8" stroke-width="0.75" />
       <polygon points="-42,-52 42,-52 42,52 -42,52" fill="none" stroke="#FACC15" stroke-width="0.75" />
       <line x1="-58" y1="-34" x2="-42" y2="-52" stroke="#38BDF8" stroke-width="0.65" />
@@ -125,7 +140,7 @@
       <line x1="58" y1="34" x2="42" y2="52" stroke="#38BDF8" stroke-width="0.65" />
       <line x1="-58" y1="34" x2="-42" y2="52" stroke="#FACC15" stroke-width="0.65" />
     </g>
-    <g class="tess-in-hero-th-dark" opacity="0.34">
+    <g class="tess-in-hero-th-dark" opacity="0.32">
       <polygon points="-32,-20 32,-20 32,20 -32,20" fill="none" stroke="#FEF08A" stroke-width="0.7" />
       <line x1="-32" y1="-20" x2="0" y2="-38" stroke="#38BDF8" stroke-width="0.55" />
       <line x1="32" y1="-20" x2="0" y2="-38" stroke="#FACC15" stroke-width="0.55" />
@@ -133,43 +148,43 @@
       <line x1="-32" y1="20" x2="0" y2="38" stroke="#FACC15" stroke-width="0.55" />
     </g>
 
-    <!-- LAYER 1: BACK Z < 0 -->
+    <!-- LAYER 1: BACK Z < 0 (SEAMLESS FULL-ELLIPSE HANDOFF) -->
     <g transform="rotate(-32)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-5 0 0; 5 0 0; -5 0 0" dur="9s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="12s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradCyan-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.8s" begin="0s" repeatCount="indefinite" /><circle r="5.2" fill="#38BDF8" opacity="0.25" /><circle r="2.5" fill="#7DD3FC" /></g>
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.84;0.42;0.84;0;0;0.84" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="3.8" fill="#7DD3FC" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.38;0.19;0.38;0;0;0.38" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="2.4" fill="#7DD3FC" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.17;0.08;0.17;0;0;0.17" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="1.6" fill="#7DD3FC" opacity="0.92" /></g></g>
       </g>
     </g>
     <g transform="rotate(32)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="5 0 0; -5 0 0; 5 0 0" dur="10.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="4 0 0; -4 0 0; 4 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="14s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradGold-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" /><circle r="5.2" fill="#FACC15" opacity="0.25" /><circle r="2.5" fill="#FEF08A" /></g>
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.84;0.42;0.84;0;0;0.84" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowGold-hero-th-dark)" /><circle r="3.8" fill="#FEF08A" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.38;0.19;0.38;0;0;0.38" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowGold-hero-th-dark)" /><circle r="2.4" fill="#FEF08A" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.17;0.08;0.17;0;0;0.17" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowGold-hero-th-dark)" /><circle r="1.6" fill="#FEF08A" opacity="0.92" /></g></g>
       </g>
     </g>
     <g transform="rotate(86)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" dur="8.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="-3.5 0 0; 3.5 0 0; -3.5 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="11s" repeatCount="indefinite" />
         <path d="M -94 0 A 94 32 0 0 1 94 0" fill="none" stroke="url(#orbitGradMix-hero-th-dark)" stroke-width="1.6" stroke-linecap="round" opacity="0.28" />
-        <g opacity="0.45"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" /><circle r="5.2" fill="#38BDF8" opacity="0.25" /><circle r="2.5" fill="#FFFFFF" /></g>
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.84;0.42;0.84;0;0;0.84" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowMix-hero-th-dark)" /><circle r="3.8" fill="#FFFFFF" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.38;0.19;0.38;0;0;0.38" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowMix-hero-th-dark)" /><circle r="2.4" fill="#FFFFFF" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.17;0.08;0.17;0;0;0.17" keyTimes="0;0.25;0.495;0.5;0.995;1" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowMix-hero-th-dark)" /><circle r="1.6" fill="#FFFFFF" opacity="0.92" /></g></g>
       </g>
     </g>
 
-    <!-- LAYER 2: CENTER 3D NUCLEUS -->
-    <g filter="url(#softGlow-hero-th-dark)">
-      <circle r="24" fill="#38BDF8" opacity="0.18">
-        <animate attributeName="r" values="21;26;21" dur="3.6s" repeatCount="indefinite" />
+    <!-- LAYER 2: CENTER 3D NUCLEUS (GPU RADIAL AURA) -->
+    <g>
+      <circle r="34" fill="url(#coreAura-hero-th-dark)">
+        <animateTransform attributeName="transform" type="scale" values="0.90;1.15;0.90" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.2s" repeatCount="indefinite" />
       </circle>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
         <circle cx="-6" cy="-5" r="6.8" fill="url(#nucleonBlue-hero-th-dark)" />
         <circle cx="7" cy="4" r="6.6" fill="url(#nucleonGold-hero-th-dark)" />
         <circle cx="-4" cy="7" r="6.2" fill="url(#nucleonGold-hero-th-dark)" />
         <circle cx="6" cy="-6" r="6.4" fill="url(#nucleonBlue-hero-th-dark)" />
       </g>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6.8s" repeatCount="indefinite" />
         <circle cx="0" cy="0" r="6.5" fill="url(#nucleonBlue-hero-th-dark)" />
         <circle cx="4" cy="-2" r="5.2" fill="url(#nucleonGold-hero-th-dark)" opacity="0.92" />
       </g>
@@ -178,29 +193,29 @@
       <path d="M -13 -10 A 16 16 0 0 1 8 -15" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
     </g>
 
-    <!-- LAYER 3: FRONT Z > 0 -->
+    <!-- LAYER 3: FRONT Z > 0 (SEAMLESS FULL-ELLIPSE HANDOFF) -->
     <g transform="rotate(-32)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-5 0 0; 5 0 0; -5 0 0" dur="9s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="12s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradCyan-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
-        <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.85" />
-        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.8s" begin="0s" repeatCount="indefinite" /><circle r="9.0" fill="#38BDF8" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="3.8s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#7DD3FC"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.8s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
+        <path d="M 94 0 A 94 32 0 0 1 -94 0" pathLength="100" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.72" />
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.84;1.00;0.84;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.20s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="3.8" fill="#7DD3FC" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.38;0.45;0.38;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.12s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="2.4" fill="#7DD3FC" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.17;0.20;0.17;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.60s" begin="-2.04s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowCyan-hero-th-dark)" /><circle r="1.6" fill="#7DD3FC" opacity="0.92" /></g></g>
       </g>
     </g>
     <g transform="rotate(32)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="5 0 0; -5 0 0; 5 0 0" dur="10.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="4 0 0; -4 0 0; 4 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="14s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradGold-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
-        <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-rev-hero-th-dark" opacity="0.85" />
-        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="4.4s" begin="-1.4s" repeatCount="indefinite" /><circle r="9.0" fill="#FACC15" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="4.4s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#FEF08A"><animate attributeName="r" values="3.2;5.2;3.2" dur="4.4s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
+        <path d="M 94 0 A 94 32 0 0 1 -94 0" pathLength="100" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" class="flow-rev-hero-th-dark" opacity="0.72" />
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.84;1.00;0.84;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.80s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowGold-hero-th-dark)" /><circle r="3.8" fill="#FEF08A" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.38;0.45;0.38;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.72s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowGold-hero-th-dark)" /><circle r="2.4" fill="#FEF08A" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.17;0.20;0.17;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="5.40s" begin="-3.64s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowGold-hero-th-dark)" /><circle r="1.6" fill="#FEF08A" opacity="0.92" /></g></g>
       </g>
     </g>
     <g transform="rotate(86)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-4 0 0; 4 0 0; -4 0 0" dur="8.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="-3.5 0 0; 3.5 0 0; -3.5 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="11s" repeatCount="indefinite" />
         <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="url(#orbitGradMix-hero-th-dark)" stroke-width="2.1" stroke-linecap="round" opacity="0.95" />
-        <path d="M 94 0 A 94 32 0 0 1 -94 0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.85" />
-        <g filter="url(#intenseGlow-hero-th-dark)"><animateMotion path="M 94 0 A 94 32 0 0 1 -94 0" dur="3.4s" begin="-2.2s" repeatCount="indefinite" /><circle r="9.0" fill="#38BDF8" opacity="0.32"><animate attributeName="r" values="6;10.5;6" dur="3.4s" repeatCount="indefinite" /></circle><circle r="4.5" fill="#FFFFFF"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.4s" repeatCount="indefinite" /></circle><circle r="2.0" fill="#FFFFFF" /></g>
+        <path d="M 94 0 A 94 32 0 0 1 -94 0" pathLength="100" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" class="flow-fast-hero-th-dark" opacity="0.72" />
+        <g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.84;1.00;0.84;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.40s" repeatCount="indefinite" /><circle r="12.0" fill="url(#eGlowMix-hero-th-dark)" /><circle r="3.8" fill="#FFFFFF" opacity="0.92" /><circle r="1.9" fill="#FFFFFF" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.38;0.45;0.38;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.32s" repeatCount="indefinite" /><circle r="8.0" fill="url(#eGlowMix-hero-th-dark)" /><circle r="2.4" fill="#FFFFFF" opacity="0.92" /></g></g><g opacity="0"><animateMotion path="M -94 0 A 94 32 0 0 1 94 0 A 94 32 0 0 1 -94 0" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;0.17;0.20;0.17;0" keyTimes="0;0.495;0.5;0.75;0.995;1" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="scale" values="0.86;0.58;0.86;1.22;0.86" keyTimes="0;0.25;0.5;0.75;1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95;0.45 0.05 0.55 0.95" dur="4.10s" begin="-1.24s" repeatCount="indefinite" /><circle r="5.4" fill="url(#eGlowMix-hero-th-dark)" /><circle r="1.6" fill="#FFFFFF" opacity="0.92" /></g></g>
       </g>
     </g>
 
@@ -215,7 +230,7 @@
   <text x="60" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">SCI-PSU · แกนควอนตัม · ออนไลน์</text>
 
   <rect x="310" y="20" width="186" height="26" rx="13" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
-  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ซิงก์ล่าสุด 07 ธ.ค. 22:10 น.</text>
+  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ซิงก์ล่าสุด 07 ธ.ค. 22:27 น.</text>
 
   <text x="32" y="85" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.3" fill="url(#nameGrad-hero-th-dark)">ปุณพงศ์<tspan> อรัญดร</tspan></text>
   <text x="33" y="107" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">คณะวิทยาศาสตร์ | มหาวิทยาลัยสงขลานครินทร์</text>

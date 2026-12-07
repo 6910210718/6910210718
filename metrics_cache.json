@@ -6,7 +6,7 @@
   "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29427338941",
+  "latest_event_id": "29428715854",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 9
+      "count": 8
     },
     {
       "date": "2026-12-04",
@@ -74,7 +74,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 80
+      "count": 81
     },
     {
       "date": "2026-12-07",
@@ -82,18 +82,6 @@
     }
   ],
   "repos": [
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T14:34:18Z"
-    },
     {
       "name": "profile-workspace-backup",
       "full_name": "6910210718/profile-workspace-backup",
@@ -104,7 +92,31 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-07T14:33:57Z"
+      "pushed_at": "2026-12-07T15:27:22Z"
+    },
+    {
+      "name": "profile-engine",
+      "full_name": "6910210718/profile-engine",
+      "html_url": "https://github.com/6910210718/profile-engine",
+      "description": "Private automation engine for 3D GitHub profile",
+      "language": "Markdown",
+      "private": true,
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-03T02:48:37Z",
+      "pushed_at": "2026-12-07T15:27:21Z"
+    },
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-07T15:10:27Z"
     },
     {
       "name": "github-3d-dynamic-profile",
@@ -117,18 +129,6 @@
       "forks": 0,
       "updated_at": "2026-12-05T22:53:20Z",
       "pushed_at": "2026-12-07T13:05:36Z"
-    },
-    {
-      "name": "profile-engine",
-      "full_name": "6910210718/profile-engine",
-      "html_url": "https://github.com/6910210718/profile-engine",
-      "description": "Private automation engine for 3D GitHub profile",
-      "language": "Markdown",
-      "private": true,
-      "stars": 0,
-      "forks": 0,
-      "updated_at": "2026-12-03T02:48:37Z",
-      "pushed_at": "2026-12-06T00:46:05Z"
     },
     {
       "name": "310-126-oop",
@@ -170,6 +170,12 @@
   "recent_events": [
     {
       "type": "PushEvent",
+      "repo": "6910210718/310-126-oop",
+      "time_en": "06 Dec 03:12 ICT",
+      "time_th": "06 ธ.ค. 03:12 น."
+    },
+    {
+      "type": "PushEvent",
       "repo": "6910210718/6910210718",
       "time_en": "07 Dec 08:58 ICT",
       "time_th": "07 ธ.ค. 08:58 น."
@@ -197,14 +203,8 @@
       "repo": "6910210718/310-126-oop",
       "time_en": "06 Dec 01:04 ICT",
       "time_th": "06 ธ.ค. 01:04 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 00:47 ICT",
-      "time_th": "06 ธ.ค. 00:47 น."
     }
   ],
-  "synced_en": "SYNCED 07 Dec 22:10 ICT",
-  "synced_th": "ซิงก์ล่าสุด 07 ธ.ค. 22:10 น."
+  "synced_en": "SYNCED 07 Dec 22:27 ICT",
+  "synced_th": "ซิงก์ล่าสุด 07 ธ.ค. 22:27 น."
 }

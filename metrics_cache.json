@@ -6,7 +6,7 @@
   "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29421336713",
+  "latest_event_id": "29427338941",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 10
+      "count": 9
     },
     {
       "date": "2026-12-04",
@@ -78,10 +78,22 @@
     },
     {
       "date": "2026-12-07",
-      "count": 2
+      "count": 3
     }
   ],
   "repos": [
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-07T14:34:18Z"
+    },
     {
       "name": "profile-workspace-backup",
       "full_name": "6910210718/profile-workspace-backup",
@@ -93,18 +105,6 @@
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
       "pushed_at": "2026-12-07T14:33:57Z"
-    },
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T13:58:46Z"
     },
     {
       "name": "github-3d-dynamic-profile",
@@ -171,6 +171,12 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "07 Dec 08:58 ICT",
+      "time_th": "07 ธ.ค. 08:58 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "07 Dec 15:19 ICT",
       "time_th": "07 ธ.ค. 15:19 น."
     },
@@ -197,14 +203,8 @@
       "repo": "6910210718/310-126-oop",
       "time_en": "06 Dec 00:47 ICT",
       "time_th": "06 ธ.ค. 00:47 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 00:21 ICT",
-      "time_th": "06 ธ.ค. 00:21 น."
     }
   ],
-  "synced_en": "SYNCED 07 Dec 21:34 ICT",
-  "synced_th": "ซิงก์ล่าสุด 07 ธ.ค. 21:34 น."
+  "synced_en": "SYNCED 07 Dec 22:10 ICT",
+  "synced_th": "ซิงก์ล่าสุด 07 ธ.ค. 22:10 น."
 }

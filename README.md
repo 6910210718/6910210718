@@ -11,9 +11,9 @@
 <!--START_HERO_EN-->
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612060039" />
-  <img alt="Punnaphong Arandorn 4D Hyper-Quantum Core" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-light.svg?v=202612072317" />
+  <img alt="Punnaphong Arandorn 4D Hyper-Quantum Core" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-dark.svg?v=202612072317" width="880" height="264" />
 </picture>
 </p>
 <!--END_HERO_EN-->
@@ -23,21 +23,32 @@
   <tr>
     <td width="50%" align="center">
       <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-light.svg?v=202612060039" />
-  <img alt="Language DNA Matrix" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-light.svg?v=202612072317" />
+  <img alt="Language DNA Matrix" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-dark.svg?v=202612072317" width="430" height="206" />
 </picture>
     </td>
     <td width="50%" align="center">
       <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-light.svg?v=202612060039" />
-  <img alt="10-Day Coding Velocity" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-light.svg?v=202612072317" />
+  <img alt="10-Day Coding Velocity" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-dark.svg?v=202612072317" width="430" height="206" />
 </picture>
     </td>
   </tr>
 </table>
 <!--END_BENTO_EN-->
+
+<!--START_QUICKNAV_EN-->
+<p align="center">
+  <a href="#-about--academic-focus"><img src="https://img.shields.io/badge/01-ABOUT_&_FOCUS-003C71?style=flat-square&logo=atom&logoColor=38BDF8" alt="About & Focus" /></a>
+  <a href="#-featured-repositories--workspaces"><img src="https://img.shields.io/badge/02-WORKSPACES-0284C7?style=flat-square&logo=rocket&logoColor=FFFFFF" alt="Workspaces" /></a>
+  <a href="#-3d-isometric-city-skyline"><img src="https://img.shields.io/badge/03-3D_SKYLINE-0F172A?style=flat-square&logo=box&logoColor=FACC15" alt="3D Skyline" /></a>
+  <a href="#-tech--scientific-arsenal"><img src="https://img.shields.io/badge/04-TECH_ARSENAL-003C71?style=flat-square&logo=python&logoColor=FACC15" alt="Tech Arsenal" /></a>
+  <a href="#-contribution-snake-sci-psu-live-gradient"><img src="https://img.shields.io/badge/05-LIVE_SNAKE-0284C7?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="Contribution Snake" /></a>
+  <a href="#th"><img src="https://img.shields.io/badge/TH-เวอร์ชันภาษาไทย-FACC15?style=flat-square&logo=googletranslate&logoColor=0F172A" alt="เวอร์ชันภาษาไทย" /></a>
+</p>
+<!--END_QUICKNAV_EN-->
 
 <!--START_SECTION:hero_dynamic_en-->
 <!--END_SECTION:hero_dynamic_en-->
@@ -70,9 +81,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612060039" />
-  <img alt="Featured Quantum Repositories" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-light.svg?v=202612072317" />
+  <img alt="Featured Quantum Repositories" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-dark.svg?v=202612072317" width="100%" />
 </picture>
 </p>
 
@@ -80,9 +91,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072036" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072036" />
-  <img alt="SCI-PSU Dynamic Live Light Gradient Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072036" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072317" />
+  <img alt="SCI-PSU Dynamic Live Light Gradient Contribution Snake" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072317" width="100%" />
 </picture>
 </p>
 
@@ -92,9 +103,9 @@
 <!--START_HERO_TH-->
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-light.svg?v=202612060039" />
-  <img alt="ปัณณพงศ์ อรัญดร แกนควอนตัม 4 มิติ" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-light.svg?v=202612072317" />
+  <img alt="ปัณณพงศ์ อรัญดร แกนควอนตัม 4 มิติ" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/hero-dynamic-th-dark.svg?v=202612072317" width="880" height="264" />
 </picture>
 </p>
 <!--END_HERO_TH-->
@@ -104,21 +115,32 @@
   <tr>
     <td width="50%" align="center">
       <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-light.svg?v=202612060039" />
-  <img alt="เมทริกซ์ดีเอ็นเอภาษาโปรแกรม" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-light.svg?v=202612072317" />
+  <img alt="เมทริกซ์ดีเอ็นเอภาษาโปรแกรม" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-dna-th-dark.svg?v=202612072317" width="430" height="206" />
 </picture>
     </td>
     <td width="50%" align="center">
       <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-light.svg?v=202612060039" />
-  <img alt="ความเร็วการพัฒนา 10 วันล่าสุด" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612060039" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-light.svg?v=202612072317" />
+  <img alt="ความเร็วการพัฒนา 10 วันล่าสุด" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/bento-velocity-th-dark.svg?v=202612072317" width="430" height="206" />
 </picture>
     </td>
   </tr>
 </table>
 <!--END_BENTO_TH-->
+
+<!--START_QUICKNAV_TH-->
+<p align="center">
+  <a href="#-เกี่ยวกับตัวฉันและจุดเน้นทางวิชาการ"><img src="https://img.shields.io/badge/01-เกี่ยวกับตัวฉัน-003C71?style=flat-square&logo=atom&logoColor=38BDF8" alt="เกี่ยวกับตัวฉัน" /></a>
+  <a href="#-คลังโปรเจกต์และผลงานเด่น"><img src="https://img.shields.io/badge/02-ผลงานเด่น-0284C7?style=flat-square&logo=rocket&logoColor=FFFFFF" alt="ผลงานเด่น" /></a>
+  <a href="#-เส้นขอบฟ้าความมุ่งมั่น-3-มิติ-3d-isometric-city-skyline"><img src="https://img.shields.io/badge/03-เมือง_3D-0F172A?style=flat-square&logo=box&logoColor=FACC15" alt="เมือง 3 มิติ" /></a>
+  <a href="#-คลังเทคโนโลยีและเครื่องมือทางวิทยาศาสตร์"><img src="https://img.shields.io/badge/04-เทคโนโลยี-003C71?style=flat-square&logo=python&logoColor=FACC15" alt="เทคโนโลยี" /></a>
+  <a href="#-งูเก็บคอมมิทอัตโนมัติ-sci-psu-live-gradient"><img src="https://img.shields.io/badge/05-งูเก็บคอมมิท-0284C7?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="งูเก็บคอมมิท" /></a>
+  <a href="#top"><img src="https://img.shields.io/badge/EN-ENGLISH_EDITION-FACC15?style=flat-square&logo=googletranslate&logoColor=0F172A" alt="English Edition" /></a>
+</p>
+<!--END_QUICKNAV_TH-->
 
 <!--START_SECTION:hero_dynamic_th-->
 <!--END_SECTION:hero_dynamic_th-->
@@ -162,15 +184,6 @@
 ### 🚀 ผลงานและโปรเจกต์เด่น (Featured Repositories)
 
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-dark.svg?v=202612060039" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-light.svg?v=202612060039" />
-  <img alt="คลังโปรเจกต์และซอฟต์แวร์ล่าสุด" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/repo-showcase-animated-th-dark.svg?v=202612060039" width="100%" />
-</picture>
-</p>
-
-
 ### 🌐 โฮโลแกรมสถิติการเขียนโค้ด 3 มิติ (อัปเดตสด)
 <!--START_SECTION:bento_dashboard_th-->
 <div align="center">
@@ -180,18 +193,6 @@
   <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/divider-pulse.svg?v=202612052353" alt="เส้นคั่นเคลื่อนไหว" width="100%" />
 </picture>
 </div>
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-th.svg?v=202612052353" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-th-light.svg?v=202612052353" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-dna-th.svg?v=202612052353" alt="สัดส่วนภาษาโปรแกรม" width="428" />
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-th.svg?v=202612052353" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-th-light.svg?v=202612052353" />
-  <img src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/card-velocity-th.svg?v=202612052353" alt="จังหวะการพัฒนา 10 วันล่าสุด" width="428" />
-</picture>
-</p>
 <!--END_SECTION:bento_dashboard_th-->
 
 <div align="center">
@@ -202,7 +203,7 @@
 
 ### 📊 มาตรวัดข้อมูลและสัดส่วนภาษาโปรแกรม 3 มิติ
 <div align="center">
-  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612052353" alt="มาตรวัดข้อมูล 3 มิติ" />
+  <img loading="lazy" width="100%" src="https://raw.githubusercontent.com/6910210718/6910210718/output/assets/3d-telemetry.svg?v=202612072317" alt="มาตรวัดข้อมูล 3 มิติ" />
   <br/>
   <img loading="lazy" src="https://streak-stats.demolab.com?user=6910210718&background=0D1117&ring=EAB308&fire=FACC15&currStreakLabel=FACC15&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="สถิติความต่อเนื่อง" />
 </div>
@@ -212,9 +213,9 @@
 ### 🏙️ เส้นขอบฟ้าเมือง 3 มิติ (3D Isometric City Skyline)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612060039" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612060039" />
-    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612060039" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612072317" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-season.svg?v=202612072317" />
+    <img loading="lazy" src="https://raw.githubusercontent.com/6910210718/6910210718/output/profile-3d-contrib/profile-night-view.svg?v=202612072317" alt="เส้นขอบฟ้าเมือง 3 มิติ" />
   </picture>
 </div>
 
@@ -243,9 +244,9 @@
 ### 🐍 เกมงูเก็บแต้ม Commit (เวอร์ชัน คณะวิทย์ ม.อ.)
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072036" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072036" />
-    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072036" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072317" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072317" />
+    <img loading="lazy" alt="เกมงูเก็บแต้ม Commit" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072317" />
   </picture>
 </div>
 
@@ -255,9 +256,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072036" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072036" />
-  <img alt="งูเก็บคอมมิทธีม SCI-PSU Dynamic Live Light Gradient" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072036" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072317" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake.svg?v=202612072317" />
+  <img alt="งูเก็บคอมมิทธีม SCI-PSU Dynamic Live Light Gradient" src="https://raw.githubusercontent.com/6910210718/6910210718/output/github-contribution-grid-snake-dark.svg?v=202612072317" width="100%" />
 </picture>
 </p>
 

@@ -6,30 +6,30 @@
   "total_stars": 4,
   "total_forks": 0,
   "followers": 0,
-  "latest_event_id": "29428715854",
+  "latest_event_id": "29430915607",
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 289556,
-      "pct": 48.6,
+      "pct": 46.1,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 191775,
-      "pct": 32.2,
+      "bytes": 223749,
+      "pct": 35.6,
       "color": "#3572A5"
     },
     {
       "name": "Java",
       "bytes": 55581,
-      "pct": 9.3,
+      "pct": 8.9,
       "color": "#b07219"
     },
     {
       "name": "PowerShell",
       "bytes": 46526,
-      "pct": 7.8,
+      "pct": 7.4,
       "color": "#012456"
     },
     {
@@ -40,10 +40,6 @@
     }
   ],
   "daily_velocity": [
-    {
-      "date": "2026-11-28",
-      "count": 0
-    },
     {
       "date": "2026-11-29",
       "count": 0
@@ -62,7 +58,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 8
+      "count": 7
     },
     {
       "date": "2026-12-04",
@@ -74,26 +70,18 @@
     },
     {
       "date": "2026-12-06",
-      "count": 81
+      "count": 82
     },
     {
       "date": "2026-12-07",
       "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     }
   ],
   "repos": [
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T15:27:44Z"
-    },
     {
       "name": "profile-workspace-backup",
       "full_name": "6910210718/profile-workspace-backup",
@@ -104,7 +92,19 @@
       "stars": 0,
       "forks": 0,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-07T15:27:22Z"
+      "pushed_at": "2026-12-07T15:57:52Z"
+    },
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-07T15:31:51Z"
     },
     {
       "name": "profile-engine",
@@ -171,6 +171,12 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/310-126-oop",
+      "time_en": "06 Dec 03:45 ICT",
+      "time_th": "06 ธ.ค. 03:45 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/310-126-oop",
       "time_en": "06 Dec 03:12 ICT",
       "time_th": "06 ธ.ค. 03:12 น."
     },
@@ -197,14 +203,8 @@
       "repo": "6910210718/310-126-oop",
       "time_en": "06 Dec 01:23 ICT",
       "time_th": "06 ธ.ค. 01:23 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "06 Dec 01:04 ICT",
-      "time_th": "06 ธ.ค. 01:04 น."
     }
   ],
-  "synced_en": "SYNCED 07 Dec 22:31 ICT",
-  "synced_th": "ซิงก์ล่าสุด 07 ธ.ค. 22:31 น."
+  "synced_en": "SYNCED 08 Dec 00:08 ICT",
+  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 00:08 น."
 }

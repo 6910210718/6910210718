@@ -7,8 +7,14 @@
       <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
+    <style>
+      @keyframes divPulse-div-dark { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      .div-line-div-dark { animation: divPulse-div-dark 3.8s ease-in-out infinite; }
+    </style>
   </defs>
-  <line x1="20" y1="12" x2="860" y2="12" stroke="url(#line-div-dark)" stroke-width="1.6" />
+  <line x1="20" y1="12" x2="860" y2="12" stroke="url(#line-div-dark)" stroke-width="1.6" class="div-line-div-dark" />
   <polygon points="440,5 447,12 440,19 433,12" fill="#040B16" stroke="#FACC15" stroke-width="1.6" />
-  <circle cx="440" cy="12" r="2.4" fill="#38BDF8" />
+  <circle cx="440" cy="12" r="2.4" fill="#38BDF8">
+    <animate attributeName="r" values="2;3.6;2" dur="2.8s" repeatCount="indefinite" />
+  </circle>
 </svg>

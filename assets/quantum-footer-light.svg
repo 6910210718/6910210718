@@ -1,5 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" shape-rendering="geometricPrecision" role="img" aria-label="Quantum Footer">
-  <rect x="2" y="2" width="876" height="64" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+  <defs>
+    <linearGradient id="shimmer-ftr-en-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-ftr-en-light">
+      <rect x="2" y="2" width="876" height="64" rx="14" />
+    </clipPath>
+    <style>
+      @keyframes ftrShimmer-ftr-en-light { 0% { transform: translateX(-260px); opacity: 0; } 20% { opacity: 0.85; } 80% { opacity: 0.85; } 100% { transform: translateX(980px); opacity: 0; } }
+      .shimmer-ftr-en-light { animation: ftrShimmer-ftr-en-light 8.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-ftr-en-light)">
+    <rect x="2" y="2" width="876" height="64" rx="14" fill="#F8FAFC" />
+    <polygon points="0,2 150,2 110,66 -40,66" fill="url(#shimmer-ftr-en-light)" class="shimmer-ftr-en-light" />
+  </g>
+  <rect x="2" y="2" width="876" height="64" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
   <text x="440" y="29" text-anchor="middle" fill="#1E3A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="800" letter-spacing="0.6">FACULTY OF SCIENCE · PRINCE OF SONGKLA UNIVERSITY (HAT YAI CAMPUS)</text>
-  <text x="440" y="49" text-anchor="middle" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10" font-weight="700" letter-spacing="0.5">POWERED BY SCI-PSU 3D/4D QUANTUM ENGINE · SYNCED 08 Dec 00:08 ICT</text>
+  <text x="440" y="49" text-anchor="middle" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10" font-weight="700" letter-spacing="0.5">POWERED BY SCI-PSU 3D/4D QUANTUM ENGINE · SYNCED 08 Dec 00:30 ICT</text>
 </svg>

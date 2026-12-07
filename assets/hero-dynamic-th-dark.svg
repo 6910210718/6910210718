@@ -18,6 +18,14 @@
       <stop offset="50%" stop-color="#FACC15" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
+    <linearGradient id="glassShimmer-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="cardClip-hero-th-dark">
+      <rect x="2" y="2" width="876" height="260" rx="18" />
+    </clipPath>
     <linearGradient id="nameGrad-hero-th-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F8FAFC" />
       <stop offset="52%" stop-color="#7DD3FC" />
@@ -82,34 +90,39 @@
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#173154" stroke-width="0.6" stroke-opacity="0.32" />
     </pattern>
     <style>
-      @keyframes roleCycle1-hero-th-dark { 0%, 22% { opacity: 1; transform: translateY(0); } 25%, 97% { opacity: 0; transform: translateY(-6px); } 100% { opacity: 1; transform: translateY(0); } }
-      @keyframes roleCycle2-hero-th-dark { 0%, 23% { opacity: 0; transform: translateY(6px); } 25%, 47% { opacity: 1; transform: translateY(0); } 50%, 100% { opacity: 0; transform: translateY(-6px); } }
-      @keyframes roleCycle3-hero-th-dark { 0%, 48% { opacity: 0; transform: translateY(6px); } 50%, 72% { opacity: 1; transform: translateY(0); } 75%, 100% { opacity: 0; transform: translateY(-6px); } }
-      @keyframes roleCycle4-hero-th-dark { 0%, 73% { opacity: 0; transform: translateY(6px); } 75%, 97% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-6px); } }
-      @keyframes progBar-hero-th-dark { 0% { width: 0px; } 24% { width: 544px; } 25% { width: 0px; } 49% { width: 544px; } 50% { width: 0px; } 74% { width: 544px; } 75% { width: 0px; } 99% { width: 544px; } 100% { width: 0px; } }
+      @keyframes roleCycle1-hero-th-dark { 0%, 20% { opacity: 1; transform: translateY(0px); } 25%, 95% { opacity: 0; transform: translateY(-4px); } 100% { opacity: 1; transform: translateY(0px); } }
+      @keyframes roleCycle2-hero-th-dark { 0%, 20% { opacity: 0; transform: translateY(4px); } 25%, 45% { opacity: 1; transform: translateY(0px); } 50%, 100% { opacity: 0; transform: translateY(-4px); } }
+      @keyframes roleCycle3-hero-th-dark { 0%, 45% { opacity: 0; transform: translateY(4px); } 50%, 70% { opacity: 1; transform: translateY(0px); } 75%, 100% { opacity: 0; transform: translateY(-4px); } }
+      @keyframes roleCycle4-hero-th-dark { 0%, 70% { opacity: 0; transform: translateY(4px); } 75%, 95% { opacity: 1; transform: translateY(0px); } 100% { opacity: 0; transform: translateY(-4px); } }
+      @keyframes progBar-hero-th-dark { 0% { transform: scaleX(0); opacity: 0.35; } 22% { transform: scaleX(1); opacity: 1; } 25% { transform: scaleX(0); opacity: 0; } 26% { transform: scaleX(0); opacity: 0.35; } 47% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(0); opacity: 0; } 51% { transform: scaleX(0); opacity: 0.35; } 72% { transform: scaleX(1); opacity: 1; } 75% { transform: scaleX(0); opacity: 0; } 76% { transform: scaleX(0); opacity: 0.35; } 97% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(0); opacity: 0; } }
       @keyframes flowPulse-hero-th-dark { 0% { stroke-dashoffset: 100; } 100% { stroke-dashoffset: 0; } }
       @keyframes flowRev-hero-th-dark { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 100; } }
       @keyframes tessOuter-hero-th-dark { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
       @keyframes tessInner-hero-th-dark { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
       @keyframes waveExpand-hero-th-dark { 0% { transform: scale(0.24); opacity: 0; } 18% { opacity: 0.52; } 100% { transform: scale(1); opacity: 0; } }
-      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
-      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
-      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
-      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s cubic-bezier(0.4, 0, 0.2, 1) infinite; will-change: transform, opacity; }
-      .prog-hero-th-dark { animation: progBar-hero-th-dark 16s linear infinite; }
+      @keyframes shimmerSweep-hero-th-dark { 0% { transform: translateX(-280px); opacity: 0; } 18% { opacity: 0.85; } 82% { opacity: 0.85; } 100% { transform: translateX(980px); opacity: 0; } }
+      .r1-hero-th-dark { animation: roleCycle1-hero-th-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .r2-hero-th-dark { animation: roleCycle2-hero-th-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .r3-hero-th-dark { animation: roleCycle3-hero-th-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .r4-hero-th-dark { animation: roleCycle4-hero-th-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
+      .prog-hero-th-dark { transform-origin: 34px 168px; animation: progBar-hero-th-dark 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
       .flow-fast-hero-th-dark { stroke-dasharray: 22 78; animation: flowPulse-hero-th-dark 2.8s linear infinite; }
       .flow-rev-hero-th-dark { stroke-dasharray: 20 80; animation: flowRev-hero-th-dark 3.4s linear infinite; }
       .tess-out-hero-th-dark { transform-origin: 0px 0px; animation: tessOuter-hero-th-dark 32s linear infinite; will-change: transform; }
       .tess-in-hero-th-dark { transform-origin: 0px 0px; animation: tessInner-hero-th-dark 22s linear infinite; will-change: transform; }
       .wave1-hero-th-dark { transform-origin: 0px 0px; animation: waveExpand-hero-th-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; will-change: transform, opacity; }
       .wave2-hero-th-dark { transform-origin: 0px 0px; animation: waveExpand-hero-th-dark 4.8s cubic-bezier(0.22, 1, 0.36, 1) -2.4s infinite; will-change: transform, opacity; }
+      .shimmer-hero-th-dark { animation: shimmerSweep-hero-th-dark 8.5s ease-in-out infinite; will-change: transform, opacity; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#bgGrad-hero-th-dark)" />
-  <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#cyberGrid-hero-th-dark)" />
-  <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraCyan-hero-th-dark)" />
-  <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraGold-hero-th-dark)" />
+  <g clip-path="url(#cardClip-hero-th-dark)">
+    <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#bgGrad-hero-th-dark)" />
+    <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#cyberGrid-hero-th-dark)" />
+    <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraCyan-hero-th-dark)" />
+    <rect x="2" y="2" width="876" height="260" rx="18" fill="url(#auroraGold-hero-th-dark)" />
+    <polygon points="0,2 170,2 95,262 -75,262" fill="url(#glassShimmer-hero-th-dark)" class="shimmer-hero-th-dark" />
+  </g>
   <rect x="2" y="2" width="876" height="260" rx="18" fill="none" stroke="#1D4ED8" stroke-opacity="0.48" stroke-width="1.4" />
 
   <rect x="52" y="1.5" width="160" height="3" rx="1.5" fill="url(#borderFlow-hero-th-dark)" opacity="0.9" />
@@ -219,25 +232,29 @@
       </g>
     </g>
 
-    <text x="0" y="122" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9" font-weight="700" letter-spacing="1.4">แกนควอนตัม 4 มิติ · SCI-PSU</text>
+    <text x="0" y="114" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="8.6" font-weight="800" letter-spacing="1.2">แกนควอนตัม 4 มิติ · SCI-PSU</text>
+    <text x="0" y="126" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="7.6" font-weight="700" letter-spacing="0.8">θ₁=-32° · θ₂=+32° · θ₃=+86°</text>
   </g>
 
-  <!-- ฝั่งซ้าย: ข้อมูลตัวตน สถานะสด และสถิติคลังโปรเจกต์ -->
-  <rect x="32" y="20" width="268" height="26" rx="13" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
-  <circle cx="48" cy="33" r="4.2" fill="#22C55E">
+  <!-- ฝั่งซ้าย: ข้อมูลตัวตน สถานะสด ระดับสถาปนิก และสถิติคลังโปรเจกต์ -->
+  <rect x="32" y="20" width="222" height="26" rx="13" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
+  <circle cx="47" cy="33" r="4.2" fill="#22C55E">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="60" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">SCI-PSU · แกนควอนตัม · ออนไลน์</text>
+  <text x="58" y="37" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.6" font-weight="700" letter-spacing="0.4">SCI-PSU · แกนควอนตัม · ออนไลน์</text>
 
-  <rect x="310" y="20" width="186" height="26" rx="13" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
-  <text x="403" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">ซิงก์ล่าสุด 08 ธ.ค. 00:08 น.</text>
+  <rect x="262" y="20" width="166" height="26" rx="13" fill="#081426" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.1" />
+  <text x="345" y="37" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.4" font-weight="800" letter-spacing="0.4">สถาปนิกควอนตัม · LVL 76</text>
+
+  <rect x="436" y="20" width="162" height="26" rx="13" fill="#081426" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1.1" />
+  <text x="517" y="37" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="9.4" font-weight="700" letter-spacing="0.4">ซิงก์ล่าสุด 08 ธ.ค. 00:30 น.</text>
 
   <text x="32" y="85" font-family="'Segoe UI', 'Noto Sans Thai', 'Leelawadee UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.3" fill="url(#nameGrad-hero-th-dark)">ปุณพงศ์<tspan> อรัญดร</tspan></text>
   <text x="33" y="107" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">คณะวิทยาศาสตร์ | มหาวิทยาลัยสงขลานครินทร์</text>
   <text x="33" y="126" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="10.2" font-weight="700" letter-spacing="0.3">รหัส: 6910210718 · @BE4STz · คติพจน์: &quot;ขอให้ถือประโยชน์ส่วนตน เป็นที่สอง ประโยชน์ของเ…</text>
 
   <rect x="32" y="138" width="548" height="32" rx="8" fill="#081426" stroke="#1E3A5F" stroke-width="1.1" />
-  <rect x="34" y="167.5" width="0" height="2" rx="1" fill="#38BDF8" class="prog-hero-th-dark" />
+  <rect x="34" y="167.5" width="544" height="2" rx="1" fill="#38BDF8" class="prog-hero-th-dark" />
   <text x="46" y="158" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="12" font-weight="800">&gt;_</text>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Noto Sans Thai', monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="0.5">
     <text x="68" y="158" class="r1-hero-th-dark">นักศึกษาคณะวิทยาศาสตร์ · มหาวิทยาลัยสงขลานครินทร์</text>

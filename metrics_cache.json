@@ -5,6 +5,7 @@
   "private_repos": 6,
   "total_stars": 4,
   "total_forks": 0,
+  "total_code_bytes": 627734,
   "followers": 0,
   "latest_event_id": "29430915607",
   "top_languages": [
@@ -91,20 +92,9 @@
       "private": true,
       "stars": 0,
       "forks": 0,
+      "size_bytes": 177803,
       "updated_at": "2026-12-05T23:53:44Z",
-      "pushed_at": "2026-12-07T15:57:52Z"
-    },
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T15:31:51Z"
+      "pushed_at": "2026-12-07T17:30:05Z"
     },
     {
       "name": "profile-engine",
@@ -115,8 +105,22 @@
       "private": true,
       "stars": 0,
       "forks": 0,
+      "size_bytes": 2048,
       "updated_at": "2026-12-03T02:48:37Z",
-      "pushed_at": "2026-12-07T15:27:21Z"
+      "pushed_at": "2026-12-07T17:30:03Z"
+    },
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "size_bytes": 2048,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-07T17:08:27Z"
     },
     {
       "name": "github-3d-dynamic-profile",
@@ -127,6 +131,7 @@
       "private": true,
       "stars": 0,
       "forks": 0,
+      "size_bytes": 45946,
       "updated_at": "2026-12-05T22:53:20Z",
       "pushed_at": "2026-12-07T13:05:36Z"
     },
@@ -139,6 +144,7 @@
       "private": true,
       "stars": 3,
       "forks": 0,
+      "size_bytes": 55581,
       "updated_at": "2026-12-06T00:33:42Z",
       "pushed_at": "2026-12-05T21:06:39Z"
     },
@@ -151,6 +157,7 @@
       "private": true,
       "stars": 0,
       "forks": 0,
+      "size_bytes": 265179,
       "updated_at": "2026-12-03T00:17:13Z",
       "pushed_at": "2026-12-03T04:31:39Z"
     },
@@ -163,6 +170,7 @@
       "private": true,
       "stars": 0,
       "forks": 0,
+      "size_bytes": 81177,
       "updated_at": "2026-12-02T23:55:12Z",
       "pushed_at": "2026-12-01T13:34:24Z"
     }
@@ -205,6 +213,6 @@
       "time_th": "06 ธ.ค. 01:23 น."
     }
   ],
-  "synced_en": "SYNCED 08 Dec 00:08 ICT",
-  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 00:08 น."
+  "synced_en": "SYNCED 08 Dec 00:30 ICT",
+  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 00:30 น."
 }

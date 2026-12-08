@@ -5,32 +5,32 @@
   "private_repos": 6,
   "total_stars": 4,
   "total_forks": 0,
-  "total_code_bytes": 664281,
+  "total_code_bytes": 670929,
   "followers": 0,
-  "latest_event_id": "29450804379",
+  "latest_event_id": "29460412696",
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 289556,
-      "pct": 43.6,
+      "pct": 43.2,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 260296,
-      "pct": 39.2,
+      "bytes": 266944,
+      "pct": 39.8,
       "color": "#3572A5"
     },
     {
       "name": "Java",
       "bytes": 55581,
-      "pct": 8.4,
+      "pct": 8.3,
       "color": "#b07219"
     },
     {
       "name": "PowerShell",
       "bytes": 46526,
-      "pct": 7.0,
+      "pct": 6.9,
       "color": "#012456"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-12-06",
@@ -75,7 +75,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 4
+      "count": 5
     },
     {
       "date": "2026-12-08",
@@ -83,6 +83,19 @@
     }
   ],
   "repos": [
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "size_bytes": 2048,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-07T23:17:55Z"
+    },
     {
       "name": "profile-workspace-backup",
       "full_name": "6910210718/profile-workspace-backup",
@@ -92,7 +105,7 @@
       "private": true,
       "stars": 0,
       "forks": 0,
-      "size_bytes": 214350,
+      "size_bytes": 220998,
       "updated_at": "2026-12-05T23:53:44Z",
       "pushed_at": "2026-12-07T23:17:33Z"
     },
@@ -108,19 +121,6 @@
       "size_bytes": 2048,
       "updated_at": "2026-12-03T02:48:37Z",
       "pushed_at": "2026-12-07T23:17:33Z"
-    },
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "size_bytes": 2048,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-07T23:17:30Z"
     },
     {
       "name": "github-3d-dynamic-profile",
@@ -179,6 +179,18 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "07 Dec 14:40 ICT",
+      "time_th": "07 ธ.ค. 14:40 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "06 Dec 09:55 ICT",
+      "time_th": "06 ธ.ค. 09:55 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "07 Dec 21:34 ICT",
       "time_th": "07 ธ.ค. 21:34 น."
     },
@@ -199,20 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "06 Dec 07:39 ICT",
       "time_th": "06 ธ.ค. 07:39 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/profile-engine",
-      "time_en": "06 Dec 07:41 ICT",
-      "time_th": "06 ธ.ค. 07:41 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "06 Dec 07:36 ICT",
-      "time_th": "06 ธ.ค. 07:36 น."
     }
   ],
-  "synced_en": "SYNCED 08 Dec 06:17 ICT",
-  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 06:17 น."
+  "synced_en": "SYNCED 08 Dec 08:19 ICT",
+  "synced_th": "ซิงก์ล่าสุด 08 ธ.ค. 08:19 น."
 }

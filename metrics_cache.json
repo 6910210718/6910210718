@@ -42,10 +42,6 @@
   ],
   "daily_velocity": [
     {
-      "date": "2026-11-30",
-      "count": 0
-    },
-    {
       "date": "2026-12-01",
       "count": 0
     },
@@ -80,6 +76,10 @@
     {
       "date": "2026-12-09",
       "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
     }
   ],
   "repos": [
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-09T13:41:02Z"
+      "pushed_at": "2026-12-09T15:45:00Z"
     },
     {
       "name": "profile-workspace-backup",
@@ -213,6 +213,6 @@
       "time_th": "08 ธ.ค. 08:19 น."
     }
   ],
-  "synced_en": "SYNCED 09 Dec 22:44 ICT",
-  "synced_th": "ซิงก์ล่าสุด 09 ธ.ค. 22:44 น."
+  "synced_en": "SYNCED 10 Dec 00:35 ICT",
+  "synced_th": "ซิงก์ล่าสุด 10 ธ.ค. 00:35 น."
 }

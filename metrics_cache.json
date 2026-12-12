@@ -7,7 +7,7 @@
   "total_forks": 0,
   "total_code_bytes": 681139,
   "followers": 0,
-  "latest_event_id": "29850366808",
+  "latest_event_id": "29882468576",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -55,7 +55,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 46
+      "count": 45
     },
     {
       "date": "2026-12-07",
@@ -79,10 +79,23 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 1
     }
   ],
   "repos": [
+    {
+      "name": "6910210718",
+      "full_name": "6910210718/6910210718",
+      "html_url": "https://github.com/6910210718/6910210718",
+      "description": "",
+      "language": "Markdown",
+      "private": false,
+      "stars": 1,
+      "forks": 0,
+      "size_bytes": 2048,
+      "updated_at": "2026-12-03T03:34:59Z",
+      "pushed_at": "2026-12-12T05:32:33Z"
+    },
     {
       "name": "310-126-oop",
       "full_name": "6910210718/310-126-oop",
@@ -95,19 +108,6 @@
       "size_bytes": 65791,
       "updated_at": "2026-12-06T00:33:42Z",
       "pushed_at": "2026-12-12T04:13:39Z"
-    },
-    {
-      "name": "6910210718",
-      "full_name": "6910210718/6910210718",
-      "html_url": "https://github.com/6910210718/6910210718",
-      "description": "",
-      "language": "Markdown",
-      "private": false,
-      "stars": 1,
-      "forks": 0,
-      "size_bytes": 2048,
-      "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-12T01:38:47Z"
     },
     {
       "name": "profile-workspace-backup",
@@ -179,6 +179,12 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "12 Dec 03:02 ICT",
+      "time_th": "12 ธ.ค. 03:02 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "11 Dec 12:44 ICT",
       "time_th": "11 ธ.ค. 12:44 น."
     },
@@ -205,14 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "11 Dec 00:40 ICT",
       "time_th": "11 ธ.ค. 00:40 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "11 Dec 04:22 ICT",
-      "time_th": "11 ธ.ค. 04:22 น."
     }
   ],
-  "synced_en": "SYNCED 12 Dec 12:32 ICT",
-  "synced_th": "ซิงก์ล่าสุด 12 ธ.ค. 12:32 น."
+  "synced_en": "SYNCED 12 Dec 14:37 ICT",
+  "synced_th": "ซิงก์ล่าสุด 12 ธ.ค. 14:37 น."
 }

@@ -53,5 +53,5 @@
   <circle cx="38" cy="177" r="3.6" fill="#22C55E">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="50" y="180.5" fill="#BAE6FD" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="500" letter-spacing="0.3">LATEST: 6910210718 · AUTO-ENGINE 24/7</text>
+  <text x="50" y="180.5" fill="#BAE6FD" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Thai', monospace" font-size="9.5" font-weight="500" letter-spacing="0.3">LATEST: 310-126-oop · AUTO-ENGINE 24/7</text>
 </svg>

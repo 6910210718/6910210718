@@ -7,7 +7,7 @@
   "total_forks": 0,
   "total_code_bytes": 681139,
   "followers": 0,
-  "latest_event_id": "30000077635",
+  "latest_event_id": "30009404020",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -51,7 +51,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 31
+      "count": 28
     },
     {
       "date": "2026-12-07",
@@ -75,11 +75,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 12
+      "count": 13
     },
     {
       "date": "2026-12-13",
-      "count": 0
+      "count": 2
     }
   ],
   "repos": [
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-13T06:05:12Z"
+      "pushed_at": "2026-12-13T07:59:47Z"
     },
     {
       "name": "310-126-oop",
@@ -179,6 +179,24 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 02:14 ICT",
+      "time_th": "13 ธ.ค. 02:14 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 02:14 ICT",
+      "time_th": "13 ธ.ค. 02:14 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "12 Dec 20:22 ICT",
+      "time_th": "12 ธ.ค. 20:22 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "12 Dec 12:32 ICT",
       "time_th": "12 ธ.ค. 12:32 น."
     },
@@ -193,26 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "11 Dec 14:52 ICT",
       "time_th": "11 ธ.ค. 14:52 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "11 Dec 14:52 ICT",
-      "time_th": "11 ธ.ค. 14:52 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "12 Dec 14:37 ICT",
-      "time_th": "12 ธ.ค. 14:37 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/310-126-oop",
-      "time_en": "12 Dec 11:13 ICT",
-      "time_th": "12 ธ.ค. 11:13 น."
     }
   ],
-  "synced_en": "SYNCED 13 Dec 14:59 ICT",
-  "synced_th": "ซิงก์ล่าสุด 13 ธ.ค. 14:59 น."
+  "synced_en": "SYNCED 13 Dec 16:50 ICT",
+  "synced_th": "ซิงก์ล่าสุด 13 ธ.ค. 16:50 น."
 }

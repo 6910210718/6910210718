@@ -7,7 +7,7 @@
   "total_forks": 0,
   "total_code_bytes": 681139,
   "followers": 0,
-  "latest_event_id": "30077738011",
+  "latest_event_id": "30095388367",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -47,11 +47,11 @@
     },
     {
       "date": "2026-12-06",
-      "count": 23
+      "count": 19
     },
     {
       "date": "2026-12-07",
-      "count": 15
+      "count": 14
     },
     {
       "date": "2026-12-08",
@@ -75,11 +75,11 @@
     },
     {
       "date": "2026-12-13",
-      "count": 6
+      "count": 10
     },
     {
       "date": "2026-12-14",
-      "count": 0
+      "count": 1
     }
   ],
   "repos": [
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-13T23:10:37Z"
+      "pushed_at": "2026-12-14T01:44:17Z"
     },
     {
       "name": "310-126-oop",
@@ -179,40 +179,40 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "14 Dec 08:44 ICT",
+      "time_th": "14 ธ.ค. 08:44 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 20:26 ICT",
+      "time_th": "13 ธ.ค. 20:26 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 20:26 ICT",
+      "time_th": "13 ธ.ค. 20:26 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 14:59 ICT",
+      "time_th": "13 ธ.ค. 14:59 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "13 Dec 06:04 ICT",
+      "time_th": "13 ธ.ค. 06:04 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "13 Dec 04:08 ICT",
       "time_th": "13 ธ.ค. 04:08 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "13 Dec 02:54 ICT",
-      "time_th": "13 ธ.ค. 02:54 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "13 Dec 08:46 ICT",
-      "time_th": "13 ธ.ค. 08:46 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "13 Dec 02:54 ICT",
-      "time_th": "13 ธ.ค. 02:54 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "12 Dec 16:27 ICT",
-      "time_th": "12 ธ.ค. 16:27 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "13 Dec 02:14 ICT",
-      "time_th": "13 ธ.ค. 02:14 น."
     }
   ],
-  "synced_en": "SYNCED 14 Dec 08:44 ICT",
-  "synced_th": "ซิงก์ล่าสุด 14 ธ.ค. 08:44 น."
+  "synced_en": "SYNCED 14 Dec 10:42 ICT",
+  "synced_th": "ซิงก์ล่าสุด 14 ธ.ค. 10:42 น."
 }

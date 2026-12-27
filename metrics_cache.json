@@ -7,7 +7,7 @@
   "total_forks": 0,
   "total_code_bytes": 691349,
   "followers": 0,
-  "latest_event_id": "31457762035",
+  "latest_event_id": "31487431316",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -42,10 +42,6 @@
   ],
   "daily_velocity": [
     {
-      "date": "2026-12-18",
-      "count": 8
-    },
-    {
       "date": "2026-12-19",
       "count": 5
     },
@@ -75,11 +71,15 @@
     },
     {
       "date": "2026-12-26",
-      "count": 8
+      "count": 10
     },
     {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0
     }
   ],
   "repos": [
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-27T05:32:40Z"
+      "pushed_at": "2026-12-27T13:02:08Z"
     },
     {
       "name": "310-126-oop",
@@ -179,6 +179,24 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "27 Dec 01:48 ICT",
+      "time_th": "27 ธ.ค. 01:48 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "26 Dec 19:52 ICT",
+      "time_th": "26 ธ.ค. 19:52 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
+      "time_en": "26 Dec 12:42 ICT",
+      "time_th": "26 ธ.ค. 12:42 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "27 Dec 05:23 ICT",
       "time_th": "27 ธ.ค. 05:23 น."
     },
@@ -193,26 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "27 Dec 05:23 ICT",
       "time_th": "27 ธ.ค. 05:23 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "26 Dec 02:45 ICT",
-      "time_th": "26 ธ.ค. 02:45 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "26 Dec 06:53 ICT",
-      "time_th": "26 ธ.ค. 06:53 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "26 Dec 19:52 ICT",
-      "time_th": "26 ธ.ค. 19:52 น."
     }
   ],
-  "synced_en": "SYNCED 27 Dec 20:02 ICT",
-  "synced_th": "ซิงก์ล่าสุด 27 ธ.ค. 20:02 น."
+  "synced_en": "SYNCED 28 Dec 01:49 ICT",
+  "synced_th": "ซิงก์ล่าสุด 28 ธ.ค. 01:49 น."
 }

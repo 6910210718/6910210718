@@ -7,7 +7,7 @@
   "total_forks": 0,
   "total_code_bytes": 691349,
   "followers": 0,
-  "latest_event_id": "31934153626",
+  "latest_event_id": "31994047932",
   "top_languages": [
     {
       "name": "TypeScript",
@@ -75,7 +75,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2027-01-01",
@@ -94,7 +94,7 @@
       "forks": 0,
       "size_bytes": 2048,
       "updated_at": "2026-12-03T03:34:59Z",
-      "pushed_at": "2026-12-31T12:10:46Z"
+      "pushed_at": "2026-12-31T20:10:53Z"
     },
     {
       "name": "310-126-oop",
@@ -179,6 +179,12 @@
     {
       "type": "PushEvent",
       "repo": "6910210718/6910210718",
+      "time_en": "31 Dec 09:32 ICT",
+      "time_th": "31 ธ.ค. 09:32 น."
+    },
+    {
+      "type": "PushEvent",
+      "repo": "6910210718/6910210718",
       "time_en": "30 Dec 13:05 ICT",
       "time_th": "30 ธ.ค. 13:05 น."
     },
@@ -205,14 +211,8 @@
       "repo": "6910210718/6910210718",
       "time_en": "30 Dec 03:26 ICT",
       "time_th": "30 ธ.ค. 03:26 น."
-    },
-    {
-      "type": "PushEvent",
-      "repo": "6910210718/6910210718",
-      "time_en": "30 Dec 13:05 ICT",
-      "time_th": "30 ธ.ค. 13:05 น."
     }
   ],
-  "synced_en": "SYNCED 01 Jan 02:47 ICT",
-  "synced_th": "ซิงก์ล่าสุด 01 ม.ค. 02:47 น."
+  "synced_en": "SYNCED 01 Jan 16:39 ICT",
+  "synced_th": "ซิงก์ล่าสุด 01 ม.ค. 16:39 น."
 }
